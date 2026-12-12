@@ -1,5 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:audioplayers/audioplayers.dart';
+
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
 
@@ -24,9 +25,7 @@ class _MyAppState extends State<MyApp> {
     try {
       await player.stop();
 
-      await player.play(
-        AssetSource('lib/Sounds/note$note.wav'),
-      );
+      await player.play(AssetSource('lib/Sounds/note$note.wav'));
 
       debugPrint('Playing note$note.wav');
     } catch (e) {
@@ -41,10 +40,7 @@ class _MyAppState extends State<MyApp> {
     int note = 1,
   }) {
     return Padding(
-      padding: EdgeInsets.symmetric(
-        horizontal: paddingHz,
-        vertical: 10,
-      ),
+      padding: EdgeInsets.symmetric(horizontal: paddingHz, vertical: 10),
       child: SizedBox(
         height: height,
         width: double.infinity,

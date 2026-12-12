@@ -1,5 +1,5 @@
 //flutter run -t lib/bmi_calculator.dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const MyApp());
@@ -47,7 +47,7 @@ class _MyAppState extends State<MyApp> {
                         });
                       },
                       child: Container(
-                        color: gender == 1? Colors.orange : Colors.teal,
+                        color: gender == 1 ? Colors.orange : Colors.teal,
                         width: double.infinity,
                         child: Column(
                           mainAxisAlignment: MainAxisAlignment.center,
@@ -74,7 +74,7 @@ class _MyAppState extends State<MyApp> {
                         });
                       },
                       child: Container(
-                        color: gender == 2? Colors.orange : Colors.teal,
+                        color: gender == 2 ? Colors.orange : Colors.teal,
                         width: double.infinity,
                         child: Column(
                           mainAxisAlignment: MainAxisAlignment.center,

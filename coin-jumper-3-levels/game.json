@@ -282,7 +282,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "840c3eaf-65f6-42ff-b8b4-0afdfad0e6b1",
+          "persistentUuid": "dba67998-02c3-4988-82f5-d0cc94634d94",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -298,7 +298,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "aa283877-f160-40e9-9a26-19a3614891ae",
+          "persistentUuid": "b0783d56-3ca6-466f-b936-7f5ea55c6558",
           "width": 0,
           "x": 200,
           "y": 70,
@@ -314,7 +314,7 @@
           "height": 0,
           "layer": "",
           "name": "SubtitleText",
-          "persistentUuid": "5c503814-0d20-4ca1-a4ae-6b17322573bb",
+          "persistentUuid": "1278c5ea-8271-493f-b5b6-b8cecde7d994",
           "width": 0,
           "x": 300,
           "y": 170,
@@ -330,7 +330,7 @@
           "height": 0,
           "layer": "",
           "name": "EasyText",
-          "persistentUuid": "8714f522-2aae-44bc-b0f1-cf37c94fd599",
+          "persistentUuid": "6cc96446-3d98-49c2-b1ed-d8649a596087",
           "width": 0,
           "x": 70,
           "y": 240,
@@ -346,7 +346,7 @@
           "height": 0,
           "layer": "",
           "name": "MediumText",
-          "persistentUuid": "5f737806-9dad-4c90-8a3e-f9a2c9d1bc17",
+          "persistentUuid": "d091df64-57d5-41fc-8d17-55d241ba9513",
           "width": 0,
           "x": 70,
           "y": 300,
@@ -362,7 +362,7 @@
           "height": 0,
           "layer": "",
           "name": "HardText",
-          "persistentUuid": "4ddeaa0e-15fc-4c2a-bb2d-ca82eb2041e1",
+          "persistentUuid": "51042515-d701-4c49-8954-17879ed5dda5",
           "width": 0,
           "x": 70,
           "y": 360,
@@ -378,7 +378,7 @@
           "height": 0,
           "layer": "",
           "name": "HelpText",
-          "persistentUuid": "e96af66b-d946-431b-9410-1b71355bbca1",
+          "persistentUuid": "2f54a4e1-0e9c-4cd2-bfe2-e7d4a4a9cd70",
           "width": 0,
           "x": 150,
           "y": 460,
@@ -1095,6 +1095,12 @@
           "name": "SpawnY",
           "type": "number",
           "value": 480
+        },
+        {
+          "folded": true,
+          "name": "WinTimer",
+          "type": "number",
+          "value": 0
         }
       ],
       "instances": [
@@ -1104,7 +1110,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "583bf2f3-4aa2-4a33-8b0f-f7b30bd2bbfe",
+          "persistentUuid": "8247db9b-0106-4223-b1c7-5e945ef167f0",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1120,7 +1126,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "460f2086-7106-4d44-a7bf-086186a76501",
+          "persistentUuid": "3bec7b81-bfca-4367-82c8-dcaa2a80c418",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -1136,7 +1142,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "3624768e-b4b4-4d3f-8185-b0eb8bbfc7f1",
+          "persistentUuid": "467063ae-4eb2-4aad-8ee1-2f4cda26d072",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -1152,7 +1158,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "53e14f8d-42c2-48e8-8b1d-cce40738f9d3",
+          "persistentUuid": "f37da475-d0a2-4c2c-b52d-c5ab97048dbf",
           "width": 0,
           "x": 400,
           "y": 560,
@@ -1168,7 +1174,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "824ae9f1-f4a8-450d-82c9-fb49b5fe252f",
+          "persistentUuid": "2984c3dc-b648-46cb-91b8-44e6294a1230",
           "width": 0,
           "x": 600,
           "y": 560,
@@ -1184,7 +1190,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "2ca2f186-ccb8-4bca-a2c5-5046ffd35217",
+          "persistentUuid": "382e0e3f-d33f-4973-8548-122f4634a875",
           "width": 0,
           "x": 120,
           "y": 450,
@@ -1200,7 +1206,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "00ec5e35-b3c7-4eae-99d5-cf29241ff61d",
+          "persistentUuid": "9fb624b6-d8a2-40db-9ec7-da1edeb492e5",
           "width": 0,
           "x": 360,
           "y": 380,
@@ -1216,7 +1222,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "060f7656-a55d-4d3d-81db-db4ca12d6d6d",
+          "persistentUuid": "52b54625-206f-4765-a77b-d6854e03ba0e",
           "width": 0,
           "x": 560,
           "y": 440,
@@ -1232,7 +1238,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "11d52eda-f476-42bb-8bb5-4b60ae861c49",
+          "persistentUuid": "b6212c44-c5a5-49e2-a444-dd3a9d8a0f5b",
           "width": 0,
           "x": 300,
           "y": 260,
@@ -1248,7 +1254,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "0a0ec892-fdd8-432c-83b9-50e6e80298dd",
+          "persistentUuid": "a509df53-f9dc-431e-8e24-0d9af9725e0f",
           "width": 0,
           "x": 180,
           "y": 416,
@@ -1264,7 +1270,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c64bc8d6-472b-4df7-bcd0-33db8c5b2e7b",
+          "persistentUuid": "0ba0d4ad-1eef-47e6-8160-418a76d0865a",
           "width": 0,
           "x": 420,
           "y": 346,
@@ -1280,7 +1286,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "4b6f44ac-5567-4b64-8742-c31b219560b4",
+          "persistentUuid": "30d9a04a-57e7-4c9e-8560-8d48ac5b7258",
           "width": 0,
           "x": 620,
           "y": 406,
@@ -1296,7 +1302,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "5a648ac2-0d74-4b12-9fcd-03be9702d7cb",
+          "persistentUuid": "55009451-671e-4561-ac06-f0fc60ff8acc",
           "width": 0,
           "x": 360,
           "y": 226,
@@ -1312,7 +1318,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "18dad95e-84a9-4f43-a9f5-9a371e19c41e",
+          "persistentUuid": "77811ae6-3d43-485d-a08e-db945b06e1c7",
           "width": 0,
           "x": 260,
           "y": 526,
@@ -1328,7 +1334,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1bba9580-8321-4f33-8d34-5964f172d9dd",
+          "persistentUuid": "90e6d63f-c309-45cd-ab31-984ff070336d",
           "width": 0,
           "x": 700,
           "y": 526,
@@ -1344,7 +1350,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "71988a17-2592-46cf-b952-c70216058eb0",
+          "persistentUuid": "886d783d-ba26-449a-9593-0374fb0b46c2",
           "width": 0,
           "x": 470,
           "y": 544,
@@ -1360,7 +1366,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "080ea3ef-6963-44c3-baf2-6dcf9b8217f8",
+          "persistentUuid": "e7bcbdb3-98fe-4830-a0d9-3a3a1665d0ed",
           "width": 0,
           "x": 740,
           "y": 496,
@@ -1376,7 +1382,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "9a9b6cd4-cbbc-4cda-891d-0b92486c130e",
+          "persistentUuid": "eb6a54c2-74bb-4117-81d9-f1ed84825a2e",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -1392,7 +1398,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "5f1dccdf-e634-429e-85a5-f0b61a7c3ef4",
+          "persistentUuid": "81e57b4c-0f30-4833-bf1b-2f4d5390bcc1",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -1408,7 +1414,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "1207aec0-b8e0-40e7-abb2-db5c65805d66",
+          "persistentUuid": "fe2294f4-97d6-4115-b887-fb35f9d5c502",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -1424,7 +1430,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "d2343db9-cf50-4055-a17e-3a64ebd9e728",
+          "persistentUuid": "de0da281-3869-45f4-8bfc-b18880fa4773",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -1440,11 +1446,43 @@
           "height": 0,
           "layer": "",
           "name": "MessageText",
-          "persistentUuid": "4d158a6a-4d26-4163-a21a-99896559c0ae",
+          "persistentUuid": "3541b29b-dbbe-4aa0-9e68-d7c1503363f8",
           "width": 0,
           "x": 200,
-          "y": 240,
+          "y": 220,
           "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "RetryButton",
+          "persistentUuid": "04ade369-4137-4a27-8878-d5b77ae668e4",
+          "width": 0,
+          "x": 190,
+          "y": 340,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "HomeButton",
+          "persistentUuid": "b229b480-ae99-4af6-a89d-2062cf9f7ce1",
+          "width": 0,
+          "x": 450,
+          "y": 340,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -2132,6 +2170,92 @@
             "lineHeight": 0,
             "color": "255;255;255"
           }
+        },
+        {
+          "assetStoreId": "",
+          "name": "RetryButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ RETRY ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ RETRY ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "HomeButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ HOME ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "r": 120,
+            "g": 255,
+            "b": 120
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ HOME ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "120;255;120"
+          }
         }
       ],
       "events": [
@@ -2191,6 +2315,22 @@
                 "MessageText",
                 "=",
                 "\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "RetryButton"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "HomeButton"
               ]
             }
           ]
@@ -2830,7 +2970,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"LEVEL COMPLETE!\\nENTER = retry   N = the next level\""
+                "\"LEVEL COMPLETE!\\nGoing to the home page...\""
               ]
             },
             {
@@ -2843,6 +2983,25 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarScene"
+              },
+              "parameters": [
+                "WinTimer",
+                "=",
+                "2"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "HomeButton",
+                ""
               ]
             }
           ]
@@ -2904,7 +3063,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"GAME OVER\\nPress ENTER to try again\""
+                "\"     GAME OVER\\nClick RETRY or HOME\""
               ]
             },
             {
@@ -2917,6 +3076,24 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "RetryButton",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "HomeButton",
+                ""
               ]
             }
           ]
@@ -3049,8 +3226,126 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "LEVEL NAVIGATION: Esc goes back to the menu. After winning, N goes to the next level.",
+          "comment": "BUTTONS: after GAME OVER the RetryButton and HomeButton appear. Click (or tap) them. Keyboard: ENTER = retry, Esc = home page.",
           "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "!=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "Visible"
+              },
+              "parameters": [
+                "RetryButton"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "RetryButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Easy\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "!=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "Visible"
+              },
+              "parameters": [
+                "HomeButton"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "HomeButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Menu\"",
+                ""
+              ]
+            }
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -3080,6 +3375,47 @@
           ]
         },
         {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "LEVEL COMPLETE: WinTimer counts down 2 seconds, then the game goes back to the home page (Menu).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarScene"
+              },
+              "parameters": [
+                "WinTimer",
+                "-",
+                "TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -3096,11 +3432,12 @@
             {
               "type": {
                 "inverted": false,
-                "value": "KeyPressed"
+                "value": "VarScene"
               },
               "parameters": [
-                "",
-                "n"
+                "WinTimer",
+                "<=",
+                "0"
               ]
             }
           ],
@@ -3111,7 +3448,7 @@
               },
               "parameters": [
                 "",
-                "\"Medium\"",
+                "\"Menu\"",
                 ""
               ]
             }
@@ -3225,6 +3562,12 @@
           "name": "SpawnY",
           "type": "number",
           "value": 480
+        },
+        {
+          "folded": true,
+          "name": "WinTimer",
+          "type": "number",
+          "value": 0
         }
       ],
       "instances": [
@@ -3234,7 +3577,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "8e1ca851-250e-4f72-8516-df81d40cea2d",
+          "persistentUuid": "23a8c1b6-8055-450c-8c48-dc15174bb85b",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -3250,7 +3593,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "b54f6193-5765-4371-8f52-cdb709874668",
+          "persistentUuid": "d85886c2-b87f-4f02-8f2b-af2e537f9126",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -3266,7 +3609,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "24e9817a-85c5-49b0-b535-69de706562ce",
+          "persistentUuid": "184bbcf0-6b7b-487f-9d55-dbcf08280981",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -3282,7 +3625,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "345c5551-9bdd-472c-9e52-3fa8bfd2c893",
+          "persistentUuid": "0ce4e471-2ee0-4d8f-ad91-8b1f22a8200e",
           "width": 0,
           "x": 480,
           "y": 560,
@@ -3298,7 +3641,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "21ccb44a-ec8a-4838-a743-d95219be15a8",
+          "persistentUuid": "5530732d-c8e3-4021-80fd-1c6a984a855f",
           "width": 0,
           "x": 680,
           "y": 560,
@@ -3314,7 +3657,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "e6456820-5ad9-41b7-8b63-d02cb5942cb6",
+          "persistentUuid": "721dee78-d395-41b8-bc3d-6f2328e81e86",
           "width": 0,
           "x": 100,
           "y": 450,
@@ -3330,7 +3673,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "981400e4-14db-446d-a378-9729fcf37d4f",
+          "persistentUuid": "229a9cc1-0ecb-4da3-9dec-9d785ac24718",
           "width": 0,
           "x": 300,
           "y": 360,
@@ -3346,7 +3689,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "55120313-9b53-42d6-a4dd-8a8b7361088e",
+          "persistentUuid": "dc6924fb-502a-4e46-9a8d-ff9f9d57327a",
           "width": 0,
           "x": 520,
           "y": 440,
@@ -3362,7 +3705,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "521e5534-0c52-48e4-ba93-237dc6880a2d",
+          "persistentUuid": "fc3d665e-f781-48bc-8253-0c8230f7525e",
           "width": 0,
           "x": 600,
           "y": 300,
@@ -3378,7 +3721,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "9293bde1-2eb8-40db-87e8-7210ad5dd045",
+          "persistentUuid": "3b89faa3-cc79-47c7-b1ae-058a8f7944eb",
           "width": 0,
           "x": 360,
           "y": 220,
@@ -3394,7 +3737,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "3f3a3a4e-54cc-420d-9ae3-ff4c4e071762",
+          "persistentUuid": "89c05f60-9660-46e2-83e7-3770b795939b",
           "width": 0,
           "x": 110,
           "y": 250,
@@ -3410,7 +3753,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "8b58215f-96ce-4629-9607-5991238bd9a6",
+          "persistentUuid": "e2cc22ad-165d-418d-acab-7565068caa8b",
           "width": 0,
           "x": 168,
           "y": 416,
@@ -3426,7 +3769,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6fe601d3-7172-45d1-a277-7fffe648bf33",
+          "persistentUuid": "df0b6390-d3a7-4788-a4d1-626c918dd9e4",
           "width": 0,
           "x": 368,
           "y": 326,
@@ -3442,7 +3785,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "0ea1dc2f-42a1-4c81-bcd6-f6c06d0968fb",
+          "persistentUuid": "10d7c991-6264-4239-b828-acf4a4dc3fdd",
           "width": 0,
           "x": 588,
           "y": 406,
@@ -3458,7 +3801,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "04dffb83-8315-457c-b545-268813e4fd36",
+          "persistentUuid": "9a02b798-262e-49a5-90c7-aa9b5a60cd06",
           "width": 0,
           "x": 668,
           "y": 266,
@@ -3474,7 +3817,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "cbabddad-c80d-4e9d-a19c-fde15bff1137",
+          "persistentUuid": "177b8767-2e60-4783-b193-fc8133744a00",
           "width": 0,
           "x": 178,
           "y": 216,
@@ -3490,7 +3833,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "43be69bb-9865-464f-bbb3-45879bf7f4f6",
+          "persistentUuid": "4c91775b-e9d1-4add-8a1b-a9869215f9c1",
           "width": 0,
           "x": 250,
           "y": 526,
@@ -3506,7 +3849,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "9ef30009-4ecc-4689-aee6-51a73d3f73a9",
+          "persistentUuid": "3dfaca39-a0cd-4fc2-861a-f0a0c0d0606b",
           "width": 0,
           "x": 720,
           "y": 526,
@@ -3522,7 +3865,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "2e7f4e13-16ca-4c03-a31a-b9e2f1602d7c",
+          "persistentUuid": "14a06c0e-eb30-43f7-8314-84e019aba3a8",
           "width": 0,
           "x": 30,
           "y": 526,
@@ -3538,7 +3881,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "264741c5-562d-40dd-ae56-7c434476b7f4",
+          "persistentUuid": "534ea251-3b6e-4697-9e2d-5cf53bcd4cba",
           "width": 0,
           "x": 300,
           "y": 544,
@@ -3554,7 +3897,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "9886d141-57e4-4603-bf2c-001ee3a686a3",
+          "persistentUuid": "32eb3494-70ae-4ad3-971c-75dc1ac89b09",
           "width": 0,
           "x": 600,
           "y": 544,
@@ -3570,7 +3913,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "7a7873c2-0fc8-4cd0-859c-f586805401a5",
+          "persistentUuid": "cd7a089a-90f8-42b0-b934-0c24f0e864a2",
           "width": 0,
           "x": 416,
           "y": 156,
@@ -3586,7 +3929,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "45514b5c-8ea6-4484-8972-7c6f4fb91929",
+          "persistentUuid": "d10e5b43-eb86-41ff-a893-9f44c6443ba3",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -3602,7 +3945,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "6c6ecf62-ce05-4637-9808-b5bb33eb4ea6",
+          "persistentUuid": "4214fcd7-d0d4-44c4-8bcc-0c61e5e9b5a9",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -3618,7 +3961,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "6886e108-76e3-47cd-8ffb-5200524e18bc",
+          "persistentUuid": "3e4c6ebb-f4de-4952-92d0-cdc714cddd9f",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -3634,7 +3977,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "6b5af9a1-b3b6-482b-bb67-ea2058ee235f",
+          "persistentUuid": "00c7b27a-6449-4932-8d8b-18ebd5e9a2bd",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -3650,11 +3993,43 @@
           "height": 0,
           "layer": "",
           "name": "MessageText",
-          "persistentUuid": "337215b5-6209-4f02-80d3-2bfc06d369e4",
+          "persistentUuid": "6640724b-a5f0-41b6-9b52-d5e4a1e371df",
           "width": 0,
           "x": 200,
-          "y": 240,
+          "y": 220,
           "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "RetryButton",
+          "persistentUuid": "57b46cd0-eed7-4077-8af0-da2085e76cce",
+          "width": 0,
+          "x": 190,
+          "y": 340,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "HomeButton",
+          "persistentUuid": "2d3f85d9-a34a-4189-9d50-1d92673a4434",
+          "width": 0,
+          "x": 450,
+          "y": 340,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -4342,6 +4717,92 @@
             "lineHeight": 0,
             "color": "255;255;255"
           }
+        },
+        {
+          "assetStoreId": "",
+          "name": "RetryButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ RETRY ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ RETRY ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "HomeButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ HOME ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "r": 120,
+            "g": 255,
+            "b": 120
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ HOME ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "120;255;120"
+          }
         }
       ],
       "events": [
@@ -4401,6 +4862,22 @@
                 "MessageText",
                 "=",
                 "\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "RetryButton"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "HomeButton"
               ]
             }
           ]
@@ -5040,7 +5517,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"LEVEL COMPLETE!\\nENTER = retry   N = the next level\""
+                "\"LEVEL COMPLETE!\\nGoing to the home page...\""
               ]
             },
             {
@@ -5053,6 +5530,25 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarScene"
+              },
+              "parameters": [
+                "WinTimer",
+                "=",
+                "2"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "HomeButton",
+                ""
               ]
             }
           ]
@@ -5114,7 +5610,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"GAME OVER\\nPress ENTER to try again\""
+                "\"     GAME OVER\\nClick RETRY or HOME\""
               ]
             },
             {
@@ -5127,6 +5623,24 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "RetryButton",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "HomeButton",
+                ""
               ]
             }
           ]
@@ -5259,8 +5773,126 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "LEVEL NAVIGATION: Esc goes back to the menu. After winning, N goes to the next level.",
+          "comment": "BUTTONS: after GAME OVER the RetryButton and HomeButton appear. Click (or tap) them. Keyboard: ENTER = retry, Esc = home page.",
           "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "!=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "Visible"
+              },
+              "parameters": [
+                "RetryButton"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "RetryButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Medium\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "!=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "Visible"
+              },
+              "parameters": [
+                "HomeButton"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "HomeButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Menu\"",
+                ""
+              ]
+            }
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -5290,6 +5922,47 @@
           ]
         },
         {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "LEVEL COMPLETE: WinTimer counts down 2 seconds, then the game goes back to the home page (Menu).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarScene"
+              },
+              "parameters": [
+                "WinTimer",
+                "-",
+                "TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -5306,11 +5979,12 @@
             {
               "type": {
                 "inverted": false,
-                "value": "KeyPressed"
+                "value": "VarScene"
               },
               "parameters": [
-                "",
-                "n"
+                "WinTimer",
+                "<=",
+                "0"
               ]
             }
           ],
@@ -5321,7 +5995,7 @@
               },
               "parameters": [
                 "",
-                "\"Hard\"",
+                "\"Menu\"",
                 ""
               ]
             }
@@ -5438,6 +6112,12 @@
         },
         {
           "folded": true,
+          "name": "WinTimer",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "folded": true,
           "name": "TimeLeft",
           "type": "number",
           "value": 60
@@ -5450,7 +6130,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "8efbca43-9a0d-48b2-a48a-d97ccab9cf97",
+          "persistentUuid": "f4792de7-1b70-451c-a6aa-aeaa851e7543",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -5466,7 +6146,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c89925dc-7af3-4ec4-ac86-a352a6010317",
+          "persistentUuid": "33157c52-72cf-47e4-a733-38cdfa9ab4cc",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -5482,7 +6162,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "82f3a0af-9440-4336-8337-2dd3b3a7c7b6",
+          "persistentUuid": "21fd583c-bb64-4d9c-8b6c-fc01a8916427",
           "width": 0,
           "x": 300,
           "y": 560,
@@ -5498,7 +6178,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "e0eb2667-8685-4e3f-a473-d5082e622f71",
+          "persistentUuid": "51e58b4d-264b-4065-9604-220eb9377686",
           "width": 0,
           "x": 640,
           "y": 560,
@@ -5514,7 +6194,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "bbd04a47-8cc3-4354-bc16-89a72eec2b58",
+          "persistentUuid": "d36cb414-1a15-4668-919e-8a75aefa28bd",
           "width": 0,
           "x": 60,
           "y": 440,
@@ -5530,7 +6210,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "b10ed9d5-2dbd-49ed-a176-abe2084a94ef",
+          "persistentUuid": "8afdb2ee-d5b0-49a5-9584-57b41f6ca07e",
           "width": 0,
           "x": 240,
           "y": 340,
@@ -5546,7 +6226,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "13fb0a0e-c253-4e92-a151-6b52149ec30d",
+          "persistentUuid": "cea6a7b9-0e04-4eb9-8e95-01661f299750",
           "width": 0,
           "x": 470,
           "y": 420,
@@ -5562,7 +6242,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "7f3ea65f-cb6d-4c24-8f77-356165863564",
+          "persistentUuid": "9c42543e-3ecd-45f2-972f-e329af740508",
           "width": 0,
           "x": 560,
           "y": 300,
@@ -5578,7 +6258,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "c2eaff02-d7f0-4719-bd8f-788d2fb6849e",
+          "persistentUuid": "f6da8cbd-a197-44cb-9af3-d7e283279f00",
           "width": 0,
           "x": 380,
           "y": 200,
@@ -5594,7 +6274,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ec0fd8c4-1757-463e-b7f0-6ef80964c1b5",
+          "persistentUuid": "acf82ce8-eafa-4f4f-b3ed-c46fba22c3a0",
           "width": 0,
           "x": 40,
           "y": 190,
@@ -5610,7 +6290,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "df977885-7016-4afa-b275-07ec9c4be5e1",
+          "persistentUuid": "145e9f73-daa9-416a-8134-74b987c56929",
           "width": 0,
           "x": 620,
           "y": 140,
@@ -5626,7 +6306,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "37b9dab9-5859-459b-b8e4-7bcd83f4d30b",
+          "persistentUuid": "e1d37fc1-87d7-4d42-8ba2-67864b27a331",
           "width": 0,
           "x": 10,
           "y": 526,
@@ -5642,7 +6322,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "500ab9b2-ab10-4b32-8765-4a4d7c6d8109",
+          "persistentUuid": "cca7f6a4-7535-412e-9294-4ff2f41bdf14",
           "width": 0,
           "x": 400,
           "y": 526,
@@ -5658,7 +6338,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "779eff02-9eda-45a6-bffd-742d75c24cfe",
+          "persistentUuid": "b0aa5e1f-a3c0-4df2-9282-4de6e4674fec",
           "width": 0,
           "x": 740,
           "y": 526,
@@ -5674,7 +6354,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "7eefda3c-372a-4d8e-b49d-fd1524c3fb66",
+          "persistentUuid": "7ec19947-b1de-4deb-bdcd-b8bef0efb751",
           "width": 0,
           "x": 128,
           "y": 406,
@@ -5690,7 +6370,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1cafba17-b0fc-483e-b681-b96657453215",
+          "persistentUuid": "abda5a37-f07a-4dd9-9aad-3608876dc158",
           "width": 0,
           "x": 308,
           "y": 306,
@@ -5706,7 +6386,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "b7de9af8-200c-4578-9634-52e0e7f3574e",
+          "persistentUuid": "e111cbf7-7608-4e48-a0ae-851a0f7a5c5b",
           "width": 0,
           "x": 538,
           "y": 386,
@@ -5722,7 +6402,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6b7fc364-fbad-4b93-8d0c-d1781e183c67",
+          "persistentUuid": "c6048979-12c3-412b-bf7c-b1d5d8d74818",
           "width": 0,
           "x": 590,
           "y": 266,
@@ -5738,7 +6418,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "2737cbae-82b3-41fc-860f-cfd50f0ef624",
+          "persistentUuid": "6987b41e-1488-4531-bf04-25ca376dc538",
           "width": 0,
           "x": 448,
           "y": 166,
@@ -5754,7 +6434,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "00f08abe-1dfc-4dae-98d3-bf4f83cef7ba",
+          "persistentUuid": "13265898-1829-4674-b65c-c0388e43db86",
           "width": 0,
           "x": 108,
           "y": 156,
@@ -5770,7 +6450,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "aed6b738-4141-44be-ba6f-25088760df63",
+          "persistentUuid": "93b89cc5-35f1-41b2-bb79-821875ba2dfd",
           "width": 0,
           "x": 650,
           "y": 106,
@@ -5786,7 +6466,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "4cbf12a9-bde1-423c-9742-804f3fba53d9",
+          "persistentUuid": "acda63e2-8a0e-4520-b593-49caa2cadb7f",
           "width": 0,
           "x": 150,
           "y": 544,
@@ -5802,7 +6482,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "069f1c90-8775-46f7-a171-449cc109ed3d",
+          "persistentUuid": "327df173-f21e-4881-84d9-ea8585985807",
           "width": 0,
           "x": 690,
           "y": 544,
@@ -5818,7 +6498,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "c90149b4-9356-467c-9fa1-cba71993c504",
+          "persistentUuid": "26ff8d55-f33e-44c3-b397-f4bd7b83da13",
           "width": 0,
           "x": 380,
           "y": 544,
@@ -5847,7 +6527,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "20888e86-db64-4edd-a71b-92fe25f7b8b0",
+          "persistentUuid": "ac4db7ec-a6d0-425b-abe8-be221da8bda7",
           "width": 0,
           "x": 620,
           "y": 284,
@@ -5876,7 +6556,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "1e6f89af-cad4-4130-8911-f34210b28447",
+          "persistentUuid": "a71916cd-d64d-4057-94d7-e8711ca2f5b4",
           "width": 0,
           "x": 720,
           "y": 76,
@@ -5892,7 +6572,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "5a852b3a-d4f1-444a-8dbe-f4ac97818434",
+          "persistentUuid": "2bb7ef5d-8b75-42ed-9bf0-18ec9d5e84f2",
           "width": 0,
           "x": 40,
           "y": 480,
@@ -5908,7 +6588,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "05090b2c-ad3a-4c3c-8088-e7306f9e1e0b",
+          "persistentUuid": "091a6ab0-1bc8-4b9e-960c-20722b30653c",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -5924,7 +6604,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "f0b64162-b9e1-4710-9b84-08061fb21ced",
+          "persistentUuid": "c3911861-e56e-4491-aac6-c2b44dff0318",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -5940,7 +6620,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "131cf58f-d3ac-457a-8b48-632774d6353e",
+          "persistentUuid": "c6f6971f-9eb1-4502-8248-5355c468fe34",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -5956,10 +6636,10 @@
           "height": 0,
           "layer": "",
           "name": "MessageText",
-          "persistentUuid": "b09a0dc9-70de-4a8b-9a68-3c62f5657773",
+          "persistentUuid": "5e92d4be-d268-47cb-b62d-3370a6937fbb",
           "width": 0,
           "x": 200,
-          "y": 240,
+          "y": 220,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -5971,8 +6651,40 @@
           "customSize": false,
           "height": 0,
           "layer": "",
+          "name": "RetryButton",
+          "persistentUuid": "7c442c7c-c480-4dc4-abbe-0b795e705e92",
+          "width": 0,
+          "x": 190,
+          "y": 340,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "HomeButton",
+          "persistentUuid": "4fa50cf5-ef3c-49a5-ab6b-fb687c8d7e8d",
+          "width": 0,
+          "x": 450,
+          "y": 340,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
           "name": "TimeText",
-          "persistentUuid": "87ab4fc6-cf4a-4230-a52d-243f4f9cdd25",
+          "persistentUuid": "6152ad19-fdcf-423f-998b-6b717cf8d3d9",
           "width": 0,
           "x": 600,
           "y": 42,
@@ -6667,6 +7379,92 @@
         },
         {
           "assetStoreId": "",
+          "name": "RetryButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ RETRY ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ RETRY ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "HomeButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ HOME ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "r": 120,
+            "g": 255,
+            "b": 120
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ HOME ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "120;255;120"
+          }
+        },
+        {
+          "assetStoreId": "",
           "name": "TimeText",
           "type": "TextObject::Text",
           "variables": [],
@@ -6820,6 +7618,22 @@
                 "MessageText",
                 "=",
                 "\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "RetryButton"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "HomeButton"
               ]
             }
           ]
@@ -7459,7 +8273,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"LEVEL COMPLETE!\\nENTER = retry   N = the menu\""
+                "\"LEVEL COMPLETE!\\nGoing to the home page...\""
               ]
             },
             {
@@ -7472,6 +8286,25 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarScene"
+              },
+              "parameters": [
+                "WinTimer",
+                "=",
+                "2"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "HomeButton",
+                ""
               ]
             }
           ]
@@ -7533,7 +8366,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"GAME OVER\\nPress ENTER to try again\""
+                "\"     GAME OVER\\nClick RETRY or HOME\""
               ]
             },
             {
@@ -7546,6 +8379,24 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "RetryButton",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "HomeButton",
+                ""
               ]
             }
           ]
@@ -7678,8 +8529,126 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "LEVEL NAVIGATION: Esc goes back to the menu. After winning, N goes to the next level.",
+          "comment": "BUTTONS: after GAME OVER the RetryButton and HomeButton appear. Click (or tap) them. Keyboard: ENTER = retry, Esc = home page.",
           "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "!=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "Visible"
+              },
+              "parameters": [
+                "RetryButton"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "RetryButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Hard\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "!=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "Visible"
+              },
+              "parameters": [
+                "HomeButton"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "HomeButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Menu\"",
+                ""
+              ]
+            }
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -7709,6 +8678,47 @@
           ]
         },
         {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "LEVEL COMPLETE: WinTimer counts down 2 seconds, then the game goes back to the home page (Menu).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarScene"
+              },
+              "parameters": [
+                "WinTimer",
+                "-",
+                "TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -7725,11 +8735,12 @@
             {
               "type": {
                 "inverted": false,
-                "value": "KeyPressed"
+                "value": "VarScene"
               },
               "parameters": [
-                "",
-                "n"
+                "WinTimer",
+                "<=",
+                "0"
               ]
             }
           ],

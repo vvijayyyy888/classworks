@@ -5,9 +5,11 @@ Open game.json in GDevelop (File > Open), then press Preview. The game starts on
 Controls
   Menu:   press 1 / 2 / 3 (or click a level) to choose Easy, Medium or Hard
   Level:  Left / Right arrows to run, SPACE (or Shift) to jump
-          ENTER = retry the level after winning or losing
-          N     = go to the next level after winning (Easy -> Medium -> Hard -> Menu)
-          ESC   = back to the menu
+          GAME OVER -> RETRY and HOME buttons appear (click or tap them;
+                       ENTER = retry, ESC = home also work)
+          LEVEL COMPLETE -> goes back to the home page (Menu) after 2 seconds,
+                       or click HOME straight away
+          ESC   = back to the menu at any time
 Goal: collect every coin to unlock the door, then touch the door. Avoid spikes and gaps.
 
 Scenes
@@ -28,10 +30,10 @@ How the levels differ (in variables and events)
 Rubric coverage (unchanged from the original, now in every level scene)
 1. Organization & naming - Scenes Menu, Easy, Medium, Hard. Objects: Player, Ground,
    FloatingPlatform, Coin, Spikes, MovingSpikes, ExitDoor, Background, CoinsText,
-   LivesText, LevelText, TimeText, MessageText. Every event group has a comment.
+   LivesText, LevelText, TimeText, MessageText, RetryButton, HomeButton. Every event group has a comment.
 2. Player input & control - Platformer character behavior; sprite flips to face direction.
 3. Interactions - Coin (collect), Spikes / MovingSpikes / falling (lose a life, respawn),
    ExitDoor (only opens when all coins are collected -> level complete).
-4. Variables & state logic - Coins, TotalCoins, Lives, GameState, HurtTimer, SpawnX/Y, TimeLeft.
+4. Variables & state logic - Coins, TotalCoins, Lives, GameState, HurtTimer, SpawnX/Y, TimeLeft, WinTimer (2-second countdown back to the menu after a win).
 5. Animation - Player Idle / Run / Jump / Hurt, Coin Spin, ExitDoor Locked -> Open.
 6. Sound - background music once per scene (looped), jump, coin, hurt, win, game over.

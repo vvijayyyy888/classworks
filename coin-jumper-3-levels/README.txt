@@ -4,7 +4,10 @@ Open game.json in GDevelop (File > Open), then press Preview. The game starts on
 
 Controls
   Menu:   press 1 / 2 / 3 (or click a level) to choose Easy, Medium or Hard
-          click "Sound: ON / OFF" (or press M anywhere) to mute / unmute
+          HOW TO PLAY button = instructions screen
+          SETTINGS button   = Sound effects ON/OFF, Music ON/OFF and the game description
+          (Settings also opens during a level: SETTINGS at the top of the screen pauses the level;
+           BACK or Esc returns to it.)   M = mute / unmute everything
   Level:  Left / Right arrows or A / D to run, UP arrow, W, SPACE or Shift to jump
           GAME OVER -> RETRY and HOME buttons appear (click or tap them;
                        ENTER = retry, ESC = home also work)
@@ -22,7 +25,9 @@ Screen
   keep the player inside the play area.
 
 Scenes
-  Menu    Title, level choice (keyboard or mouse click).
+  Menu    Title, level choice, How to play and Settings buttons.
+  Settings   Sound effects / Music toggles, description and copyright (Aashish).
+  HowToPlay  Goal, controls and hazards.
   Easy    5 lives, 6 coins, 1 spike, no gaps in the ground, door on the ground.
   Medium  3 lives, 8 coins, 2 spikes, 1 gap (this is the original Level1 layout).
   Hard    2 lives, 10 coins, 2 spikes + 2 MOVING spikes, 2 gaps, 60-second timer,
@@ -36,14 +41,15 @@ How the levels differ (in variables and events)
   X = StartX + Range * sin(TimeFromStart() * 2), so each spike slides back and forth.
   Touching it costs a life, the same as normal Spikes.
 
-Sound / mute
-  Global variable Muted (0 = on, 1 = muted). M or the SoundText on the home page flips it
-  (Muted = 1 - Muted); every scene sets the global volume to 100 or 0 to match.
-  To change the background music, replace assets/background_music.wav with another file
-  (same name), or add a new audio resource and pick it in each scene's PlayMusic action.
+Sound, music and settings
+  Global variables SoundOn and MusicOn (1 = on, 0 = off), switched in the Settings scene.
+  Every PlaySound uses volume "N * GlobalVariable(SoundOn)". Music plays on channel 1 and its
+  volume is set to 40 * MusicOn every frame. M flips both.
+  Settings and HowToPlay scenes are opened with "Pause and start a new scene" (PushScene) and
+  closed with "Stop and go back to previous scene" (PopScene), so a paused level resumes.
 
 Rubric coverage (unchanged from the original, now in every level scene)
-1. Organization & naming - Scenes Menu, Easy, Medium, Hard. Objects: Player, Ground,
+1. Organization & naming - Scenes Menu, Easy, Medium, Hard, Settings, HowToPlay. Objects: Player, Ground,
    FloatingPlatform, Coin, Spikes, MovingSpikes, ExitDoor, Background, CoinsText,
    LivesText, LevelText, TimeText, RetryButton, HomeButton, CompleteText, NextText,
    GameOverText, AllDoneText, Overlay, Wall. Every event group has a comment.

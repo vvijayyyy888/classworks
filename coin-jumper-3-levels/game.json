@@ -258,9 +258,15 @@
   "variables": [
     {
       "folded": true,
-      "name": "Muted",
+      "name": "SoundOn",
       "type": "number",
-      "value": 0
+      "value": 1
+    },
+    {
+      "folded": true,
+      "name": "MusicOn",
+      "type": "number",
+      "value": 1
     }
   ],
   "layouts": [
@@ -297,7 +303,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "b8165b62-7e0b-447a-b027-06cece311d59",
+          "persistentUuid": "8f610fac-5297-4d36-924d-3b10e4ce3237",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -313,7 +319,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "fb87e283-67a1-4923-8116-170228fbce3e",
+          "persistentUuid": "e46083f0-e130-457c-a76e-cda3310cfcc8",
           "width": 0,
           "x": 200,
           "y": 70,
@@ -329,7 +335,7 @@
           "height": 0,
           "layer": "",
           "name": "SubtitleText",
-          "persistentUuid": "cab68186-2a6d-49ad-8fbf-755df7ad6083",
+          "persistentUuid": "dc7da005-e8fe-49f6-9147-099f68942b0f",
           "width": 0,
           "x": 300,
           "y": 170,
@@ -345,7 +351,7 @@
           "height": 0,
           "layer": "",
           "name": "EasyText",
-          "persistentUuid": "dcc932c4-fc6b-42a9-b12c-1637699cb160",
+          "persistentUuid": "7aa893d5-e8fe-4364-91bb-6944405e24fc",
           "width": 0,
           "x": 70,
           "y": 240,
@@ -361,7 +367,7 @@
           "height": 0,
           "layer": "",
           "name": "MediumText",
-          "persistentUuid": "50bf2dd4-3c3c-4a1d-a0ce-41200f5e5268",
+          "persistentUuid": "56ee2ae4-23a1-431e-8b93-16f1f5a0df91",
           "width": 0,
           "x": 70,
           "y": 300,
@@ -377,7 +383,7 @@
           "height": 0,
           "layer": "",
           "name": "HardText",
-          "persistentUuid": "1ee4d58e-52ae-458d-9efa-5a38bdd461f0",
+          "persistentUuid": "4a765075-7ea4-4945-acfe-b104ceb9f6db",
           "width": 0,
           "x": 70,
           "y": 360,
@@ -392,11 +398,27 @@
           "customSize": false,
           "height": 0,
           "layer": "",
-          "name": "SoundText",
-          "persistentUuid": "4ce0dc60-118a-405f-b3b8-1653591b36fb",
+          "name": "HowToButton",
+          "persistentUuid": "b8c00970-bce4-4d86-bd43-0acafba8cc04",
           "width": 0,
-          "x": 240,
-          "y": 412,
+          "x": 120,
+          "y": 420,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "SettingsButton",
+          "persistentUuid": "180e8007-a9b3-4783-b98c-9f6f658f617f",
+          "width": 0,
+          "x": 440,
+          "y": 420,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -409,10 +431,10 @@
           "height": 0,
           "layer": "",
           "name": "HelpText",
-          "persistentUuid": "cc160c2b-48f5-48eb-8d15-e7880e9176b6",
+          "persistentUuid": "b2bf77f4-dfa1-4699-862a-a981c20bca07",
           "width": 0,
-          "x": 150,
-          "y": 470,
+          "x": 207,
+          "y": 500,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -679,7 +701,7 @@
         },
         {
           "assetStoreId": "",
-          "name": "SoundText",
+          "name": "HowToButton",
           "type": "TextObject::Text",
           "variables": [],
           "effects": [],
@@ -688,10 +710,53 @@
           "italic": false,
           "smoothed": true,
           "underlined": false,
-          "string": "Sound: ON   (click or press M)",
+          "string": "[ HOW TO PLAY ]",
           "font": "",
           "textAlignment": "left",
-          "characterSize": 24,
+          "characterSize": 30,
+          "color": {
+            "r": 130,
+            "g": 200,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ HOW TO PLAY ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "130;200;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "SettingsButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ SETTINGS ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 30,
           "color": {
             "r": 255,
             "g": 255,
@@ -711,11 +776,11 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Sound: ON   (click or press M)",
+            "text": "[ SETTINGS ]",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
-            "characterSize": 24,
+            "characterSize": 30,
             "lineHeight": 0,
             "color": "255;255;255"
           }
@@ -731,10 +796,10 @@
           "italic": false,
           "smoothed": true,
           "underlined": false,
-          "string": "Press 1, 2 or 3 (or click a level)\nArrows or WASD = move    Up / W / Space = jump    Esc = back to menu    M = mute",
+          "string": "Press 1, 2 or 3 or click a level to start",
           "font": "",
           "textAlignment": "left",
-          "characterSize": 20,
+          "characterSize": 22,
           "color": {
             "r": 255,
             "g": 255,
@@ -754,11 +819,11 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Press 1, 2 or 3 (or click a level)\nArrows or WASD = move    Up / W / Space = jump    Esc = back to menu    M = mute",
+            "text": "Press 1, 2 or 3 or click a level to start",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
-            "characterSize": 20,
+            "characterSize": 22,
             "lineHeight": 0,
             "color": "255;255;255"
           }
@@ -794,13 +859,14 @@
           "actions": [
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
                 "background_music.wav",
+                "1",
                 "yes",
-                "40",
+                "40 * GlobalVariable(MusicOn)",
                 "1"
               ]
             },
@@ -1115,7 +1181,96 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "SOUND / MUTE: press M (or click 'Sound: ON/OFF' on the home page) to mute or unmute. Global variable Muted: 0 = sound on, 1 = muted. The global volume follows it in every scene.",
+          "comment": "HOME PAGE BUTTONS: How to play and Settings open on top of this page (Pause and start a new scene).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "HowToButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PushScene"
+              },
+              "parameters": [
+                "",
+                "\"HowToPlay\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "SettingsButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PushScene"
+              },
+              "parameters": [
+                "",
+                "\"Settings\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
           "comment2": ""
         },
         {
@@ -1138,124 +1293,36 @@
                 "value": "ModVarGlobal"
               },
               "parameters": [
-                "Muted",
+                "MusicOn",
                 "=",
-                "1 - GlobalVariable(Muted)"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "SourisSurObjet"
-              },
-              "parameters": [
-                "SoundText",
-                "",
-                "yes",
-                ""
+                "1 - GlobalVariable(MusicOn)"
               ]
             },
-            {
-              "type": {
-                "inverted": false,
-                "value": "MouseButtonReleased"
-              },
-              "parameters": [
-                "",
-                "Left"
-              ]
-            }
-          ],
-          "actions": [
             {
               "type": {
                 "value": "ModVarGlobal"
               },
               "parameters": [
-                "Muted",
+                "SoundOn",
                 "=",
-                "1 - GlobalVariable(Muted)"
+                "GlobalVariable(MusicOn)"
               ]
             }
           ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "VarGlobal"
-              },
-              "parameters": [
-                "Muted",
-                "=",
-                "0"
-              ]
-            }
-          ],
+          "conditions": [],
           "actions": [
             {
               "type": {
-                "value": "SetGlobalVolume"
+                "value": "SetMusicChannelVolume"
               },
               "parameters": [
                 "",
+                "1",
                 "=",
-                "100"
-              ]
-            },
-            {
-              "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "SoundText",
-                "=",
-                "\"Sound: ON   (click or press M)\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "VarGlobal"
-              },
-              "parameters": [
-                "Muted",
-                "=",
-                "1"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetGlobalVolume"
-              },
-              "parameters": [
-                "",
-                "=",
-                "0"
-              ]
-            },
-            {
-              "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "SoundText",
-                "=",
-                "\"Sound: OFF  (click or press M)\""
+                "40 * GlobalVariable(MusicOn)"
               ]
             }
           ]
@@ -1383,7 +1450,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "3c6d747c-a649-4375-a4d1-28ec45b42a1e",
+          "persistentUuid": "5774fa2f-d75a-4ec2-9077-ed06c7431267",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1399,7 +1466,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "bb5391c0-90d4-48cb-9fc6-73b3dfd136b8",
+          "persistentUuid": "25c1bbd3-cf65-4c90-82eb-2cc76348e145",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -1415,7 +1482,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "8b49f476-9c87-42fd-974c-15fd3bf6dfc5",
+          "persistentUuid": "f87312ee-724f-46a4-a74e-58ea8d70e2e8",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -1431,7 +1498,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "0a1b28e6-4d26-49c2-bd4f-9e74b1a10fc3",
+          "persistentUuid": "5161598e-9e38-4e7e-b7da-25842fc6c279",
           "width": 0,
           "x": 400,
           "y": 560,
@@ -1447,7 +1514,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "f38fd309-cd5e-4a48-8bc7-814f1f27eb41",
+          "persistentUuid": "adef2ffe-85fd-49b0-80aa-561e4eaf7cbc",
           "width": 0,
           "x": 600,
           "y": 560,
@@ -1463,7 +1530,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "d36750fe-3a22-4065-8aab-bba71fc79ec1",
+          "persistentUuid": "d6ebf703-e72a-4f1b-90d2-66221b43753d",
           "width": 0,
           "x": 120,
           "y": 450,
@@ -1479,7 +1546,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "50b70422-1df0-41d2-8f0e-49fbb12fb417",
+          "persistentUuid": "753d5fd9-7e0d-43db-8057-4e14f21feed3",
           "width": 0,
           "x": 360,
           "y": 380,
@@ -1495,7 +1562,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "52d703c2-36a2-4385-b09c-2b0b7f17b640",
+          "persistentUuid": "29c16f95-6ed5-4521-a9e4-fc29656bf974",
           "width": 0,
           "x": 560,
           "y": 440,
@@ -1511,7 +1578,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "a6f30994-ae8a-4a24-b637-3a9770cd69c4",
+          "persistentUuid": "bd6fc02f-72f4-4b3c-bf37-ccacc5abd634",
           "width": 0,
           "x": 300,
           "y": 260,
@@ -1527,7 +1594,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "cafe3646-e32f-41f1-851c-fb9561fed614",
+          "persistentUuid": "db9513b1-4ee7-404b-bb49-eac72f98d23f",
           "width": 0,
           "x": 180,
           "y": 416,
@@ -1543,7 +1610,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "30471010-8fd4-47ea-b138-52aaab7f72cc",
+          "persistentUuid": "9d491636-cfeb-4e4c-93cf-788a055ed5d5",
           "width": 0,
           "x": 420,
           "y": 346,
@@ -1559,7 +1626,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c760285e-4c1d-46d0-973d-9aff94e59938",
+          "persistentUuid": "e436d0a6-8b1c-4918-8441-0d2f08ccf8d6",
           "width": 0,
           "x": 620,
           "y": 406,
@@ -1575,7 +1642,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "b32a9e03-6dfe-42b3-a09c-946182e4ad3f",
+          "persistentUuid": "26bf2f5b-f1f4-416d-9ec9-6d1452eda1a4",
           "width": 0,
           "x": 360,
           "y": 226,
@@ -1591,7 +1658,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c632bc64-84d9-48b2-beb7-145d20a857da",
+          "persistentUuid": "67af5daa-4388-4437-9dc9-26730ccdfb16",
           "width": 0,
           "x": 260,
           "y": 526,
@@ -1607,7 +1674,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1b99d178-1c8f-4ed8-9350-d059a7628435",
+          "persistentUuid": "709f58c5-28a6-4d6b-be59-c9474632a86c",
           "width": 0,
           "x": 700,
           "y": 526,
@@ -1623,7 +1690,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "d87182c9-cbc0-4abd-a4f8-ce446dd14b76",
+          "persistentUuid": "b6ee420f-83d6-4156-bb9f-48c6a8703a55",
           "width": 0,
           "x": 470,
           "y": 544,
@@ -1639,7 +1706,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "9ce384e4-d7e8-4eca-a17b-265ee5eceab9",
+          "persistentUuid": "07d32b77-44a8-4942-8fbf-28cac04eae23",
           "width": 0,
           "x": 740,
           "y": 496,
@@ -1655,7 +1722,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "3bf29c6a-3d7d-4fb9-a34e-92bae6942605",
+          "persistentUuid": "68ea0a43-28fc-4899-acd5-640de3a9fce0",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -1671,7 +1738,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "852df94c-6ea6-4fca-b1ec-7960b86419cf",
+          "persistentUuid": "37d8b864-66e2-48ba-b8b5-b2cd46fe579f",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -1687,7 +1754,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "66ef236e-aaa5-4a44-b0ba-2aad028a8fd9",
+          "persistentUuid": "0da99315-87ed-498b-bfcf-5f8a3c12256e",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -1703,7 +1770,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "9adad29e-66d2-4ab2-81f1-e4657b228c78",
+          "persistentUuid": "d6043cf1-fd86-40f3-83e5-2e47c973d937",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -1719,7 +1786,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "424ca6c2-499f-4986-ab9b-1fab25765710",
+          "persistentUuid": "cb3dd7e3-8e8b-43ea-b5b4-31ceee9cb0ad",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1734,8 +1801,24 @@
           "customSize": false,
           "height": 0,
           "layer": "",
+          "name": "SettingsButton",
+          "persistentUuid": "87d552a0-112e-45b7-a9ea-dbcbe230dbe4",
+          "width": 0,
+          "x": 330,
+          "y": 14,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "92c670b6-a281-4cfd-9ced-681fd817b199",
+          "persistentUuid": "1dd6849d-d058-4f9f-b293-71626d0123e8",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -1751,7 +1834,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "80023b0b-22fc-4faf-87fb-26f42990f768",
+          "persistentUuid": "bd8ca275-1993-4b2e-99d5-8f82b3c595f0",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -1767,7 +1850,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "ba9efd21-975f-4f9f-b436-72f55b52ec6c",
+          "persistentUuid": "a8e90f81-446f-41dd-8a9f-31ba4f5e0a3a",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -1783,7 +1866,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "abe02385-87dc-47e2-998e-fe0986fc46c0",
+          "persistentUuid": "36728551-1f48-4be0-86db-86c659c48164",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -1799,7 +1882,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "080d33f6-374c-4e58-8da7-89c18b399f65",
+          "persistentUuid": "6d001621-3f5e-4e7b-afb2-bacd2a0baefb",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -1815,7 +1898,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "ab9a1ffd-f730-48bd-94ad-a488f7bedf20",
+          "persistentUuid": "522e3232-6b18-423e-8c5b-d9e70e2e74ad",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -1831,7 +1914,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "e01844df-0e09-4eb0-86e2-e9b83730b582",
+          "persistentUuid": "46969b54-4681-41b0-ac14-2c31db64dea3",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -1847,7 +1930,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c6b684a2-d77d-45fe-bf60-b17859a1803c",
+          "persistentUuid": "85d8d5b0-2c20-41cb-895e-5959b779aa4f",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -1863,7 +1946,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "f0690e43-f8d6-49bc-9b7e-54ae70f27068",
+          "persistentUuid": "acda344f-d54c-4d02-ba25-e53f02284a53",
           "width": 0,
           "x": 800,
           "y": 560,
@@ -1879,7 +1962,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "20a5eeae-22ed-452e-a3d3-403e5dcbaff3",
+          "persistentUuid": "77eafee6-38bd-4c56-af55-ad3bc981ff5e",
           "width": 0,
           "x": 1000,
           "y": 560,
@@ -1895,7 +1978,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "766d3570-45e0-41a1-8beb-bcdc25fd7d53",
+          "persistentUuid": "b08d53af-5180-47a7-9d3d-baeaa0d95a3b",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -1911,7 +1994,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "b765b4c0-0e91-43ad-9582-83f215eeb5ea",
+          "persistentUuid": "72f8bd1f-976c-459b-8a7b-1873e471b1c6",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -2698,6 +2781,49 @@
         },
         {
           "assetStoreId": "",
+          "name": "SettingsButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ SETTINGS ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ SETTINGS ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
           "name": "CompleteText",
           "type": "TextObject::Text",
           "variables": [],
@@ -2940,13 +3066,14 @@
           "actions": [
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
                 "background_music.wav",
+                "1",
                 "yes",
-                "40",
+                "40 * GlobalVariable(MusicOn)",
                 "1"
               ]
             },
@@ -3142,7 +3269,7 @@
                 "",
                 "jump.wav",
                 "",
-                "70",
+                "70 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -3409,7 +3536,7 @@
                 "",
                 "coin.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -3507,7 +3634,7 @@
                 "",
                 "hurt.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -3580,7 +3707,7 @@
                 "",
                 "hurt.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -3683,7 +3810,7 @@
                 "",
                 "win.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             },
@@ -3787,7 +3914,7 @@
                 "",
                 "game_over.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             },
@@ -4344,6 +4471,57 @@
             "textG": 0,
             "textR": 0
           },
+          "comment": "IN-GAME SETTINGS: clicking SETTINGS pauses this level and opens the Settings scene; BACK resumes it.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "SettingsButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PushScene"
+              },
+              "parameters": [
+                "",
+                "\"Settings\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
           "comment": "ENTERING THE DOOR: after touching the open door the Player stands in the doorway and fades out for 1.5 s (WinTimer), then the next level starts. After the last level: ALL LEVELS COMPLETED.",
           "comment2": ""
         },
@@ -4443,7 +4621,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "SOUND / MUTE: press M (or click 'Sound: ON/OFF' on the home page) to mute or unmute. Global variable Muted: 0 = sound on, 1 = muted. The global volume follows it in every scene.",
+          "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
           "comment2": ""
         },
         {
@@ -4466,65 +4644,36 @@
                 "value": "ModVarGlobal"
               },
               "parameters": [
-                "Muted",
+                "MusicOn",
                 "=",
-                "1 - GlobalVariable(Muted)"
+                "1 - GlobalVariable(MusicOn)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "GlobalVariable(MusicOn)"
               ]
             }
           ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "VarGlobal"
-              },
-              "parameters": [
-                "Muted",
-                "=",
-                "0"
-              ]
-            }
-          ],
+          "conditions": [],
           "actions": [
             {
               "type": {
-                "value": "SetGlobalVolume"
+                "value": "SetMusicChannelVolume"
               },
               "parameters": [
                 "",
+                "1",
                 "=",
-                "100"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "VarGlobal"
-              },
-              "parameters": [
-                "Muted",
-                "=",
-                "1"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetGlobalVolume"
-              },
-              "parameters": [
-                "",
-                "=",
-                "0"
+                "40 * GlobalVariable(MusicOn)"
               ]
             }
           ]
@@ -4652,7 +4801,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "004106e7-165a-400d-8fdc-ab1ba98c1527",
+          "persistentUuid": "e05ed54b-4556-40fa-9768-e9b2f99c4993",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -4668,7 +4817,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "a7a35720-fcaa-4df2-a41b-b7bb0fa8379c",
+          "persistentUuid": "c7973f14-c4d2-4fb3-8bcc-59788d52aefa",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -4684,7 +4833,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "7e682edf-6c44-4e62-838e-3ff6078a7542",
+          "persistentUuid": "f373bbf2-88ce-4602-b4c1-c50ddd7b34f8",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -4700,7 +4849,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "ac6673ec-0b84-4ac0-85c4-60e505b5b8bd",
+          "persistentUuid": "690bb21b-fddc-4265-a7b3-f68824217c2b",
           "width": 0,
           "x": 480,
           "y": 560,
@@ -4716,7 +4865,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "da6bf089-c5db-4af5-815e-845be6fa53c8",
+          "persistentUuid": "8abcc682-65a4-4abe-bac1-01a3a55169ef",
           "width": 0,
           "x": 680,
           "y": 560,
@@ -4732,7 +4881,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "239054e9-c382-465b-9bb1-7189783ae1b3",
+          "persistentUuid": "c4878ff7-5ceb-4de6-9811-c8b0cc3d1608",
           "width": 0,
           "x": 100,
           "y": 450,
@@ -4748,7 +4897,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "d2568c93-9cb9-469c-ad37-9f946b2a1259",
+          "persistentUuid": "c73ecff0-954b-47cb-824b-d0790dd07b8e",
           "width": 0,
           "x": 300,
           "y": 360,
@@ -4764,7 +4913,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "7e975700-c469-4ca9-9bea-214e13f1feb7",
+          "persistentUuid": "0e5d1b2d-c8a1-43b2-8539-e32c33abe591",
           "width": 0,
           "x": 520,
           "y": 440,
@@ -4780,7 +4929,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "80867b39-c293-4497-89a0-30fedea52197",
+          "persistentUuid": "49ecc6e3-43df-4a68-af05-fde69675bda9",
           "width": 0,
           "x": 600,
           "y": 300,
@@ -4796,7 +4945,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "c6003959-978f-47be-9d61-fd7cefe02a8f",
+          "persistentUuid": "e09de5cc-aef2-4d7c-9b9f-1b3d5bad3436",
           "width": 0,
           "x": 360,
           "y": 220,
@@ -4812,7 +4961,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "839ed79a-5643-400c-a63d-52baef569040",
+          "persistentUuid": "b49165a5-bbc8-43cd-9179-80ee97808827",
           "width": 0,
           "x": 110,
           "y": 250,
@@ -4828,7 +4977,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6a852963-4af1-49eb-a171-f6c6f1e05ac1",
+          "persistentUuid": "0a2d36af-afbe-407e-82c2-6e152907ad6b",
           "width": 0,
           "x": 168,
           "y": 416,
@@ -4844,7 +4993,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "9012090e-efac-4f4f-8b38-e17dd1573a34",
+          "persistentUuid": "e81272ea-f95c-4b9a-9d00-457156a6b26f",
           "width": 0,
           "x": 368,
           "y": 326,
@@ -4860,7 +5009,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "9a18f3f6-2dff-4dcd-8587-183a50d03f92",
+          "persistentUuid": "09cf58e5-1652-4eac-afc4-06244868029e",
           "width": 0,
           "x": 588,
           "y": 406,
@@ -4876,7 +5025,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1d3a1a18-d06a-4680-92db-da41fcdf3a64",
+          "persistentUuid": "93e03a36-efb4-43c4-8280-47cc3cc13b52",
           "width": 0,
           "x": 668,
           "y": 266,
@@ -4892,7 +5041,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1943b687-e181-43c3-b00a-ee141428026b",
+          "persistentUuid": "15983dd1-f9f8-4aad-8f5f-bae5e84b10a3",
           "width": 0,
           "x": 178,
           "y": 216,
@@ -4908,7 +5057,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "313a01a4-f205-409c-bb70-4ac0e597670a",
+          "persistentUuid": "1a9a77a2-c03a-4e5c-a33f-1ba4c81e4a58",
           "width": 0,
           "x": 250,
           "y": 526,
@@ -4924,7 +5073,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "a68dd295-fe77-410c-b341-dc586dcdfca1",
+          "persistentUuid": "bd0c9b1b-0e69-4ecf-b59c-9f5abdc5a66a",
           "width": 0,
           "x": 720,
           "y": 526,
@@ -4940,7 +5089,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "d9452cef-7a15-4b20-921b-7e40a8ed2662",
+          "persistentUuid": "ebf153e0-4b34-41e3-8cf1-937023ade973",
           "width": 0,
           "x": 30,
           "y": 526,
@@ -4956,7 +5105,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "2b6d4d38-07c5-45da-978f-e537869aa26d",
+          "persistentUuid": "3ea7c7aa-7f53-4571-b813-87e1da87a594",
           "width": 0,
           "x": 300,
           "y": 544,
@@ -4972,7 +5121,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "e80ec56c-921d-4b3f-bcad-a89aef116be4",
+          "persistentUuid": "36967d93-5677-4b56-9821-34c2324c591a",
           "width": 0,
           "x": 600,
           "y": 544,
@@ -4988,7 +5137,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "6c928991-db19-4311-b1b8-eb981f519954",
+          "persistentUuid": "4388dad1-48ff-466a-b13d-85d060479157",
           "width": 0,
           "x": 416,
           "y": 156,
@@ -5004,7 +5153,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "8a7b72e2-dc28-4aa9-b2a0-5a7a77914916",
+          "persistentUuid": "dbac009d-2d92-4e8e-9e60-06ac30216d69",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -5020,7 +5169,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "2f9e410d-81e5-4dfb-9dbb-c5c7ae4bb874",
+          "persistentUuid": "49e47b4d-a6fe-4260-9c15-1ba1fde0bf6b",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -5036,7 +5185,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "97e97b60-e3d1-4eb6-b80e-e17ef638217a",
+          "persistentUuid": "18c0f170-ae3c-4ed9-b43f-30f435869b9d",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -5052,7 +5201,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "ffdb6bfc-bcdf-432a-8e53-0503796a6a1c",
+          "persistentUuid": "a21822f6-9945-4178-a59d-706636efcabb",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -5068,7 +5217,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "8fcb3434-e7bb-4d9e-bf7f-7bfbb6b26689",
+          "persistentUuid": "b951351d-d0c2-442b-89fb-aa90b96f1e80",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -5083,8 +5232,24 @@
           "customSize": false,
           "height": 0,
           "layer": "",
+          "name": "SettingsButton",
+          "persistentUuid": "5a644e10-5140-4f5e-a6a6-cece0c2541e1",
+          "width": 0,
+          "x": 330,
+          "y": 14,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "f412907e-a914-4af0-9517-01687a513872",
+          "persistentUuid": "4c9ff7f7-ab75-4b76-86ad-e6b2a1ecae79",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -5100,7 +5265,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "dbf5a0a5-d342-4bb4-a7ce-6af7e5c47342",
+          "persistentUuid": "30cfdf72-be33-4d8d-9566-72c68b09a8d8",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -5116,7 +5281,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "80d6e435-4dff-433e-aec1-32673aca0115",
+          "persistentUuid": "63e92237-edad-4057-aa39-b8d667b6e910",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -5132,7 +5297,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "d40664b7-dae4-44d2-9cf9-971d814f912b",
+          "persistentUuid": "2eba74a8-9093-4215-be5f-af291ec77943",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -5148,7 +5313,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "39149c6f-9acd-4737-91ea-46edb5877d3e",
+          "persistentUuid": "87ad4697-3900-4d44-a357-f170dbb0b237",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -5164,7 +5329,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "9bfc22c2-c742-4f49-b66c-0f0632548299",
+          "persistentUuid": "56fd40e7-1636-4157-ae8a-bae9d9d06e17",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -5180,7 +5345,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "1dffab80-730b-43f9-9d63-ba720c68f6ce",
+          "persistentUuid": "c850de20-6547-4ac2-bf7e-0f902ce0a76a",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -5196,7 +5361,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "80f3ab22-21e6-40ac-8063-779e168057a7",
+          "persistentUuid": "d3e86fa1-aa2d-48a3-a361-6ac3e14fe78c",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -5212,7 +5377,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "12bf8012-f4f4-4f90-8d2e-be2132705b56",
+          "persistentUuid": "a1c67273-69c2-468d-8722-deb333ff164b",
           "width": 0,
           "x": 880,
           "y": 560,
@@ -5228,7 +5393,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "eca48f06-2d05-4f7d-bd64-96d6ccb003af",
+          "persistentUuid": "ebb551c8-a2ed-4c7c-bb5d-914e03322439",
           "width": 0,
           "x": 1080,
           "y": 560,
@@ -5244,7 +5409,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "9e952744-3eb5-4e19-8d3d-f684ce53dc76",
+          "persistentUuid": "5cb50639-2c5a-4e09-bcb1-c6640618a77c",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -5260,7 +5425,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "4f8bb26b-6b50-4fe9-80f1-dac1c88b3cfb",
+          "persistentUuid": "5c9dfef5-bd60-44cf-9f3d-02e20772418c",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -6047,6 +6212,49 @@
         },
         {
           "assetStoreId": "",
+          "name": "SettingsButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ SETTINGS ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ SETTINGS ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
           "name": "CompleteText",
           "type": "TextObject::Text",
           "variables": [],
@@ -6289,13 +6497,14 @@
           "actions": [
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
                 "background_music.wav",
+                "1",
                 "yes",
-                "40",
+                "40 * GlobalVariable(MusicOn)",
                 "1"
               ]
             },
@@ -6491,7 +6700,7 @@
                 "",
                 "jump.wav",
                 "",
-                "70",
+                "70 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -6758,7 +6967,7 @@
                 "",
                 "coin.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -6856,7 +7065,7 @@
                 "",
                 "hurt.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -6929,7 +7138,7 @@
                 "",
                 "hurt.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -7032,7 +7241,7 @@
                 "",
                 "win.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             },
@@ -7136,7 +7345,7 @@
                 "",
                 "game_over.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             },
@@ -7693,6 +7902,57 @@
             "textG": 0,
             "textR": 0
           },
+          "comment": "IN-GAME SETTINGS: clicking SETTINGS pauses this level and opens the Settings scene; BACK resumes it.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "SettingsButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PushScene"
+              },
+              "parameters": [
+                "",
+                "\"Settings\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
           "comment": "ENTERING THE DOOR: after touching the open door the Player stands in the doorway and fades out for 1.5 s (WinTimer), then the next level starts. After the last level: ALL LEVELS COMPLETED.",
           "comment2": ""
         },
@@ -7792,7 +8052,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "SOUND / MUTE: press M (or click 'Sound: ON/OFF' on the home page) to mute or unmute. Global variable Muted: 0 = sound on, 1 = muted. The global volume follows it in every scene.",
+          "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
           "comment2": ""
         },
         {
@@ -7815,65 +8075,36 @@
                 "value": "ModVarGlobal"
               },
               "parameters": [
-                "Muted",
+                "MusicOn",
                 "=",
-                "1 - GlobalVariable(Muted)"
+                "1 - GlobalVariable(MusicOn)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "GlobalVariable(MusicOn)"
               ]
             }
           ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "VarGlobal"
-              },
-              "parameters": [
-                "Muted",
-                "=",
-                "0"
-              ]
-            }
-          ],
+          "conditions": [],
           "actions": [
             {
               "type": {
-                "value": "SetGlobalVolume"
+                "value": "SetMusicChannelVolume"
               },
               "parameters": [
                 "",
+                "1",
                 "=",
-                "100"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "VarGlobal"
-              },
-              "parameters": [
-                "Muted",
-                "=",
-                "1"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "SetGlobalVolume"
-              },
-              "parameters": [
-                "",
-                "=",
-                "0"
+                "40 * GlobalVariable(MusicOn)"
               ]
             }
           ]
@@ -8007,7 +8238,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "a05b3cb3-250f-46cd-8563-2933f301a12e",
+          "persistentUuid": "adcd651a-c392-49a7-b746-73ddc15a7748",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -8023,7 +8254,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "64c3afe3-3434-4031-acde-0f0c1b59529e",
+          "persistentUuid": "4c598b18-6ae9-40af-a3b9-a946e71607a6",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -8039,7 +8270,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "205b02fe-d279-4f05-8190-99db2994972c",
+          "persistentUuid": "46cd454a-97bb-4c7c-b26b-4340a68cc28d",
           "width": 0,
           "x": 300,
           "y": 560,
@@ -8055,7 +8286,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "274eb3db-da29-48ce-a002-343bd15e1325",
+          "persistentUuid": "8d30efa8-235c-4c22-8f20-13bdeac73b08",
           "width": 0,
           "x": 640,
           "y": 560,
@@ -8071,7 +8302,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "59987017-a020-48fb-b02a-4345da746de6",
+          "persistentUuid": "273b7d7d-c2fe-4a01-85ad-b10fe215bd9f",
           "width": 0,
           "x": 60,
           "y": 440,
@@ -8087,7 +8318,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "1c79a17e-cc6a-4512-a31f-bdb92467e2f0",
+          "persistentUuid": "09228367-d1b3-48e2-b687-76dab60a684b",
           "width": 0,
           "x": 240,
           "y": 340,
@@ -8103,7 +8334,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "2e49fa6f-cc0b-43cc-9773-3393b2fe2922",
+          "persistentUuid": "e189093b-cf53-4a33-8d99-f0b0b674a7f4",
           "width": 0,
           "x": 470,
           "y": 420,
@@ -8119,7 +8350,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "dce5b4f0-c466-4026-b970-f9c3e12c0ed8",
+          "persistentUuid": "05bb9a82-fb79-4fa1-a678-9f1677643279",
           "width": 0,
           "x": 560,
           "y": 300,
@@ -8135,7 +8366,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "9db2b3cd-574a-4b19-befc-4bef4092f127",
+          "persistentUuid": "c633cd81-ef19-473d-91ad-1eaa07db60b0",
           "width": 0,
           "x": 380,
           "y": 200,
@@ -8151,7 +8382,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "d3446dcf-f68a-4c71-abb6-1c8ded49e00e",
+          "persistentUuid": "3dc9aef6-9324-48a6-8896-63054ecbd63c",
           "width": 0,
           "x": 40,
           "y": 190,
@@ -8167,7 +8398,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "496c5e84-d436-4ad8-b9cb-375e99d66d0a",
+          "persistentUuid": "1986e684-25b0-4e25-a84e-9e72e073e71b",
           "width": 0,
           "x": 620,
           "y": 140,
@@ -8183,7 +8414,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "7069711c-c06d-4282-a095-6b1ba4a28360",
+          "persistentUuid": "8222ff74-e3ba-48b2-92d3-b63ee105dd45",
           "width": 0,
           "x": 10,
           "y": 526,
@@ -8199,7 +8430,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "4ca4f8e4-46f0-4dbe-bd9c-42ce4916704b",
+          "persistentUuid": "c5b33814-60b8-427e-a3fd-176e048c3324",
           "width": 0,
           "x": 400,
           "y": 526,
@@ -8215,7 +8446,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "ff61cf2f-0344-4672-b616-34a812baeec4",
+          "persistentUuid": "0000d78f-b5bc-47bb-8726-eb9226d01098",
           "width": 0,
           "x": 740,
           "y": 526,
@@ -8231,7 +8462,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "858e116f-7bed-4c16-bfc5-063397267b1c",
+          "persistentUuid": "380deebb-c2a7-45a2-a07f-c8180fe9250d",
           "width": 0,
           "x": 128,
           "y": 406,
@@ -8247,7 +8478,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "9641ff30-f1ee-4e94-ab4c-0e8c768a4c64",
+          "persistentUuid": "6c0f036c-4097-4c73-8ad7-60354a221cb4",
           "width": 0,
           "x": 308,
           "y": 306,
@@ -8263,7 +8494,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "2eb76876-7bfb-4d4f-a6c7-44a9adfe25d5",
+          "persistentUuid": "1350c6a0-8691-45ae-8467-85faf1d62878",
           "width": 0,
           "x": 538,
           "y": 386,
@@ -8279,7 +8510,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "4a8bd42c-3944-4647-89f4-538a8e2f5c79",
+          "persistentUuid": "f8a842c4-6594-4cbd-9a39-bba040d13065",
           "width": 0,
           "x": 590,
           "y": 266,
@@ -8295,7 +8526,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "0c9d9c6d-b8c5-43e7-9b90-0df291fad9f5",
+          "persistentUuid": "619134f8-99eb-40bc-ae23-6e209fdedce0",
           "width": 0,
           "x": 448,
           "y": 166,
@@ -8311,7 +8542,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "3c1de3a7-51e3-4325-81bd-74237dcb3ca0",
+          "persistentUuid": "958474a6-218d-497a-a151-0c59367d3f4e",
           "width": 0,
           "x": 108,
           "y": 156,
@@ -8327,7 +8558,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "21214882-a74e-4d0b-9922-fec90a3ea310",
+          "persistentUuid": "8bc677cc-c5be-48fa-bbae-4b859862e614",
           "width": 0,
           "x": 650,
           "y": 106,
@@ -8343,7 +8574,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "f56eddd2-b5e9-4f67-b89c-047ea4b84f49",
+          "persistentUuid": "13c2cfd0-6b42-4404-a8e0-843aec83b32b",
           "width": 0,
           "x": 150,
           "y": 544,
@@ -8359,7 +8590,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "4ffabd50-89e0-40a2-be22-df54bbb3e2da",
+          "persistentUuid": "f5523e25-c523-463d-a0bd-f653f6093b3f",
           "width": 0,
           "x": 690,
           "y": 544,
@@ -8375,7 +8606,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "f9220710-07ca-42e8-a998-9a00f0113c60",
+          "persistentUuid": "d7364614-5414-4144-84ef-52d1e2cab49b",
           "width": 0,
           "x": 380,
           "y": 544,
@@ -8404,7 +8635,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "512e4cd0-3674-402b-82de-c595bc8e1476",
+          "persistentUuid": "981104e3-72f4-4207-972a-1e481e61073b",
           "width": 0,
           "x": 620,
           "y": 284,
@@ -8433,7 +8664,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "b4f357f1-4157-48c5-8096-a57acbc11e8c",
+          "persistentUuid": "31ce1d2e-4e9f-4be7-a03f-42157f6530a7",
           "width": 0,
           "x": 720,
           "y": 76,
@@ -8449,7 +8680,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "c80a7f37-8257-49ba-a947-9277071968e5",
+          "persistentUuid": "38dd64e0-cd39-43d6-b64b-d2d0ae568dcf",
           "width": 0,
           "x": 40,
           "y": 480,
@@ -8465,7 +8696,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "b5f6285a-931e-4c4d-bfdf-25fa760362c6",
+          "persistentUuid": "4dbccc0e-a83b-4d5a-a137-2234ccf18d84",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -8481,7 +8712,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "7aed5375-a9f7-4100-9654-6be5e78e6d0e",
+          "persistentUuid": "365ae997-380f-4dc6-92a2-5f88a843bd20",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -8497,7 +8728,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "3b8b5476-5bf6-4ff6-944c-490b1905b817",
+          "persistentUuid": "dae45539-5cca-4c7f-9cc9-06b23b5ea516",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -8513,7 +8744,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "7dcb05b3-62f9-49ee-be29-9d9655845410",
+          "persistentUuid": "e03f3a40-eb77-4ebd-ab5d-86aa720b4649",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -8528,8 +8759,24 @@
           "customSize": false,
           "height": 0,
           "layer": "",
+          "name": "SettingsButton",
+          "persistentUuid": "d4f3ec23-a440-41ac-b1ea-5fc55756c16d",
+          "width": 0,
+          "x": 330,
+          "y": 14,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "00c1b05d-f434-4c9e-b3a8-9b5a3d7954ef",
+          "persistentUuid": "5c235c67-eda9-4fc6-ba51-c64521ec2134",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -8545,7 +8792,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "5b574b3e-d59f-4678-888a-033e1c379010",
+          "persistentUuid": "28e95f1f-c52e-41e9-b452-f7bfdcbe65b2",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -8561,7 +8808,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "13829d09-24d8-449a-8afb-b4a4e23564f8",
+          "persistentUuid": "114f46b7-cb4f-4331-9638-87a134523c45",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -8577,7 +8824,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "4b730fe2-68c7-4b50-944f-781e72359121",
+          "persistentUuid": "da2e9f5a-1695-4ab9-9c6f-a144137c674d",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -8593,7 +8840,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "1e01f5a1-f14d-48ac-a4b4-d782e034044f",
+          "persistentUuid": "ec173bf5-ba7d-4a4c-857c-17e96929c180",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -8609,7 +8856,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "44421494-3112-47cc-85c6-fd9f8f32f14f",
+          "persistentUuid": "183244d2-cb43-4e87-af20-5862fa9e340c",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -8625,7 +8872,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c3bff6c1-39f8-4a38-81c7-599bcece43ac",
+          "persistentUuid": "930df5fa-7ae9-4328-8bb4-b0c16001fa2a",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -8641,7 +8888,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "aea888a3-eb7e-45a6-a740-d9a7a37afcb4",
+          "persistentUuid": "b4e4b425-73c2-48cb-a0c0-001713dfbde4",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -8657,7 +8904,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "646bebf9-83bf-4ab0-8717-77f4e3e2a06b",
+          "persistentUuid": "c164c5cb-f384-4b2a-9cd0-a1bcc0319f41",
           "width": 0,
           "x": 840,
           "y": 560,
@@ -8673,7 +8920,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "5d7ba338-f861-46bd-aa33-75db2431b922",
+          "persistentUuid": "dccad90a-bc09-4295-8c63-b9a29f11d30a",
           "width": 0,
           "x": 1040,
           "y": 560,
@@ -8689,7 +8936,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "d6a00ecd-429a-429d-b674-a1eb2b1fa625",
+          "persistentUuid": "5e8974b6-7f5c-43f5-a4b8-17982af74da7",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -8705,7 +8952,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "9c6e5dd3-7328-4e24-99e3-4693a7bbdf92",
+          "persistentUuid": "c3639153-0ca9-446e-8294-fbf4d0222833",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -8721,7 +8968,7 @@
           "height": 0,
           "layer": "",
           "name": "TimeText",
-          "persistentUuid": "9fa52803-b312-4892-93cd-20ae5a35cee3",
+          "persistentUuid": "b2344bc2-bf9b-4d22-bc00-ab9117321d67",
           "width": 0,
           "x": 600,
           "y": 42,
@@ -9508,6 +9755,49 @@
         },
         {
           "assetStoreId": "",
+          "name": "SettingsButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ SETTINGS ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ SETTINGS ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
           "name": "CompleteText",
           "type": "TextObject::Text",
           "variables": [],
@@ -9847,13 +10137,14 @@
           "actions": [
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
                 "background_music.wav",
+                "1",
                 "yes",
-                "40",
+                "40 * GlobalVariable(MusicOn)",
                 "1"
               ]
             },
@@ -10049,7 +10340,7 @@
                 "",
                 "jump.wav",
                 "",
-                "70",
+                "70 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -10316,7 +10607,7 @@
                 "",
                 "coin.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -10414,7 +10705,7 @@
                 "",
                 "hurt.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -10487,7 +10778,7 @@
                 "",
                 "hurt.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -10590,7 +10881,7 @@
                 "",
                 "win.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             },
@@ -10694,7 +10985,7 @@
                 "",
                 "game_over.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             },
@@ -11251,6 +11542,57 @@
             "textG": 0,
             "textR": 0
           },
+          "comment": "IN-GAME SETTINGS: clicking SETTINGS pauses this level and opens the Settings scene; BACK resumes it.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "SettingsButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PushScene"
+              },
+              "parameters": [
+                "",
+                "\"Settings\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
           "comment": "ENTERING THE DOOR: after touching the open door the Player stands in the doorway and fades out for 1.5 s (WinTimer), then the next level starts. After the last level: ALL LEVELS COMPLETED.",
           "comment2": ""
         },
@@ -11515,7 +11857,7 @@
                 "",
                 "hurt.wav",
                 "",
-                "100",
+                "100 * GlobalVariable(SoundOn)",
                 "1"
               ]
             }
@@ -11637,7 +11979,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "SOUND / MUTE: press M (or click 'Sound: ON/OFF' on the home page) to mute or unmute. Global variable Muted: 0 = sound on, 1 = muted. The global volume follows it in every scene.",
+          "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
           "comment2": ""
         },
         {
@@ -11660,12 +12002,592 @@
                 "value": "ModVarGlobal"
               },
               "parameters": [
-                "Muted",
+                "MusicOn",
                 "=",
-                "1 - GlobalVariable(Muted)"
+                "1 - GlobalVariable(MusicOn)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "GlobalVariable(MusicOn)"
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetMusicChannelVolume"
+              },
+              "parameters": [
+                "",
+                "1",
+                "=",
+                "40 * GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior"
+        },
+        {
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior"
+        }
+      ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "Settings",
+      "name": "Settings",
+      "r": 150,
+      "v": 200,
+      "g": 200,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": false,
+      "title": "",
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 1,
+        "windowMask": false
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Background",
+          "persistentUuid": "0e174d21-28cb-477e-aa40-9970d5e3b5c7",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 0,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Overlay",
+          "persistentUuid": "5b1c0b39-c054-4f08-8a81-7f8ff1d2d33d",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TitleText",
+          "persistentUuid": "941f2fd5-bd09-436d-a4c2-61c0336f0a23",
+          "width": 0,
+          "x": 264,
+          "y": 28,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "BackButton",
+          "persistentUuid": "9c87597a-454b-476a-841b-a03fbc2904b9",
+          "width": 0,
+          "x": 330,
+          "y": 530,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "SoundToggle",
+          "persistentUuid": "52627b28-53f7-49ab-b42f-f7f83cd3d06a",
+          "width": 0,
+          "x": 240,
+          "y": 120,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "MusicToggle",
+          "persistentUuid": "ad750fde-15d9-44f9-b99b-03b73f7deb50",
+          "width": 0,
+          "x": 300,
+          "y": 175,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "AboutTitle",
+          "persistentUuid": "d790fbc6-3018-46e3-abff-4da102ace2c2",
+          "width": 0,
+          "x": 320,
+          "y": 262,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "DescriptionText",
+          "persistentUuid": "f01f2007-71b6-4c12-9358-b6977efddf5d",
+          "width": 0,
+          "x": 110,
+          "y": 305,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Background",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "background.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Overlay",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "overlay.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "name": "TitleText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "SETTINGS",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 52,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "SETTINGS",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 52,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "BackButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ BACK ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 34,
+          "color": {
+            "r": 120,
+            "g": 255,
+            "b": 120
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ BACK ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 34,
+            "lineHeight": 0,
+            "color": "120;255;120"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "SoundToggle",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ Sound effects: ON ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ Sound effects: ON ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "MusicToggle",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ Music: ON ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ Music: ON ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "AboutTitle",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "DESCRIPTION",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "DESCRIPTION",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "DescriptionText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "Coin Jumper is a 2D platform game made with GDevelop.\nRun, jump and collect every coin to open the door,\nthrough three levels: Easy, Medium and Hard.\nSettings can also be opened during a level (top of the screen).\n\nCopyright \u00a9 2026 Aashish. All rights reserved.",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Coin Jumper is a 2D platform game made with GDevelop.\nRun, jump and collect every coin to open the door,\nthrough three levels: Easy, Medium and Hard.\nSettings can also be opened during a level (top of the screen).\n\nCopyright \u00a9 2026 Aashish. All rights reserved.",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "SETTINGS: opened with 'Pause and start a new scene', so BACK (or Esc) returns to where you were.",
+          "comment2": ""
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -11673,24 +12595,251 @@
             {
               "type": {
                 "inverted": false,
-                "value": "VarGlobal"
+                "value": "DepartScene"
               },
               "parameters": [
-                "Muted",
-                "=",
-                "0"
+                ""
               ]
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "SetGlobalVolume"
+                "value": "SetCameraCenterX"
               },
               "parameters": [
                 "",
                 "=",
-                "100"
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "150"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "BackButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PopScene"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "KeyReleased"
+              },
+              "parameters": [
+                "",
+                "Escape"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PopScene"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "SOUND and MUSIC toggles: click to switch on / off (1 - value). The text shows the current state.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "SoundToggle",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "1 - GlobalVariable(SoundOn)"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "coin.wav",
+                "",
+                "100 * GlobalVariable(SoundOn)",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "MusicToggle",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "MusicOn",
+                "=",
+                "1 - GlobalVariable(MusicOn)"
               ]
             }
           ]
@@ -11704,7 +12853,7 @@
                 "value": "VarGlobal"
               },
               "parameters": [
-                "Muted",
+                "SoundOn",
                 "=",
                 "1"
               ]
@@ -11713,12 +12862,758 @@
           "actions": [
             {
               "type": {
-                "value": "SetGlobalVolume"
+                "value": "TextObject::String"
+              },
+              "parameters": [
+                "SoundToggle",
+                "=",
+                "\"[ Sound effects: ON ]\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextObject::String"
+              },
+              "parameters": [
+                "SoundToggle",
+                "=",
+                "\"[ Sound effects: OFF ]\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarGlobal"
+              },
+              "parameters": [
+                "MusicOn",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextObject::String"
+              },
+              "parameters": [
+                "MusicToggle",
+                "=",
+                "\"[ Music: ON ]\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarGlobal"
+              },
+              "parameters": [
+                "MusicOn",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextObject::String"
+              },
+              "parameters": [
+                "MusicToggle",
+                "=",
+                "\"[ Music: OFF ]\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "KeyReleased"
+              },
+              "parameters": [
+                "",
+                "m"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "MusicOn",
+                "=",
+                "1 - GlobalVariable(MusicOn)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetMusicChannelVolume"
+              },
+              "parameters": [
+                "",
+                "1",
+                "=",
+                "40 * GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior"
+        },
+        {
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior"
+        }
+      ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "HowToPlay",
+      "name": "HowToPlay",
+      "r": 150,
+      "v": 200,
+      "g": 200,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": false,
+      "title": "",
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 1,
+        "windowMask": false
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Background",
+          "persistentUuid": "3b255a68-1344-42f8-b5bf-fccbe40c4088",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 0,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Overlay",
+          "persistentUuid": "c9be73be-d390-40fc-a15d-8d2ce0e7c3fb",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TitleText",
+          "persistentUuid": "29969082-ae41-4606-95d0-7ba40ea54c1d",
+          "width": 0,
+          "x": 213,
+          "y": 28,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "BackButton",
+          "persistentUuid": "32fcf64d-b9eb-439a-9a7e-3f8a0d6918f0",
+          "width": 0,
+          "x": 330,
+          "y": 530,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "InstructionsText",
+          "persistentUuid": "58735f28-8a38-4c77-88f0-7a32f6a922fa",
+          "width": 0,
+          "x": 95,
+          "y": 105,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Background",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "background.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Overlay",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "overlay.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "name": "TitleText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "HOW TO PLAY",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 52,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "HOW TO PLAY",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 52,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "BackButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ BACK ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 34,
+          "color": {
+            "r": 120,
+            "g": 255,
+            "b": 120
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ BACK ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 34,
+            "lineHeight": 0,
+            "color": "120;255;120"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "InstructionsText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "GOAL\nCollect every coin to unlock the door, then walk into the door.\n\nCONTROLS\nLeft / Right arrows  or  A / D  -  run\nUp arrow, W, Space or Shift  -  jump (hold it to jump higher)\nM  -  mute / unmute        Esc  -  back to the home page\n\nWATCH OUT\nSpikes and falling off the screen cost a life.\nHard has moving spikes and a 60-second timer.\nNo lives left = GAME OVER  (choose Retry or Home).\n\nFinish Easy, then Medium, then Hard to complete the game!",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 21,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "GOAL\nCollect every coin to unlock the door, then walk into the door.\n\nCONTROLS\nLeft / Right arrows  or  A / D  -  run\nUp arrow, W, Space or Shift  -  jump (hold it to jump higher)\nM  -  mute / unmute        Esc  -  back to the home page\n\nWATCH OUT\nSpikes and falling off the screen cost a life.\nHard has moving spikes and a 60-second timer.\nNo lives left = GAME OVER  (choose Retry or Home).\n\nFinish Easy, then Medium, then Hard to complete the game!",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 21,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "HOW TO PLAY: opened with 'Pause and start a new scene', so BACK (or Esc) returns to where you were.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "DepartScene"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
               },
               "parameters": [
                 "",
                 "=",
+                "400",
+                "",
                 "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "150"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "BackButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PopScene"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "KeyReleased"
+              },
+              "parameters": [
+                "",
+                "Escape"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PopScene"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "KeyReleased"
+              },
+              "parameters": [
+                "",
+                "m"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "MusicOn",
+                "=",
+                "1 - GlobalVariable(MusicOn)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetMusicChannelVolume"
+              },
+              "parameters": [
+                "",
+                "1",
+                "=",
+                "40 * GlobalVariable(MusicOn)"
               ]
             }
           ]

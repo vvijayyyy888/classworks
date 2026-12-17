@@ -4,6 +4,7 @@ Open game.json in GDevelop (File > Open), then press Preview. The game starts on
 
 Controls
   Menu:   press 1 / 2 / 3 (or click a level) to choose Easy, Medium or Hard
+          click "Sound: ON / OFF" (or press M anywhere) to mute / unmute
   Level:  Left / Right arrows or A / D to run, UP arrow, W, SPACE or Shift to jump
           GAME OVER -> RETRY and HOME buttons appear (click or tap them;
                        ENTER = retry, ESC = home also work)
@@ -34,6 +35,12 @@ How the levels differ (in variables and events)
   Hard adds a MovingSpikes object with object variables StartX and Range:
   X = StartX + Range * sin(TimeFromStart() * 2), so each spike slides back and forth.
   Touching it costs a life, the same as normal Spikes.
+
+Sound / mute
+  Global variable Muted (0 = on, 1 = muted). M or the SoundText on the home page flips it
+  (Muted = 1 - Muted); every scene sets the global volume to 100 or 0 to match.
+  To change the background music, replace assets/background_music.wav with another file
+  (same name), or add a new audio resource and pick it in each scene's PlayMusic action.
 
 Rubric coverage (unchanged from the original, now in every level scene)
 1. Organization & naming - Scenes Menu, Easy, Medium, Hard. Objects: Player, Ground,

@@ -279,7 +279,7 @@
       "v": 200,
       "g": 200,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "uiSettings": {
         "grid": false,
@@ -303,7 +303,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "38b822d7-3c2b-4c29-9262-5e20a0770d7f",
+          "persistentUuid": "f33c5c97-8f26-4f82-baa0-64b894f44f22",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -319,9 +319,9 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "da54833a-2df3-478d-8e86-a1fd11191461",
+          "persistentUuid": "8a60db99-d3c9-48d5-ba00-aaf32a69cf10",
           "width": 0,
-          "x": 200,
+          "x": 178,
           "y": 70,
           "zOrder": 10,
           "numberProperties": [],
@@ -334,59 +334,11 @@
           "customSize": false,
           "height": 0,
           "layer": "",
-          "name": "SubtitleText",
-          "persistentUuid": "4d5787a4-4825-4c80-85a7-fef56dfff292",
+          "name": "PlayButton",
+          "persistentUuid": "7f322253-8d9e-4d8c-9b97-b9b29400d530",
           "width": 0,
-          "x": 300,
-          "y": 170,
-          "zOrder": 10,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": [],
-          "locked": false
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "layer": "",
-          "name": "EasyText",
-          "persistentUuid": "5faba608-7230-4f55-b27a-9e8cc7dbc1fe",
-          "width": 0,
-          "x": 70,
-          "y": 240,
-          "zOrder": 10,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": [],
-          "locked": false
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "layer": "",
-          "name": "MediumText",
-          "persistentUuid": "cf8cec03-d36e-4b80-9a35-67fa50c93cfe",
-          "width": 0,
-          "x": 70,
-          "y": 300,
-          "zOrder": 10,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": [],
-          "locked": false
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "layer": "",
-          "name": "HardText",
-          "persistentUuid": "8f394757-859e-4433-85cd-207833035a37",
-          "width": 0,
-          "x": 70,
-          "y": 360,
+          "x": 302,
+          "y": 190,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -399,10 +351,10 @@
           "height": 0,
           "layer": "",
           "name": "HowToButton",
-          "persistentUuid": "bf32ae71-8ac2-4f7e-a01f-cad79c715851",
+          "persistentUuid": "6ca2b47e-b648-4b96-8670-6b1e9c1bfdb1",
           "width": 0,
-          "x": 120,
-          "y": 420,
+          "x": 278,
+          "y": 280,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -415,26 +367,10 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "cff1faa3-b357-42b7-8421-985a5cfd84e8",
+          "persistentUuid": "5fe9007a-9a4e-4435-86cd-da4f5bfe7e69",
           "width": 0,
-          "x": 440,
-          "y": 420,
-          "zOrder": 10,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": [],
-          "locked": false
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "layer": "",
-          "name": "HelpText",
-          "persistentUuid": "2bf8b5a0-59fc-4b89-8519-947e718b8978",
-          "width": 0,
-          "x": 207,
-          "y": 485,
+          "x": 306,
+          "y": 335,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -447,10 +383,26 @@
           "height": 0,
           "layer": "",
           "name": "FullScreenButton",
-          "persistentUuid": "ad69d931-9600-41c5-9b26-2c97f16c9aa7",
+          "persistentUuid": "489e4486-adee-4446-9bc3-4678aeadf81c",
           "width": 0,
-          "x": 300,
-          "y": 535,
+          "x": 302,
+          "y": 395,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "HelpText",
+          "persistentUuid": "bfd64ef1-b3b9-49ca-8dcd-e57cdc034435",
+          "width": 0,
+          "x": 225,
+          "y": 480,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -545,7 +497,7 @@
         },
         {
           "assetStoreId": "",
-          "name": "SubtitleText",
+          "name": "PlayButton",
           "type": "TextObject::Text",
           "variables": [],
           "effects": [],
@@ -554,53 +506,10 @@
           "italic": false,
           "smoothed": true,
           "underlined": false,
-          "string": "Choose a level",
+          "string": "[ PLAY ]",
           "font": "",
           "textAlignment": "left",
-          "characterSize": 28,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255
-          },
-          "content": {
-            "bold": true,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "0;0;0",
-            "outlineThickness": 3,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "0;0;0",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "Choose a level",
-            "font": "",
-            "textAlignment": "left",
-            "verticalTextAlignment": "top",
-            "characterSize": 28,
-            "lineHeight": 0,
-            "color": "255;255;255"
-          }
-        },
-        {
-          "assetStoreId": "",
-          "name": "EasyText",
-          "type": "TextObject::Text",
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "bold": true,
-          "italic": false,
-          "smoothed": true,
-          "underlined": false,
-          "string": "1  -  EASY      (5 lives, 6 coins, no gaps)",
-          "font": "",
-          "textAlignment": "left",
-          "characterSize": 26,
+          "characterSize": 52,
           "color": {
             "r": 120,
             "g": 255,
@@ -620,99 +529,13 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "1  -  EASY      (5 lives, 6 coins, no gaps)",
+            "text": "[ PLAY ]",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
-            "characterSize": 26,
+            "characterSize": 52,
             "lineHeight": 0,
             "color": "120;255;120"
-          }
-        },
-        {
-          "assetStoreId": "",
-          "name": "MediumText",
-          "type": "TextObject::Text",
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "bold": true,
-          "italic": false,
-          "smoothed": true,
-          "underlined": false,
-          "string": "2  -  MEDIUM   (3 lives, 8 coins, 1 gap)",
-          "font": "",
-          "textAlignment": "left",
-          "characterSize": 26,
-          "color": {
-            "r": 255,
-            "g": 220,
-            "b": 90
-          },
-          "content": {
-            "bold": true,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "0;0;0",
-            "outlineThickness": 3,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "0;0;0",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "2  -  MEDIUM   (3 lives, 8 coins, 1 gap)",
-            "font": "",
-            "textAlignment": "left",
-            "verticalTextAlignment": "top",
-            "characterSize": 26,
-            "lineHeight": 0,
-            "color": "255;220;90"
-          }
-        },
-        {
-          "assetStoreId": "",
-          "name": "HardText",
-          "type": "TextObject::Text",
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "bold": true,
-          "italic": false,
-          "smoothed": true,
-          "underlined": false,
-          "string": "3  -  HARD      (2 lives, 10 coins, 60 s timer, moving spikes)",
-          "font": "",
-          "textAlignment": "left",
-          "characterSize": 26,
-          "color": {
-            "r": 255,
-            "g": 110,
-            "b": 110
-          },
-          "content": {
-            "bold": true,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "0;0;0",
-            "outlineThickness": 3,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "0;0;0",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "3  -  HARD      (2 lives, 10 coins, 60 s timer, moving spikes)",
-            "font": "",
-            "textAlignment": "left",
-            "verticalTextAlignment": "top",
-            "characterSize": 26,
-            "lineHeight": 0,
-            "color": "255;110;110"
           }
         },
         {
@@ -855,7 +678,7 @@
           "italic": false,
           "smoothed": true,
           "underlined": false,
-          "string": "Press 1, 2 or 3 or click a level to start",
+          "string": "Click PLAY or press Enter to start",
           "font": "",
           "textAlignment": "left",
           "characterSize": 22,
@@ -878,7 +701,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Press 1, 2 or 3 or click a level to start",
+            "text": "Click PLAY or press Enter to start",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -899,7 +722,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "MENU: play the music once, then pick a level with 1 / 2 / 3 or a mouse click.",
+          "comment": "HOME PAGE: PLAY opens the level select. The music starts here (see MUSIC event below).",
           "comment2": ""
         },
         {
@@ -916,19 +739,6 @@
             }
           ],
           "actions": [
-            {
-              "type": {
-                "value": "PlayMusicOnChannel"
-              },
-              "parameters": [
-                "",
-                "background_music.wav",
-                "1",
-                "yes",
-                "40 * GlobalVariable(MusicOn)",
-                "1"
-              ]
-            },
             {
               "type": {
                 "value": "SetCameraCenterX"
@@ -976,47 +786,53 @@
           ]
         },
         {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "MUSIC: start the song only if it isn't playing yet, so it continues from scene to scene.",
+          "comment2": ""
+        },
+        {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
               "type": {
                 "inverted": false,
-                "value": "BuiltinCommonInstructions::Or"
+                "value": "DepartScene"
               },
-              "parameters": [],
-              "subInstructions": [
-                {
-                  "type": {
-                    "inverted": false,
-                    "value": "KeyPressed"
-                  },
-                  "parameters": [
-                    "",
-                    "Num1"
-                  ]
-                },
-                {
-                  "type": {
-                    "inverted": false,
-                    "value": "KeyPressed"
-                  },
-                  "parameters": [
-                    "",
-                    "Numpad1"
-                  ]
-                }
+              "parameters": [
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "MusicPlaying"
+              },
+              "parameters": [
+                "",
+                "1"
               ]
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "Scene"
+                "value": "PlayMusicOnChannel"
               },
               "parameters": [
                 "",
-                "\"Easy\"",
-                ""
+                "background_music.wav",
+                "1",
+                "yes",
+                "40 * GlobalVariable(MusicOn)",
+                "1"
               ]
             }
           ]
@@ -1030,16 +846,16 @@
                 "value": "SourisSurObjet"
               },
               "parameters": [
-                "EasyText",
+                "PlayButton",
                 "",
-                "",
+                "yes",
                 ""
               ]
             },
             {
               "type": {
                 "inverted": false,
-                "value": "SourisBouton"
+                "value": "MouseButtonReleased"
               },
               "parameters": [
                 "",
@@ -1054,92 +870,7 @@
               },
               "parameters": [
                 "",
-                "\"Easy\"",
-                ""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "BuiltinCommonInstructions::Or"
-              },
-              "parameters": [],
-              "subInstructions": [
-                {
-                  "type": {
-                    "inverted": false,
-                    "value": "KeyPressed"
-                  },
-                  "parameters": [
-                    "",
-                    "Num2"
-                  ]
-                },
-                {
-                  "type": {
-                    "inverted": false,
-                    "value": "KeyPressed"
-                  },
-                  "parameters": [
-                    "",
-                    "Numpad2"
-                  ]
-                }
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "Scene"
-              },
-              "parameters": [
-                "",
-                "\"Medium\"",
-                ""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "SourisSurObjet"
-              },
-              "parameters": [
-                "MediumText",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "inverted": false,
-                "value": "SourisBouton"
-              },
-              "parameters": [
-                "",
-                "Left"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "Scene"
-              },
-              "parameters": [
-                "",
-                "\"Medium\"",
+                "\"LevelSelect\"",
                 ""
               ]
             }
@@ -1158,21 +889,21 @@
                 {
                   "type": {
                     "inverted": false,
-                    "value": "KeyPressed"
+                    "value": "KeyReleased"
                   },
                   "parameters": [
                     "",
-                    "Num3"
+                    "Return"
                   ]
                 },
                 {
                   "type": {
                     "inverted": false,
-                    "value": "KeyPressed"
+                    "value": "KeyReleased"
                   },
                   "parameters": [
                     "",
-                    "Numpad3"
+                    "Space"
                   ]
                 }
               ]
@@ -1185,46 +916,7 @@
               },
               "parameters": [
                 "",
-                "\"Hard\"",
-                ""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "SourisSurObjet"
-              },
-              "parameters": [
-                "HardText",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "inverted": false,
-                "value": "SourisBouton"
-              },
-              "parameters": [
-                "",
-                "Left"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "Scene"
-              },
-              "parameters": [
-                "",
-                "\"Hard\"",
+                "\"LevelSelect\"",
                 ""
               ]
             }
@@ -1658,13 +1350,1072 @@
     {
       "b": 255,
       "disableInputWhenNotFocused": true,
+      "mangledName": "LevelSelect",
+      "name": "LevelSelect",
+      "r": 150,
+      "v": 200,
+      "g": 200,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": false,
+      "title": "",
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 1,
+        "windowMask": false
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Background",
+          "persistentUuid": "c3555ca9-5fb7-4145-b146-923807927baf",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 0,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TitleText",
+          "persistentUuid": "aa8fd946-2f2a-42be-a12b-44e1e38c3930",
+          "width": 0,
+          "x": 175,
+          "y": 60,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "EasyText",
+          "persistentUuid": "eed148ec-05b3-41d3-a04f-e9f8659388b1",
+          "width": 0,
+          "x": 70,
+          "y": 180,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "MediumText",
+          "persistentUuid": "7f5a5f5d-8b50-47cb-a658-ea4815ad2556",
+          "width": 0,
+          "x": 70,
+          "y": 250,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "HardText",
+          "persistentUuid": "8fd7eac9-2162-42ff-b1c1-b2ce0e53a4e4",
+          "width": 0,
+          "x": 70,
+          "y": 320,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "HelpText",
+          "persistentUuid": "c7d4d750-2de8-4bd4-8410-34898caf5b86",
+          "width": 0,
+          "x": 245,
+          "y": 410,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "BackButton",
+          "persistentUuid": "28d59b4e-db2b-444f-bc03-0a78db1160e1",
+          "width": 0,
+          "x": 330,
+          "y": 490,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Background",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "background.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "name": "TitleText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "CHOOSE A LEVEL",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 52,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "CHOOSE A LEVEL",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 52,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "EasyText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "1  -  EASY      (5 lives, 6 coins, no gaps)",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 120,
+            "g": 255,
+            "b": 120
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "1  -  EASY      (5 lives, 6 coins, no gaps)",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "120;255;120"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "MediumText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "2  -  MEDIUM   (3 lives, 8 coins, 1 gap)",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 255,
+            "g": 220,
+            "b": 90
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "2  -  MEDIUM   (3 lives, 8 coins, 1 gap)",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "255;220;90"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "HardText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "3  -  HARD      (2 lives, 10 coins, 60 s timer, moving spikes)",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 255,
+            "g": 110,
+            "b": 110
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "3  -  HARD      (2 lives, 10 coins, 60 s timer, moving spikes)",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "255;110;110"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "HelpText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "Press 1, 2 or 3 or click a level",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Press 1, 2 or 3 or click a level",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "BackButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ BACK ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 34,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ BACK ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 34,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        }
+      ],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "LEVEL SELECT: pick Easy, Medium or Hard with 1 / 2 / 3 or a click. BACK or Esc = home page.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "DepartScene"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "MUSIC: start the song only if it isn't playing yet, so it continues from scene to scene.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "DepartScene"
+              },
+              "parameters": [
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "MusicPlaying"
+              },
+              "parameters": [
+                "",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "background_music.wav",
+                "1",
+                "yes",
+                "40 * GlobalVariable(MusicOn)",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "BackButton",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Menu\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "KeyReleased"
+              },
+              "parameters": [
+                "",
+                "Escape"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Menu\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Num1"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Numpad1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Easy\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "EasyText",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Easy\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Num2"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Numpad2"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Medium\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "MediumText",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Medium\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Num3"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Numpad3"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Hard\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "HardText",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "MouseButtonReleased"
+              },
+              "parameters": [
+                "",
+                "Left"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Hard\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "KeyReleased"
+              },
+              "parameters": [
+                "",
+                "m"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "MusicOn",
+                "=",
+                "1 - GlobalVariable(MusicOn)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarGlobal"
+              },
+              "parameters": [
+                "SoundOn",
+                "=",
+                "GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetMusicChannelVolume"
+              },
+              "parameters": [
+                "",
+                "1",
+                "=",
+                "40 * GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FILL THE WINDOW every frame (the window size is only known after the game starts, and it changes when going full screen).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior"
+        },
+        {
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior"
+        }
+      ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
       "mangledName": "Easy",
       "name": "Easy",
       "r": 150,
       "v": 200,
       "g": 200,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "uiSettings": {
         "grid": false,
@@ -1737,7 +2488,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "f30f9021-523b-4311-87de-468b1ec19ea2",
+          "persistentUuid": "e4b97a19-22d5-4e7f-8e7f-91baaf9d2334",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1753,7 +2504,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "3934f439-53b5-4d39-b366-2c40c7653f31",
+          "persistentUuid": "c7c9cbff-1f22-4f2f-ad65-70fe21f40e55",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -1769,7 +2520,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "6ee7352a-882f-4354-b266-534222e5b208",
+          "persistentUuid": "d65ff917-8826-47ea-a0ef-847fe70c1736",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -1785,7 +2536,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "a85f1a0e-7d53-46d0-8a7b-2ecf2efe75cf",
+          "persistentUuid": "b5c1f4c6-48a0-4ccf-9f57-d141fda8d710",
           "width": 0,
           "x": 400,
           "y": 560,
@@ -1801,7 +2552,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "3e48a9df-0b0b-4327-9848-c45f0a6f2867",
+          "persistentUuid": "986270e6-e5c1-4d9b-aba5-fe83138e80eb",
           "width": 0,
           "x": 600,
           "y": 560,
@@ -1817,7 +2568,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "634a0202-ec7b-4aaf-b182-d8afcee326cb",
+          "persistentUuid": "31720874-06bc-4f2c-9b48-083281a816e1",
           "width": 0,
           "x": 120,
           "y": 450,
@@ -1833,7 +2584,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "eb1420fc-3e0e-42c5-801f-2fc91e833e70",
+          "persistentUuid": "54702b84-b2c1-404c-b997-ccc31e7b7ac9",
           "width": 0,
           "x": 360,
           "y": 380,
@@ -1849,7 +2600,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "56a48628-8155-4d23-8f2f-982dc6119cb1",
+          "persistentUuid": "59fd94af-83c4-4f24-881b-6701584c9392",
           "width": 0,
           "x": 560,
           "y": 440,
@@ -1865,7 +2616,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ef7e1824-dc51-447d-b36d-2f7066e7a9a0",
+          "persistentUuid": "b61c8b1d-2cbb-4cd9-9c35-8c7fbf8d12c1",
           "width": 0,
           "x": 300,
           "y": 260,
@@ -1881,7 +2632,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6b27c634-d1ab-4cdb-9c7d-b5310d76e5cd",
+          "persistentUuid": "6c55ec4c-c149-4892-909a-f5e344285f6d",
           "width": 0,
           "x": 180,
           "y": 416,
@@ -1897,7 +2648,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "3de4b348-8bb6-49b6-9fc1-1c3892350b75",
+          "persistentUuid": "67a59959-c36e-48ec-9719-237506d1fa9a",
           "width": 0,
           "x": 420,
           "y": 346,
@@ -1913,7 +2664,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "402ae238-55e5-4bdf-b802-783fde717293",
+          "persistentUuid": "7cda1cc2-0046-4137-aeb6-6493447a7945",
           "width": 0,
           "x": 620,
           "y": 406,
@@ -1929,7 +2680,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "752a513f-a956-4293-8da9-05c1841d97bf",
+          "persistentUuid": "50f28e81-f74f-4d5c-8575-d68a28bbdc8c",
           "width": 0,
           "x": 360,
           "y": 226,
@@ -1945,7 +2696,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "16029bca-efc4-44f3-9530-2053356a4859",
+          "persistentUuid": "cb2ad69e-fd50-475f-8934-91b04e8688b3",
           "width": 0,
           "x": 260,
           "y": 526,
@@ -1961,7 +2712,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "42701e18-21eb-4891-9930-ea0ad75d2c63",
+          "persistentUuid": "e78302cd-d3e4-4535-a24d-2a4d562ecc23",
           "width": 0,
           "x": 700,
           "y": 526,
@@ -1977,7 +2728,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "99c77ada-4716-42ca-9e9d-03ab1ba1e760",
+          "persistentUuid": "44247d0e-f616-4991-94c4-953adbdc6dc9",
           "width": 0,
           "x": 470,
           "y": 544,
@@ -1993,7 +2744,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "ba9e3b3f-a67b-4766-9d0b-9855f2a598ff",
+          "persistentUuid": "cfd5844c-70c5-42a0-a84e-694758319ac5",
           "width": 0,
           "x": 740,
           "y": 496,
@@ -2009,7 +2760,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "665d7d3c-144e-405d-b653-4ace3b115cbc",
+          "persistentUuid": "0c8d2de9-696f-465c-b5a9-388d99bd3d4a",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -2025,7 +2776,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "1fce13bf-ecc8-453c-ad8e-30c235261609",
+          "persistentUuid": "0ce1b7d5-4b1b-4b48-b613-4f772a179c9b",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -2041,7 +2792,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "e1c5e2ef-f49d-4bc4-941c-d2d85769e208",
+          "persistentUuid": "fb7f9501-21c1-4fe4-8a4d-b2731a98bfa0",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -2057,7 +2808,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "5ae64a8e-353d-4d59-93ff-7a632cf7eb6f",
+          "persistentUuid": "5d3c5346-17df-45c7-a5a7-2d4ff0564c59",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -2073,7 +2824,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "9bac3061-e7a0-4499-bd8f-70086d386c15",
+          "persistentUuid": "73ac3fe9-b7da-49b9-bcb4-5ee0ca4ea9db",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -2089,7 +2840,7 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "216b644b-41c9-454e-91c8-ff230023de60",
+          "persistentUuid": "11310474-e1ba-41df-9342-eceb1dc6c69f",
           "width": 0,
           "x": 330,
           "y": 14,
@@ -2105,7 +2856,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "eb627b9e-e4d7-4731-9d8f-c10f9b8ce91a",
+          "persistentUuid": "1190d2ff-5c2d-477c-a224-45652af81ca8",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -2121,7 +2872,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "401ebf58-9fcb-4a80-acfa-4f5f5fdae9cf",
+          "persistentUuid": "3e9570d5-7b01-4771-a837-09b66b79de3a",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -2137,7 +2888,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "6a02619a-b245-4df9-b627-42d63dee4698",
+          "persistentUuid": "b2777df1-2cae-4eca-9385-fb000a2c9700",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -2153,7 +2904,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "89f51e7b-3b61-4198-862c-61cc6d351cb8",
+          "persistentUuid": "4a060109-2769-4d3a-be90-2960d9f2c990",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -2169,7 +2920,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "4ecbf0d8-cab7-4fbd-9a63-cf011eaae757",
+          "persistentUuid": "52b9a767-4c06-4d1d-92a7-ff1003436e51",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -2185,7 +2936,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "01bf5e61-30d1-4bd9-95b4-4bd4e49d3944",
+          "persistentUuid": "4db65b92-6fe0-4cb2-92ff-da7e42994a03",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -2201,7 +2952,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "4fb17773-30f0-4b0c-a2bb-9f8b6ff5d0a5",
+          "persistentUuid": "96ec17ed-942c-4ee9-a458-fc1c6cc64799",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -2217,7 +2968,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "0e75cc5d-b04d-43b5-a28b-6201a4e3e26f",
+          "persistentUuid": "b89b2978-76ee-470b-891a-c0c8c4532f47",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -2233,7 +2984,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "96d614bf-a137-4862-b5e0-9d8cde165be9",
+          "persistentUuid": "c0d3db11-cc71-45ed-8f35-d01355d72cd4",
           "width": 0,
           "x": 800,
           "y": 560,
@@ -2249,7 +3000,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "73b043a1-b288-4298-a95d-b39bfa819e77",
+          "persistentUuid": "0ecadae3-0bf9-441f-bb0f-ed138f3afff9",
           "width": 0,
           "x": 1000,
           "y": 560,
@@ -2265,7 +3016,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "e5573278-b6e8-4129-82e9-2b04ff749a33",
+          "persistentUuid": "a38bb5e8-d048-4975-996d-f0fc13e10b2e",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -2281,7 +3032,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "45c90fb2-4bf0-496b-a63e-e92bd5b60378",
+          "persistentUuid": "99c1645b-102c-4346-88a8-4e73495015fd",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -3353,19 +4104,6 @@
           "actions": [
             {
               "type": {
-                "value": "PlayMusicOnChannel"
-              },
-              "parameters": [
-                "",
-                "background_music.wav",
-                "1",
-                "yes",
-                "40 * GlobalVariable(MusicOn)",
-                "1"
-              ]
-            },
-            {
-              "type": {
                 "value": "SetAnimationName"
               },
               "parameters": [
@@ -3509,6 +4247,58 @@
                 "Overlay",
                 "=",
                 "150"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "MUSIC: start the song only if it isn't playing yet, so it continues from scene to scene.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "DepartScene"
+              },
+              "parameters": [
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "MusicPlaying"
+              },
+              "parameters": [
+                "",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "background_music.wav",
+                "1",
+                "yes",
+                "40 * GlobalVariable(MusicOn)",
+                "1"
               ]
             }
           ]
@@ -5098,7 +5888,7 @@
       "v": 200,
       "g": 200,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "uiSettings": {
         "grid": false,
@@ -5171,7 +5961,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "224a3b5e-81d8-45d4-9511-55c9292e94da",
+          "persistentUuid": "c188a7d6-4fa3-4e61-bec2-1da633b17a99",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -5187,7 +5977,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "93fb541a-d927-451f-9e5a-d5a5eb378421",
+          "persistentUuid": "db71ae33-fffe-49c4-9feb-751508665fa5",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -5203,7 +5993,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "07a35ae5-845e-4442-b01c-39b54633826d",
+          "persistentUuid": "42f3beaf-d800-4d05-9e72-f4caee670d77",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -5219,7 +6009,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "17d9794c-20c1-4359-920e-80c70caac281",
+          "persistentUuid": "20755329-27d7-4e1f-b494-a23b03524b01",
           "width": 0,
           "x": 480,
           "y": 560,
@@ -5235,7 +6025,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "4408475f-c4e1-413a-af31-0e399d389c40",
+          "persistentUuid": "df81e198-99cc-4616-ba6b-45aa1bf70d2f",
           "width": 0,
           "x": 680,
           "y": 560,
@@ -5251,7 +6041,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ab6d6474-8436-4021-a743-260eede5f3b2",
+          "persistentUuid": "56978aa3-5a76-4248-ba58-00c1b3e78eb7",
           "width": 0,
           "x": 100,
           "y": 450,
@@ -5267,7 +6057,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "269c8be8-0b3b-42f9-a929-d0658c58e88a",
+          "persistentUuid": "f526a3d7-72c0-447b-b39e-b72afd000910",
           "width": 0,
           "x": 300,
           "y": 360,
@@ -5283,7 +6073,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "0f7685c8-27ba-4555-906d-a09066fc3d32",
+          "persistentUuid": "92930264-1aef-4822-9d88-eea4e3e0f842",
           "width": 0,
           "x": 520,
           "y": 440,
@@ -5299,7 +6089,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "4ed7f3fb-18be-4cd5-8aff-4e37c38d458c",
+          "persistentUuid": "2e8af341-028c-48af-a5a8-710e3be17bd7",
           "width": 0,
           "x": 600,
           "y": 300,
@@ -5315,7 +6105,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "f43329e8-240e-4a23-ab77-8603d8e3688b",
+          "persistentUuid": "cfecea12-b77e-4fdd-9788-1b7ae0a33cdd",
           "width": 0,
           "x": 360,
           "y": 220,
@@ -5331,7 +6121,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "9954fdd5-2fcf-499b-8139-4ba1e89820e9",
+          "persistentUuid": "71e74a08-4092-4f16-9a5c-373f03e19651",
           "width": 0,
           "x": 110,
           "y": 250,
@@ -5347,7 +6137,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "7fc9e7fd-2bc5-460b-8921-b01e7a1364d7",
+          "persistentUuid": "5d7ce6c5-eac6-440e-a46e-97c4c56af13c",
           "width": 0,
           "x": 168,
           "y": 416,
@@ -5363,7 +6153,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "9e09df04-b92a-4bae-b5a0-ddb588c5753c",
+          "persistentUuid": "835dcd02-713a-468a-8c07-c43157ad07a2",
           "width": 0,
           "x": 368,
           "y": 326,
@@ -5379,7 +6169,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6b02cf6b-3be4-4c7b-b930-9b0906c3bef4",
+          "persistentUuid": "a8966eb1-765e-400b-824f-57f7d176c8a5",
           "width": 0,
           "x": 588,
           "y": 406,
@@ -5395,7 +6185,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6bce25bc-c120-4646-bd6e-7ebde808f97e",
+          "persistentUuid": "4b70a5df-91b0-44ee-b86c-83a7fbe88d90",
           "width": 0,
           "x": 668,
           "y": 266,
@@ -5411,7 +6201,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "7af316ba-9671-414a-b252-87c5de766144",
+          "persistentUuid": "35543efc-f870-433d-83cb-28ef4517b6d1",
           "width": 0,
           "x": 178,
           "y": 216,
@@ -5427,7 +6217,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6dcc33ab-a683-46ce-bcae-e36957cf92d2",
+          "persistentUuid": "b65698be-a5ec-44d2-ad8e-baa16faaa39a",
           "width": 0,
           "x": 250,
           "y": 526,
@@ -5443,7 +6233,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "23f2f62f-4a3b-4180-9f18-8764ef40aeda",
+          "persistentUuid": "861cdb85-20fe-44ed-9f71-eb792062f9b2",
           "width": 0,
           "x": 720,
           "y": 526,
@@ -5459,7 +6249,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "7efeefdb-949f-434c-86d6-7015bcf4b923",
+          "persistentUuid": "3bab6bc7-f25d-4ae6-ac46-1b034b1547fc",
           "width": 0,
           "x": 30,
           "y": 526,
@@ -5475,7 +6265,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "4729aa77-88b7-4455-9c74-d577863fa3d7",
+          "persistentUuid": "a1ecf4b0-200d-4b13-a918-b2c3e21643e8",
           "width": 0,
           "x": 300,
           "y": 544,
@@ -5491,7 +6281,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "d2b37258-2669-44ce-9eb4-8e3c2c84605c",
+          "persistentUuid": "d9e9296a-e70c-4952-99fc-d5af267f69c0",
           "width": 0,
           "x": 600,
           "y": 544,
@@ -5507,7 +6297,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "09d6e8b9-b79a-4474-8c3e-cf038a913580",
+          "persistentUuid": "a44815e1-e239-4c1d-9e78-2a1ea711eda6",
           "width": 0,
           "x": 416,
           "y": 156,
@@ -5523,7 +6313,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "904e5136-9495-458a-88c5-cbee82169acc",
+          "persistentUuid": "3d71219e-2e47-48f3-a936-0a65b849d636",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -5539,7 +6329,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "3c08fc84-3626-4a59-8200-d6e0d667d8df",
+          "persistentUuid": "90a3c01a-d149-471d-a21e-bca4b4c6340f",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -5555,7 +6345,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "abdddeab-0973-4251-a3e3-c7502757a9a7",
+          "persistentUuid": "a2710fc9-c4fb-4e40-a4d0-ffc3d333df7c",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -5571,7 +6361,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "ec5b6789-2c1e-45dd-97e1-d887dcad2d1c",
+          "persistentUuid": "b574021f-dfc2-481e-bd3b-d6cd812aa713",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -5587,7 +6377,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "e6b285a8-2fd0-4e30-9aa5-b2a0d10f7008",
+          "persistentUuid": "bc79199b-c13b-48b9-9f13-0d9743b9f315",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -5603,7 +6393,7 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "9de53dc4-3bdf-4434-ad9a-ecff08f94802",
+          "persistentUuid": "2e77600d-66c3-4df2-8c3d-b774ee03062c",
           "width": 0,
           "x": 330,
           "y": 14,
@@ -5619,7 +6409,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "b6cd33bb-af5d-4750-98a0-69b91499c0ac",
+          "persistentUuid": "0f394d69-56af-47f7-bce1-6e24da1e6889",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -5635,7 +6425,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "2bb9101d-05b9-42fd-9949-1b8b8974abb5",
+          "persistentUuid": "4ee53060-4689-4f67-8cc1-041c7c035efe",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -5651,7 +6441,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "6d44bb8e-5cdd-40e8-b8fe-c3d2a3d7b51b",
+          "persistentUuid": "53bc6ae9-c6a2-40f5-8b8d-2cfd8240c762",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -5667,7 +6457,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "8b92ee98-fa9f-4bed-add5-ca7cb7d9e6ec",
+          "persistentUuid": "437ed2e3-5f3b-4fa5-9c0f-013bf40704cb",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -5683,7 +6473,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "717a048c-3e0d-4fd5-9b87-1970ff2013fc",
+          "persistentUuid": "fdf1b024-20f4-4a76-8077-761718796325",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -5699,7 +6489,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "efc1c479-d744-4ea0-92c9-69bb585f6e29",
+          "persistentUuid": "4115bce8-ac1a-47a4-a8f3-c480b28bd069",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -5715,7 +6505,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "45778506-9017-48b2-84ad-736c149589ad",
+          "persistentUuid": "68a50466-5b7d-477e-b1b0-45de9b8c5d56",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -5731,7 +6521,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c33c34f7-8dea-4e25-9903-d0f2c223a6d5",
+          "persistentUuid": "eb361589-2d83-4ea4-b7f8-171acf3427de",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -5747,7 +6537,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "3ef63c5a-d8b8-4a7d-893a-46eaa32ce998",
+          "persistentUuid": "b546d7a8-1153-41f5-bce1-1a403f208318",
           "width": 0,
           "x": 880,
           "y": 560,
@@ -5763,7 +6553,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "80f5ce2f-b165-4e7d-9992-aa4da26dc158",
+          "persistentUuid": "a2565ad8-9224-4f2f-b1a3-a418d4de5bf8",
           "width": 0,
           "x": 1080,
           "y": 560,
@@ -5779,7 +6569,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "17b0707e-a965-4e5d-b44c-23a869e6d6b4",
+          "persistentUuid": "b33a1b20-be3c-483b-9b18-170fbc09d3dc",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -5795,7 +6585,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "5dcba9d0-a88e-4a42-aad2-7700e9c46eca",
+          "persistentUuid": "6ef14b49-567d-4a95-a534-b15c86ef97ea",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -6867,19 +7657,6 @@
           "actions": [
             {
               "type": {
-                "value": "PlayMusicOnChannel"
-              },
-              "parameters": [
-                "",
-                "background_music.wav",
-                "1",
-                "yes",
-                "40 * GlobalVariable(MusicOn)",
-                "1"
-              ]
-            },
-            {
-              "type": {
                 "value": "SetAnimationName"
               },
               "parameters": [
@@ -7023,6 +7800,58 @@
                 "Overlay",
                 "=",
                 "150"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "MUSIC: start the song only if it isn't playing yet, so it continues from scene to scene.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "DepartScene"
+              },
+              "parameters": [
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "MusicPlaying"
+              },
+              "parameters": [
+                "",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "background_music.wav",
+                "1",
+                "yes",
+                "40 * GlobalVariable(MusicOn)",
+                "1"
               ]
             }
           ]
@@ -8612,7 +9441,7 @@
       "v": 200,
       "g": 200,
       "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
+      "stopSoundsOnStartup": false,
       "title": "",
       "uiSettings": {
         "grid": false,
@@ -8691,7 +9520,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "c2e1b56f-22d8-4917-8379-001f7ff195f4",
+          "persistentUuid": "49cbdef7-f01c-41d9-b701-75148c8c86f1",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -8707,7 +9536,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "de341c78-b24c-4bf1-8724-0302377edb77",
+          "persistentUuid": "bccf130f-e63a-4b88-ab69-f2fcd996a7f4",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -8723,7 +9552,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "38edfa34-ef14-463a-97c3-7a4723033b62",
+          "persistentUuid": "4ca9723c-4f89-447b-b604-9dc8e0b8a31d",
           "width": 0,
           "x": 300,
           "y": 560,
@@ -8739,7 +9568,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "8e874503-1239-40f6-97a1-3f3c856408e1",
+          "persistentUuid": "da631bd4-b314-43fe-87c8-dea23bc3bab7",
           "width": 0,
           "x": 640,
           "y": 560,
@@ -8755,7 +9584,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ad268c7e-a9e0-4861-b46d-2c8e14f23145",
+          "persistentUuid": "1d6725ae-83f7-450d-b066-fb81a9aef9a6",
           "width": 0,
           "x": 60,
           "y": 440,
@@ -8771,7 +9600,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "86083b34-6977-482d-a5d8-dad70bafd8b5",
+          "persistentUuid": "cd6ee4a9-e8d9-4c87-9ddc-4734794a1aa5",
           "width": 0,
           "x": 240,
           "y": 340,
@@ -8787,7 +9616,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "2812b522-9c53-4975-99a8-3558b73d3bf1",
+          "persistentUuid": "e58d6f47-aecd-4b9b-a2df-96ff58031ba1",
           "width": 0,
           "x": 470,
           "y": 420,
@@ -8803,7 +9632,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "28eee1e2-93bc-4b07-82f0-7b23cd1e7667",
+          "persistentUuid": "16062324-af31-45b4-bdda-94d125f12572",
           "width": 0,
           "x": 560,
           "y": 300,
@@ -8819,7 +9648,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "da2001e7-1e2d-49bf-8158-4cc790f182e4",
+          "persistentUuid": "d5b3e76d-763a-446f-9e13-85bf238b148a",
           "width": 0,
           "x": 380,
           "y": 200,
@@ -8835,7 +9664,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ae8c31e1-a4ff-4b88-b57c-c86b77f8aefd",
+          "persistentUuid": "32e0a21a-2c70-40fc-a2a4-b45cd75b7dfd",
           "width": 0,
           "x": 40,
           "y": 190,
@@ -8851,7 +9680,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "497b8fcd-4bb6-429b-814c-063655165759",
+          "persistentUuid": "4c1321a7-c1c2-4738-b7cc-b5e2520e4ea2",
           "width": 0,
           "x": 620,
           "y": 140,
@@ -8867,7 +9696,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "8cc24b58-7fac-4eb4-9577-b2c3834f3962",
+          "persistentUuid": "6dc83b3c-4b24-484a-ae96-8a21ab655a53",
           "width": 0,
           "x": 10,
           "y": 526,
@@ -8883,7 +9712,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "e7f58406-55a7-4da8-9263-9df184a3a85e",
+          "persistentUuid": "bea3282d-6cac-4044-9995-632f119341bf",
           "width": 0,
           "x": 400,
           "y": 526,
@@ -8899,7 +9728,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "809108ca-ec99-40ee-adf3-929eab4dc377",
+          "persistentUuid": "d4c6b7f6-351a-4b8a-8a1b-74591a830d4d",
           "width": 0,
           "x": 740,
           "y": 526,
@@ -8915,7 +9744,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "b695ee74-44c1-4543-9e49-532e88ed5a15",
+          "persistentUuid": "ccc269c3-fa33-437d-9f90-2839bee01665",
           "width": 0,
           "x": 128,
           "y": 406,
@@ -8931,7 +9760,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "648c4751-36f3-4101-a4b5-bee8d9927eb8",
+          "persistentUuid": "7a491c9f-d331-426a-8a22-cc5ab5ff2358",
           "width": 0,
           "x": 308,
           "y": 306,
@@ -8947,7 +9776,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "b25812a6-8e4b-4219-9914-a6d84bca5502",
+          "persistentUuid": "c536f264-c237-4d10-9310-2d353c60f0a4",
           "width": 0,
           "x": 538,
           "y": 386,
@@ -8963,7 +9792,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "f1caf96c-19f4-4dd6-8fe1-7e7e78a0cecc",
+          "persistentUuid": "84a59129-e9ec-4726-af75-d66eb90fed8f",
           "width": 0,
           "x": 590,
           "y": 266,
@@ -8979,7 +9808,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "edab11c0-1f17-487a-9374-ff592f9f25ef",
+          "persistentUuid": "a0e95c42-6a2e-49af-9f4b-dc74980d32b6",
           "width": 0,
           "x": 448,
           "y": 166,
@@ -8995,7 +9824,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "d60b4fda-1404-42dd-a7f4-785163e537a5",
+          "persistentUuid": "627360ee-9a98-4fc9-b53a-ba3b58f5e4dc",
           "width": 0,
           "x": 108,
           "y": 156,
@@ -9011,7 +9840,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "29971401-2850-44ba-90dc-69719784179c",
+          "persistentUuid": "dfb2541a-58de-4fee-977f-d9f591263d0f",
           "width": 0,
           "x": 650,
           "y": 106,
@@ -9027,7 +9856,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "6f265401-881d-4072-85f8-ac1028d4dd48",
+          "persistentUuid": "5057ab65-0fb0-4474-903c-b37df52722fe",
           "width": 0,
           "x": 150,
           "y": 544,
@@ -9043,7 +9872,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "aa0edf7e-9c70-4753-93ca-fa07919b8372",
+          "persistentUuid": "427a4fb3-985b-452d-acb7-5ba26c6d5d8d",
           "width": 0,
           "x": 690,
           "y": 544,
@@ -9059,7 +9888,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "c1b14d80-3539-41af-98e7-474ae3d225fa",
+          "persistentUuid": "fb9fe4ae-d959-4cee-83d0-d3bd01fd8b99",
           "width": 0,
           "x": 380,
           "y": 544,
@@ -9088,7 +9917,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "f071f285-f466-4dbf-8685-fa5bfe063e6b",
+          "persistentUuid": "556f8fa7-51de-4f45-919b-3a4d29bce7cd",
           "width": 0,
           "x": 620,
           "y": 284,
@@ -9117,7 +9946,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "4afc05c8-7409-4b26-8263-cb1f9827e84e",
+          "persistentUuid": "0ea6bbef-4e2b-473b-b9c5-f16f332cdcae",
           "width": 0,
           "x": 720,
           "y": 76,
@@ -9133,7 +9962,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "f3ccd86d-11d1-4bf8-b8eb-dc3b1c482099",
+          "persistentUuid": "3a838b91-5bbf-492b-b813-3ffc1eb51f89",
           "width": 0,
           "x": 40,
           "y": 480,
@@ -9149,7 +9978,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "ac03a7f7-901d-45d2-8a6a-d67551f3a620",
+          "persistentUuid": "8d86dd95-532a-427e-8d1f-92b3b418a150",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -9165,7 +9994,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "14ee7864-f95a-4214-87e3-74f584b8b47b",
+          "persistentUuid": "8f38323e-bfed-47c2-aa93-5a70a48e0743",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -9181,7 +10010,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "242ff49d-7d8a-486f-9d7d-74b21f71e613",
+          "persistentUuid": "cfedd808-6b4a-499f-a084-fc442116d542",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -9197,7 +10026,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "01be4fc4-021d-42ee-ac51-e46167b88bf7",
+          "persistentUuid": "8d9b3965-5b2a-4b3e-9a09-f2839590abe6",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -9213,7 +10042,7 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "d83d7c0f-0bbc-4d6f-b2d6-ece28c76a59e",
+          "persistentUuid": "33d7abe3-76f1-42de-884e-415bebadfd4a",
           "width": 0,
           "x": 330,
           "y": 14,
@@ -9229,7 +10058,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "619fa23e-b863-414e-bef9-a7e901fa703b",
+          "persistentUuid": "a44e904a-9654-46ee-b24f-ee2211bc65b4",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -9245,7 +10074,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "c505941d-8007-4e45-9dd1-cefca6b0dfb3",
+          "persistentUuid": "adca7f64-f334-4a64-9e9a-709130ce3bfb",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -9261,7 +10090,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "6ae23fc3-1f96-49d6-9da0-fb836109e5dd",
+          "persistentUuid": "ce2354ba-4967-46d6-81a6-2936dca33a64",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -9277,7 +10106,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "45b643a4-6867-4eb6-be5d-e5a3213bbc17",
+          "persistentUuid": "9e4cf48c-923d-4eb5-b891-84c0ef9236a8",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -9293,7 +10122,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "7367260e-0a2b-4380-a1ef-7de0a2681842",
+          "persistentUuid": "a1b20266-8fb5-4745-90b6-aa3d7c5fab3a",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -9309,7 +10138,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "f20888be-828c-4cbe-87e5-d7d3aabed1e0",
+          "persistentUuid": "48e6ef6a-1ef0-472d-8091-267619175a87",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -9325,7 +10154,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "2fd8d810-f745-4d3f-aea4-d95657fcb0d8",
+          "persistentUuid": "149b02b5-7628-4404-9f1a-f306295095fb",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -9341,7 +10170,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "ded97dd4-19f9-46e4-9497-a7308086588f",
+          "persistentUuid": "d6e32d0f-10be-4d33-9e48-7536dabac9bc",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -9357,7 +10186,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "23be8580-f5a8-4100-87b4-a78fdb18d4e9",
+          "persistentUuid": "437b3d10-907d-4279-ae38-00af30ec5549",
           "width": 0,
           "x": 840,
           "y": 560,
@@ -9373,7 +10202,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "3d16e461-2cb2-42b5-a25e-2810860dc752",
+          "persistentUuid": "fc64a4e5-72d6-4d44-a824-1d1e405120fb",
           "width": 0,
           "x": 1040,
           "y": 560,
@@ -9389,7 +10218,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "12f37e9d-c0ab-46c3-9ab5-33925a6adc30",
+          "persistentUuid": "d4daa8a9-f70c-49fa-9ab0-b20d16564191",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -9405,7 +10234,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "85e4d08c-f5d9-438c-90db-3aae46f6276b",
+          "persistentUuid": "e0e54792-0fd8-4156-a360-941105aea3fa",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -9421,7 +10250,7 @@
           "height": 0,
           "layer": "",
           "name": "TimeText",
-          "persistentUuid": "37a94010-4180-4b34-85d9-205870c59167",
+          "persistentUuid": "0f9e331d-3fe0-43cf-8c25-bcce33ce6cdf",
           "width": 0,
           "x": 600,
           "y": 42,
@@ -10590,19 +11419,6 @@
           "actions": [
             {
               "type": {
-                "value": "PlayMusicOnChannel"
-              },
-              "parameters": [
-                "",
-                "background_music.wav",
-                "1",
-                "yes",
-                "40 * GlobalVariable(MusicOn)",
-                "1"
-              ]
-            },
-            {
-              "type": {
                 "value": "SetAnimationName"
               },
               "parameters": [
@@ -10746,6 +11562,58 @@
                 "Overlay",
                 "=",
                 "150"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "MUSIC: start the song only if it isn't playing yet, so it continues from scene to scene.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "DepartScene"
+              },
+              "parameters": [
+                ""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "MusicPlaying"
+              },
+              "parameters": [
+                "",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "background_music.wav",
+                "1",
+                "yes",
+                "40 * GlobalVariable(MusicOn)",
+                "1"
               ]
             }
           ]
@@ -12646,7 +13514,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "8a2ef1ee-9685-4e97-bcaa-52f04c12614f",
+          "persistentUuid": "95f1ce0a-3c07-4fc4-bf78-3a9d00e322fa",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -12662,7 +13530,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "759fedc6-de54-45f2-bc7a-9de07879b5da",
+          "persistentUuid": "eeaee2c5-fdd3-48a6-87a2-75312c2c8248",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -12678,7 +13546,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "fa9c8fc2-7fdb-4d73-bfcd-083517cca387",
+          "persistentUuid": "d54b0f0c-0a99-4461-9164-028ecdfee52c",
           "width": 0,
           "x": 264,
           "y": 28,
@@ -12694,7 +13562,7 @@
           "height": 0,
           "layer": "",
           "name": "BackButton",
-          "persistentUuid": "cf61e0ab-d071-46c3-9fde-4c03165f1a34",
+          "persistentUuid": "1493c526-a769-4ce5-b686-bc19aa8a3f99",
           "width": 0,
           "x": 330,
           "y": 530,
@@ -12710,7 +13578,7 @@
           "height": 0,
           "layer": "",
           "name": "SoundToggle",
-          "persistentUuid": "dd4ceda4-0e67-4611-9707-91e68f71f102",
+          "persistentUuid": "39294127-1bb3-4545-abbb-2a128d83ff09",
           "width": 0,
           "x": 240,
           "y": 120,
@@ -12726,7 +13594,7 @@
           "height": 0,
           "layer": "",
           "name": "MusicToggle",
-          "persistentUuid": "656c7ae5-f7ef-4b2d-a530-f21dd2e2dbab",
+          "persistentUuid": "f6870c5e-f146-4143-ba09-cfcf96dda720",
           "width": 0,
           "x": 300,
           "y": 175,
@@ -12742,7 +13610,7 @@
           "height": 0,
           "layer": "",
           "name": "FullScreenButton",
-          "persistentUuid": "ca84c08b-fd6e-4b28-90ba-b176724089f5",
+          "persistentUuid": "4053f863-e022-41ca-adfc-a7b4174f85a7",
           "width": 0,
           "x": 300,
           "y": 230,
@@ -12758,7 +13626,7 @@
           "height": 0,
           "layer": "",
           "name": "AboutTitle",
-          "persistentUuid": "e0abf324-1bf1-4cc7-8ec0-7ca0e3096b28",
+          "persistentUuid": "e9cd4a73-3642-4b72-b28b-2c8cec4f77c0",
           "width": 0,
           "x": 320,
           "y": 290,
@@ -12774,7 +13642,7 @@
           "height": 0,
           "layer": "",
           "name": "DescriptionText",
-          "persistentUuid": "39349b11-b98b-4fa2-8849-990da7a7f9c5",
+          "persistentUuid": "16e2df54-3f82-414b-a837-78248f6724c3",
           "width": 0,
           "x": 110,
           "y": 330,
@@ -13940,7 +14808,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "0af87bad-490c-4f2a-94e3-5971c38ac5f6",
+          "persistentUuid": "9de66dc1-df4f-4483-a2ae-6bcf4f2ec7f3",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -13956,7 +14824,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "c6147022-8a14-42ac-9086-0927e9c7619b",
+          "persistentUuid": "990ae2ea-7796-4495-b265-dab247b941f7",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -13972,7 +14840,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "180e5670-f0b2-4538-8e83-05b89cb18a64",
+          "persistentUuid": "4f4c1c51-7e3f-4d48-a5ac-c7d1295f4e7d",
           "width": 0,
           "x": 213,
           "y": 28,
@@ -13988,7 +14856,7 @@
           "height": 0,
           "layer": "",
           "name": "BackButton",
-          "persistentUuid": "f7f97742-8723-4ad8-98d8-2aec54c99f6c",
+          "persistentUuid": "46ab227e-4076-442d-ab27-bfb6199914e7",
           "width": 0,
           "x": 330,
           "y": 530,
@@ -14004,7 +14872,7 @@
           "height": 0,
           "layer": "",
           "name": "InstructionsText",
-          "persistentUuid": "6d450c29-d268-46de-856f-065d3177640e",
+          "persistentUuid": "b5b553d9-1190-424f-bbc8-51ba0f01de6e",
           "width": 0,
           "x": 95,
           "y": 105,

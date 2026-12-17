@@ -3,7 +3,8 @@ COIN JUMPER - GDevelop Assignment 2 (3 difficulty levels)
 Open game.json in GDevelop (File > Open), then press Preview. The game starts on the Menu scene.
 
 Controls
-  Menu:   press 1 / 2 / 3 (or click a level) to choose Easy, Medium or Hard
+  Home:   PLAY (or Enter) opens the level select
+  Level select: press 1 / 2 / 3 (or click a level) to choose Easy, Medium or Hard; BACK / Esc = home
           FULL SCREEN button (or F anywhere) = switch full screen on / off
           HOW TO PLAY button = instructions screen
           SETTINGS button   = Sound effects ON/OFF, Music ON/OFF and the game description
@@ -27,7 +28,8 @@ Screen
   keep the player inside the play area.
 
 Scenes
-  Menu    Title, level choice, How to play and Settings buttons.
+  Menu    Home page: PLAY, How to play, Settings, Full screen.
+  LevelSelect  Easy / Medium / Hard (opened from PLAY).
   Settings   Sound effects / Music toggles, description and copyright (Aashish).
   HowToPlay  Goal, controls and hazards.
   Easy    5 lives, 6 coins, 1 spike, no gaps in the ground, door on the ground.
@@ -51,7 +53,7 @@ Sound, music and settings
   closed with "Stop and go back to previous scene" (PopScene), so a paused level resumes.
 
 Rubric coverage (unchanged from the original, now in every level scene)
-1. Organization & naming - Scenes Menu, Easy, Medium, Hard, Settings, HowToPlay. Objects: Player, Ground,
+1. Organization & naming - Scenes Menu, LevelSelect, Easy, Medium, Hard, Settings, HowToPlay. Objects: Player, Ground,
    FloatingPlatform, Coin, Spikes, MovingSpikes, ExitDoor, Background, CoinsText,
    LivesText, LevelText, TimeText, RetryButton, HomeButton, CompleteText, NextText,
    GameOverText, AllDoneText, Overlay, Wall. Every event group has a comment.

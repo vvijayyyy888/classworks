@@ -241,6 +241,14 @@
         "preloadAsSound": true,
         "preloadInCache": false,
         "userAdded": true
+      },
+      {
+        "file": "assets/overlay.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "overlay.png",
+        "smoothed": true,
+        "userAdded": true
       }
     ],
     "resourceFolders": []
@@ -282,7 +290,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "f0d91d1a-adf4-4b7e-bb5c-9da3bef21dc4",
+          "persistentUuid": "a4a79853-5c62-4bc2-a196-a910dfb99824",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -298,7 +306,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "f0b85569-acb4-4a58-b143-c80e5e22efb3",
+          "persistentUuid": "24022418-7ba3-4823-a63e-7a3992aa6858",
           "width": 0,
           "x": 200,
           "y": 70,
@@ -314,7 +322,7 @@
           "height": 0,
           "layer": "",
           "name": "SubtitleText",
-          "persistentUuid": "40f45916-e725-4581-9b1b-ece0ea9b97f3",
+          "persistentUuid": "ab17d171-6226-49bb-bb21-51857d62d2bf",
           "width": 0,
           "x": 300,
           "y": 170,
@@ -330,7 +338,7 @@
           "height": 0,
           "layer": "",
           "name": "EasyText",
-          "persistentUuid": "b6e8054b-57b3-4b94-bbf8-58c8d4998efb",
+          "persistentUuid": "8e2d3fbe-f677-4c88-a9f0-06e5567b117f",
           "width": 0,
           "x": 70,
           "y": 240,
@@ -346,7 +354,7 @@
           "height": 0,
           "layer": "",
           "name": "MediumText",
-          "persistentUuid": "7ec6f276-87c5-4c0e-b177-49401252f797",
+          "persistentUuid": "25270ab5-ce37-4743-858d-6640c5a06315",
           "width": 0,
           "x": 70,
           "y": 300,
@@ -362,7 +370,7 @@
           "height": 0,
           "layer": "",
           "name": "HardText",
-          "persistentUuid": "13fafc85-c140-4b1f-979a-0ba8a95d096d",
+          "persistentUuid": "9adb5eb2-a120-429e-ab76-cf5e184ac993",
           "width": 0,
           "x": 70,
           "y": 360,
@@ -378,7 +386,7 @@
           "height": 0,
           "layer": "",
           "name": "HelpText",
-          "persistentUuid": "4cdb86c6-56ee-46b7-8958-123cac6edcb6",
+          "persistentUuid": "2c63b1f8-33e3-44e3-b00b-0b103440f339",
           "width": 0,
           "x": 150,
           "y": 460,
@@ -728,6 +736,50 @@
                 "yes",
                 "40",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
               ]
             }
           ]
@@ -1110,7 +1162,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "a129c946-eb45-45ee-9ae7-b68caa90bc0b",
+          "persistentUuid": "95eca6fc-01b6-421b-bf13-39a07bfd14fc",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1126,7 +1178,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "570bee69-0f31-46a8-bcad-0db3120fcdc7",
+          "persistentUuid": "a9f4e3aa-a7ff-4230-ba0d-437ff09c70cf",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -1142,7 +1194,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "dc57d037-bd55-4665-aae9-54879a0ae01c",
+          "persistentUuid": "7f32bbda-8273-4cf1-be70-17d1a3fa14dd",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -1158,7 +1210,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "05ca2769-1d4a-4372-af1e-1647592b2c09",
+          "persistentUuid": "42ccf1be-a97e-43d8-a25d-66b4a7352394",
           "width": 0,
           "x": 400,
           "y": 560,
@@ -1174,7 +1226,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "de07fcc5-45a9-444d-8ae6-b30323f9e072",
+          "persistentUuid": "8d4892fb-de8f-4094-9732-c5ee846f8ef9",
           "width": 0,
           "x": 600,
           "y": 560,
@@ -1190,7 +1242,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "120e5274-171b-489e-bfcd-5333d2f43b64",
+          "persistentUuid": "ead8300a-e1bc-4b79-87c8-eeeaed13a7f9",
           "width": 0,
           "x": 120,
           "y": 450,
@@ -1206,7 +1258,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "e42e9daf-c9aa-46bf-bef9-88c5772fe583",
+          "persistentUuid": "c15373d3-11a1-4329-91e0-6f8a77e3a3a2",
           "width": 0,
           "x": 360,
           "y": 380,
@@ -1222,7 +1274,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "27d167f6-d064-4e75-8dee-696e32565d0c",
+          "persistentUuid": "47e5180f-fa1a-4fa8-9851-89e6bb462697",
           "width": 0,
           "x": 560,
           "y": 440,
@@ -1238,7 +1290,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "b767004b-27d9-4a32-83a8-3cfc8aadc761",
+          "persistentUuid": "90a9571c-1c05-44b5-9a13-ef802da29fc3",
           "width": 0,
           "x": 300,
           "y": 260,
@@ -1254,7 +1306,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "cdd1dbd0-2814-43bf-9113-a515b8f46f15",
+          "persistentUuid": "d56a7588-5fea-47cd-a772-2e35639766f5",
           "width": 0,
           "x": 180,
           "y": 416,
@@ -1270,7 +1322,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "4807949b-d20c-4a46-bd64-2e548db33dbd",
+          "persistentUuid": "bc7d3f15-0ca9-435d-a34c-7809617f7648",
           "width": 0,
           "x": 420,
           "y": 346,
@@ -1286,7 +1338,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "15c0efe3-ad2f-4dc8-827b-379b7bf729cd",
+          "persistentUuid": "803d24be-4869-4c9a-bd76-5b3fc7f6d671",
           "width": 0,
           "x": 620,
           "y": 406,
@@ -1302,7 +1354,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "18bb7179-d84f-47e8-94ad-048f1d7cf3d7",
+          "persistentUuid": "15e64749-14ea-4605-bb11-3d6c0e9f62c0",
           "width": 0,
           "x": 360,
           "y": 226,
@@ -1318,7 +1370,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "78f7a76c-b737-456a-a24e-b6fb48d4f57a",
+          "persistentUuid": "56303c9c-21dc-4570-97a9-47ce6a988905",
           "width": 0,
           "x": 260,
           "y": 526,
@@ -1334,7 +1386,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "2abfc3fc-da3e-45d1-97f6-b3f151f89ab8",
+          "persistentUuid": "9fc51a4d-d6f0-4acf-b767-c8ac850324a7",
           "width": 0,
           "x": 700,
           "y": 526,
@@ -1350,7 +1402,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "9a98e2c7-5d18-4e45-aa2d-8587cc52f5d5",
+          "persistentUuid": "ce3ced10-4302-4b3e-8a19-f3b93e08576a",
           "width": 0,
           "x": 470,
           "y": 544,
@@ -1366,7 +1418,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "7d9cd8f5-b101-429d-a6a0-bae066ecdca1",
+          "persistentUuid": "484e640d-5c44-4141-8262-e59678f6102b",
           "width": 0,
           "x": 740,
           "y": 496,
@@ -1382,7 +1434,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "c3e7909f-7dc4-4324-b125-f3d9f746da52",
+          "persistentUuid": "b1f7da1a-ae2b-4c37-8b96-3a97a3ff88d9",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -1398,7 +1450,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "ea54d41d-f215-421b-842d-4df2e789c88e",
+          "persistentUuid": "0199c6d5-4569-41e4-9373-24a184baf8cc",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -1414,7 +1466,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "79cfebff-d5c6-4dae-8a36-b4ee5cc032c2",
+          "persistentUuid": "90113ac8-c18a-4107-a72c-abb1584d0f3c",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -1430,7 +1482,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "21c44e9f-e40a-4f51-bb84-07e35f81ef58",
+          "persistentUuid": "470d9b1d-e3b0-4fb6-96d7-784470abf0c3",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -1445,12 +1497,76 @@
           "customSize": false,
           "height": 0,
           "layer": "",
-          "name": "MessageText",
-          "persistentUuid": "66ac389b-747b-475a-aa54-0f45fa029f87",
+          "name": "Overlay",
+          "persistentUuid": "00a41b7a-963b-4660-8138-bef432d49f02",
           "width": 0,
-          "x": 200,
-          "y": 220,
-          "zOrder": 10,
+          "x": 0,
+          "y": 0,
+          "zOrder": 9,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "CompleteText",
+          "persistentUuid": "196bb041-1915-471f-b1f3-c56a8aeb6a63",
+          "width": 0,
+          "x": 158,
+          "y": 190,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "NextText",
+          "persistentUuid": "1b625a0e-7116-42a0-a20f-a884e8c8f2c0",
+          "width": 0,
+          "x": 300,
+          "y": 255,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "GameOverText",
+          "persistentUuid": "c63cf11a-25af-4eb6-b23a-8f51d574cbce",
+          "width": 0,
+          "x": 228,
+          "y": 200,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "AllDoneText",
+          "persistentUuid": "94ed08d7-ba1f-4e07-a82d-ac419c5e914a",
+          "width": 0,
+          "x": 210,
+          "y": 170,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -1462,11 +1578,11 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "cf2a77fd-cd60-47d2-a08e-871d3cc938e3",
+          "persistentUuid": "d8e52876-95b5-45e4-b2df-dd6b1c8db100",
           "width": 0,
-          "x": 190,
-          "y": 340,
-          "zOrder": 11,
+          "x": 180,
+          "y": 330,
+          "zOrder": 12,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -1478,11 +1594,107 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "a66a1f3d-f076-4edd-af51-1f81142402e9",
+          "persistentUuid": "b2701139-2fd4-4e94-b60a-50979d0141af",
           "width": 0,
-          "x": 450,
-          "y": 340,
-          "zOrder": 11,
+          "x": 440,
+          "y": 330,
+          "zOrder": 12,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "6f96e306-c4c1-4c0b-b18b-dcb1b8b17510",
+          "width": 0,
+          "x": -400,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "0171590f-2a10-4ee5-bdac-e9f8491c2732",
+          "width": 0,
+          "x": -200,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "f06f8487-c3d0-4608-a7e3-322581e562cd",
+          "width": 0,
+          "x": 800,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "abbeb954-1dc0-4271-9afb-7b5682bccd47",
+          "width": 0,
+          "x": 1000,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 1160,
+          "layer": "",
+          "name": "Wall",
+          "persistentUuid": "a008dcc3-cd9a-406a-8ec3-da0cfffa447a",
+          "width": 40,
+          "x": -40,
+          "y": -600,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 1160,
+          "layer": "",
+          "name": "Wall",
+          "persistentUuid": "54ad4077-9c90-468a-89ba-704bd87e54e4",
+          "width": 40,
+          "x": 800,
+          "y": -600,
+          "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -2086,47 +2298,53 @@
           }
         },
         {
+          "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
-          "name": "MessageText",
-          "type": "TextObject::Text",
+          "name": "Wall",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
-          "bold": true,
-          "italic": false,
-          "smoothed": true,
-          "underlined": false,
-          "string": "",
-          "font": "",
-          "textAlignment": "left",
-          "characterSize": 34,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255
-          },
-          "content": {
-            "bold": true,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "0;0;0",
-            "outlineThickness": 3,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "0;0;0",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "",
-            "font": "",
-            "textAlignment": "left",
-            "verticalTextAlignment": "top",
-            "characterSize": 34,
-            "lineHeight": 0,
-            "color": "255;255;255"
-          }
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "ground.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -2256,6 +2474,219 @@
             "lineHeight": 0,
             "color": "120;255;120"
           }
+        },
+        {
+          "assetStoreId": "",
+          "name": "CompleteText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "LEVEL COMPLETE!",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 52,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "LEVEL COMPLETE!",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 52,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "NextText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "Next: MEDIUM",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Next: MEDIUM",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "GameOverText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "GAME OVER",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 60,
+          "color": {
+            "r": 255,
+            "g": 110,
+            "b": 110
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "GAME OVER",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 60,
+            "lineHeight": 0,
+            "color": "255;110;110"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "AllDoneText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "ALL LEVELS\nCOMPLETED!",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 60,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "ALL LEVELS\nCOMPLETED!",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 60,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Overlay",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "overlay.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "events": [
@@ -2309,16 +2740,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"\""
-              ]
-            },
-            {
-              "type": {
                 "value": "Hide"
               },
               "parameters": [
@@ -2331,6 +2752,128 @@
               },
               "parameters": [
                 "HomeButton"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "CompleteText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "NextText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "GameOverText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "AllDoneText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Overlay"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Wall"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "150"
               ]
             }
           ]
@@ -2965,16 +3508,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"LEVEL COMPLETE!\\nNext: MEDIUM\""
-              ]
-            },
-            {
-              "type": {
                 "value": "PlaySound"
               },
               "parameters": [
@@ -3005,6 +3538,24 @@
                 "ExitDoor.X() + 4",
                 "=",
                 "ExitDoor.Y() + 16"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "CompleteText",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "NextText",
+                ""
               ]
             }
           ]
@@ -3061,16 +3612,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"     GAME OVER\\nClick RETRY or HOME\""
-              ]
-            },
-            {
-              "type": {
                 "value": "PlaySound"
               },
               "parameters": [
@@ -3079,6 +3620,24 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "Overlay",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "GameOverText",
+                ""
               ]
             },
             {
@@ -3599,7 +4158,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "d90292a4-789b-4775-8142-01de4d076206",
+          "persistentUuid": "91d4afdb-8f06-4ca2-9ed8-a7c821d5c08a",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -3615,7 +4174,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c35f29e1-2f06-4d07-9bb0-f076f87de0b1",
+          "persistentUuid": "bfe099b4-7eb9-4159-9ac3-24a51a4c4c95",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -3631,7 +4190,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "04ae502b-a945-44c7-a506-674f4edbeacc",
+          "persistentUuid": "86f24b06-6440-4d7f-a2c3-675f7e3ceb21",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -3647,7 +4206,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "db4d1798-f72c-4158-b92b-c76e5b0027f8",
+          "persistentUuid": "cb63c0d5-e689-4215-9794-e68289a8d123",
           "width": 0,
           "x": 480,
           "y": 560,
@@ -3663,7 +4222,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "b4dd71a7-3666-49ad-83a0-7b3b35b9c3b2",
+          "persistentUuid": "f558f8ec-baf7-4ee4-ab99-46b781ffa7f9",
           "width": 0,
           "x": 680,
           "y": 560,
@@ -3679,7 +4238,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "437c2de1-be3b-4fe8-bfd5-260cebb6bd7a",
+          "persistentUuid": "5ce9e807-0370-4514-942d-a3ed97d74b89",
           "width": 0,
           "x": 100,
           "y": 450,
@@ -3695,7 +4254,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "afeb3ca3-4ce9-4243-9e88-7d8ad481efa2",
+          "persistentUuid": "b33f8860-3f60-49f2-b3bb-dc005b5e4791",
           "width": 0,
           "x": 300,
           "y": 360,
@@ -3711,7 +4270,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "dd68f924-0d8f-4430-ad0c-cede24323719",
+          "persistentUuid": "f3f2a5eb-4940-48f8-8740-79f89b9b8e2a",
           "width": 0,
           "x": 520,
           "y": 440,
@@ -3727,7 +4286,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "55f21cf7-eb80-48f7-8681-dd48fd34b8c4",
+          "persistentUuid": "940633cf-fbab-4a07-99ff-80829c1bce38",
           "width": 0,
           "x": 600,
           "y": 300,
@@ -3743,7 +4302,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "d5f3cf4c-1986-4e8d-9aa1-6b8f31253d38",
+          "persistentUuid": "28ed119f-0dbc-464d-ac94-f93f0898c91b",
           "width": 0,
           "x": 360,
           "y": 220,
@@ -3759,7 +4318,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "759d73cb-65ed-42c5-8527-17c94d33b38e",
+          "persistentUuid": "e1cfcb83-0996-4d26-8d81-28139b50d55e",
           "width": 0,
           "x": 110,
           "y": 250,
@@ -3775,7 +4334,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "dd48fbef-2ec0-48ad-91f2-d267a660fec6",
+          "persistentUuid": "5ecadd87-b66a-4349-8518-f7e94d80883b",
           "width": 0,
           "x": 168,
           "y": 416,
@@ -3791,7 +4350,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "65f49ec4-11e9-4880-a82c-46973a6d7b78",
+          "persistentUuid": "d1c02006-aef2-4ca2-a550-51e63f128b23",
           "width": 0,
           "x": 368,
           "y": 326,
@@ -3807,7 +4366,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "ea7cc717-ce03-42c6-943b-654788628494",
+          "persistentUuid": "3103700c-c263-4652-b148-b8f25faf6c4f",
           "width": 0,
           "x": 588,
           "y": 406,
@@ -3823,7 +4382,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c5be1517-7211-494c-b682-66e56047c908",
+          "persistentUuid": "114d045c-a31a-402e-a1ea-b0a488e56f2b",
           "width": 0,
           "x": 668,
           "y": 266,
@@ -3839,7 +4398,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "3702d8c1-7f08-4167-8504-3629235451a7",
+          "persistentUuid": "ad6c9ac1-559f-473b-9d8f-30870aaba96c",
           "width": 0,
           "x": 178,
           "y": 216,
@@ -3855,7 +4414,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "5962bf01-50d5-468d-8d9d-369cf676b7e2",
+          "persistentUuid": "ff2d332d-4bb8-46e0-a5f2-b882a75a0dc7",
           "width": 0,
           "x": 250,
           "y": 526,
@@ -3871,7 +4430,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c7a81c0d-f114-4eea-8732-05abeeed1dc4",
+          "persistentUuid": "74de3b6b-9bd7-4ba2-9fe3-be11d85e2d38",
           "width": 0,
           "x": 720,
           "y": 526,
@@ -3887,7 +4446,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "74e362dd-c7a4-4a90-b9ca-683c5ae41184",
+          "persistentUuid": "20d30e21-33d5-474e-afce-d97dd0bd8570",
           "width": 0,
           "x": 30,
           "y": 526,
@@ -3903,7 +4462,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "7f2ea15c-2c22-42da-b9fa-f585ab691b33",
+          "persistentUuid": "8a7803b9-73b0-4a39-b721-f7975e734cba",
           "width": 0,
           "x": 300,
           "y": 544,
@@ -3919,7 +4478,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "8efb8829-d704-4989-8d41-54caa00bb0c4",
+          "persistentUuid": "b0535581-0352-45b0-91ca-87324f620e35",
           "width": 0,
           "x": 600,
           "y": 544,
@@ -3935,7 +4494,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "140f26cf-0fc0-4946-9464-6a096886a224",
+          "persistentUuid": "890e0aa8-2926-47ef-abac-f5175e8b66d9",
           "width": 0,
           "x": 416,
           "y": 156,
@@ -3951,7 +4510,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "2d1fc8df-cae0-4c70-9c36-c40eecb72814",
+          "persistentUuid": "9266afd3-1e55-4aa5-b1e8-3f17a818bfaf",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -3967,7 +4526,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "872a3424-8853-4b4e-b185-de9218d89d78",
+          "persistentUuid": "472f8490-ecbd-471b-a0e2-f43de3823a61",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -3983,7 +4542,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "bf03b1df-cea6-4850-9199-2344db315b8e",
+          "persistentUuid": "a264c522-4020-4d7b-a72d-5435ecaa3839",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -3999,7 +4558,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "d02b904b-21f1-42b2-b2bd-a7cab22b4223",
+          "persistentUuid": "1c054120-15d6-4032-87a3-f16887c8c244",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -4014,12 +4573,76 @@
           "customSize": false,
           "height": 0,
           "layer": "",
-          "name": "MessageText",
-          "persistentUuid": "2d28895e-027f-4ee7-afee-82215fa2b769",
+          "name": "Overlay",
+          "persistentUuid": "fb50ff2e-c6b4-4034-aa90-8ac67fd0f02e",
           "width": 0,
-          "x": 200,
-          "y": 220,
-          "zOrder": 10,
+          "x": 0,
+          "y": 0,
+          "zOrder": 9,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "CompleteText",
+          "persistentUuid": "af60a2df-4c16-49fb-9e59-d0dad278d34e",
+          "width": 0,
+          "x": 158,
+          "y": 190,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "NextText",
+          "persistentUuid": "77cea7cf-1ab5-4b48-bee0-27c24de35fe8",
+          "width": 0,
+          "x": 300,
+          "y": 255,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "GameOverText",
+          "persistentUuid": "2f8e331d-0f52-48d6-b027-af7edaf82712",
+          "width": 0,
+          "x": 228,
+          "y": 200,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "AllDoneText",
+          "persistentUuid": "64610c1b-7b8a-4e93-88fa-a9bc458a6ea0",
+          "width": 0,
+          "x": 210,
+          "y": 170,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -4031,11 +4654,11 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "d9a4c4fc-1512-495e-8a86-19e83f0858ce",
+          "persistentUuid": "e6e1a846-ea88-4580-8c7d-30ef6ade1fbd",
           "width": 0,
-          "x": 190,
-          "y": 340,
-          "zOrder": 11,
+          "x": 180,
+          "y": 330,
+          "zOrder": 12,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -4047,11 +4670,107 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "d94e9cb4-6653-4832-8e84-61b5f7512063",
+          "persistentUuid": "00f12ec8-d912-4916-b5d2-c8e793dbfbac",
           "width": 0,
-          "x": 450,
-          "y": 340,
-          "zOrder": 11,
+          "x": 440,
+          "y": 330,
+          "zOrder": 12,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "5bdb6ecf-03ca-4006-9b70-c7d08ceb5332",
+          "width": 0,
+          "x": -400,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "b36f4eaf-0006-4ab7-bf61-6b6e3bc94547",
+          "width": 0,
+          "x": -200,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "f285ba85-a4a9-46cd-ae2a-d33674db19b8",
+          "width": 0,
+          "x": 880,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "45752764-e967-4cc9-95a0-17b957ab97d0",
+          "width": 0,
+          "x": 1080,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 1160,
+          "layer": "",
+          "name": "Wall",
+          "persistentUuid": "c046ab58-9372-4ed0-8362-1c944b908e25",
+          "width": 40,
+          "x": -40,
+          "y": -600,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 1160,
+          "layer": "",
+          "name": "Wall",
+          "persistentUuid": "5634f45e-fdea-4612-9ad0-2b033eb18538",
+          "width": 40,
+          "x": 800,
+          "y": -600,
+          "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -4655,47 +5374,53 @@
           }
         },
         {
+          "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
-          "name": "MessageText",
-          "type": "TextObject::Text",
+          "name": "Wall",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
-          "bold": true,
-          "italic": false,
-          "smoothed": true,
-          "underlined": false,
-          "string": "",
-          "font": "",
-          "textAlignment": "left",
-          "characterSize": 34,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255
-          },
-          "content": {
-            "bold": true,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "0;0;0",
-            "outlineThickness": 3,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "0;0;0",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "",
-            "font": "",
-            "textAlignment": "left",
-            "verticalTextAlignment": "top",
-            "characterSize": 34,
-            "lineHeight": 0,
-            "color": "255;255;255"
-          }
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "ground.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -4825,6 +5550,219 @@
             "lineHeight": 0,
             "color": "120;255;120"
           }
+        },
+        {
+          "assetStoreId": "",
+          "name": "CompleteText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "LEVEL COMPLETE!",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 52,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "LEVEL COMPLETE!",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 52,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "NextText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "Next: HARD",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Next: HARD",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "GameOverText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "GAME OVER",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 60,
+          "color": {
+            "r": 255,
+            "g": 110,
+            "b": 110
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "GAME OVER",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 60,
+            "lineHeight": 0,
+            "color": "255;110;110"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "AllDoneText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "ALL LEVELS\nCOMPLETED!",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 60,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "ALL LEVELS\nCOMPLETED!",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 60,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Overlay",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "overlay.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "events": [
@@ -4878,16 +5816,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"\""
-              ]
-            },
-            {
-              "type": {
                 "value": "Hide"
               },
               "parameters": [
@@ -4900,6 +5828,128 @@
               },
               "parameters": [
                 "HomeButton"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "CompleteText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "NextText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "GameOverText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "AllDoneText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Overlay"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Wall"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "150"
               ]
             }
           ]
@@ -5534,16 +6584,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"LEVEL COMPLETE!\\nNext: HARD\""
-              ]
-            },
-            {
-              "type": {
                 "value": "PlaySound"
               },
               "parameters": [
@@ -5574,6 +6614,24 @@
                 "ExitDoor.X() + 4",
                 "=",
                 "ExitDoor.Y() + 16"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "CompleteText",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "NextText",
+                ""
               ]
             }
           ]
@@ -5630,16 +6688,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"     GAME OVER\\nClick RETRY or HOME\""
-              ]
-            },
-            {
-              "type": {
                 "value": "PlaySound"
               },
               "parameters": [
@@ -5648,6 +6696,24 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "Overlay",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "GameOverText",
+                ""
               ]
             },
             {
@@ -6174,7 +7240,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "5f9f9bb4-9eb5-49ad-aab7-734a704836b3",
+          "persistentUuid": "3a4a0819-52df-4a2b-8bca-ca8509dcea98",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -6190,7 +7256,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "bae7c2d0-6836-4ac6-8460-6171d249f9fe",
+          "persistentUuid": "228e3691-115d-4c62-9147-e0a9532e21f2",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -6206,7 +7272,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "0d6439b5-53ff-4480-bca2-5006896b763f",
+          "persistentUuid": "dd221fbd-ea70-4945-8845-2dc3fd52ba3b",
           "width": 0,
           "x": 300,
           "y": 560,
@@ -6222,7 +7288,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "aca1b0bb-25cf-4bea-a35b-956a950b0798",
+          "persistentUuid": "3dbcf33a-5a3f-4c07-9688-f1a6e9f219d6",
           "width": 0,
           "x": 640,
           "y": 560,
@@ -6238,7 +7304,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ec676388-2f89-4f20-a94c-6b24723b2a33",
+          "persistentUuid": "850aecdc-0d5f-4760-8b73-141866de385b",
           "width": 0,
           "x": 60,
           "y": 440,
@@ -6254,7 +7320,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "8c82b5dd-d69e-4d99-86a1-f9ab3af1f7b5",
+          "persistentUuid": "ba6c1961-158d-472c-a5ad-b86faf4f8093",
           "width": 0,
           "x": 240,
           "y": 340,
@@ -6270,7 +7336,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "4f1ff6c0-5d54-4203-a7b4-1d4c3dd64709",
+          "persistentUuid": "a431e197-2e54-4771-a79c-ab5fe5511644",
           "width": 0,
           "x": 470,
           "y": 420,
@@ -6286,7 +7352,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "fe2d37c0-85c3-4620-83bb-2c9768582f06",
+          "persistentUuid": "b6a508d1-f7eb-43cf-9df2-4a235ab3f613",
           "width": 0,
           "x": 560,
           "y": 300,
@@ -6302,7 +7368,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "92aa61e4-b9f9-416f-85e1-a7d2baa114b3",
+          "persistentUuid": "1ca4bbd6-4d17-4a04-a3b4-7ae9318aa74b",
           "width": 0,
           "x": 380,
           "y": 200,
@@ -6318,7 +7384,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "8e58c6dd-e419-4eb4-8af5-849f63375f6f",
+          "persistentUuid": "92d85927-bc7c-42cd-984d-75d02351a038",
           "width": 0,
           "x": 40,
           "y": 190,
@@ -6334,7 +7400,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "182048a3-e6a4-48e7-80f7-9f1ca35135eb",
+          "persistentUuid": "8704edaa-bdbd-453a-9929-905963a5078b",
           "width": 0,
           "x": 620,
           "y": 140,
@@ -6350,7 +7416,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "5f798133-faa2-433a-9f67-bffe89599b7e",
+          "persistentUuid": "8a11235d-f41e-42cf-b5ab-b1e5d8ad3857",
           "width": 0,
           "x": 10,
           "y": 526,
@@ -6366,7 +7432,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "4b9f66f5-2b65-420e-a2c9-22c3b5bd01f7",
+          "persistentUuid": "f083f5df-7a49-44fd-8075-b6215fc2f00e",
           "width": 0,
           "x": 400,
           "y": 526,
@@ -6382,7 +7448,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "d4fdabaa-ccfb-42df-81c4-cb95d661b6f1",
+          "persistentUuid": "2c492771-e4d2-46c9-8ac4-8472753c5416",
           "width": 0,
           "x": 740,
           "y": 526,
@@ -6398,7 +7464,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "72a9c4bf-2a27-4eb4-afa1-0064821a4764",
+          "persistentUuid": "933fe79f-2db4-4289-8299-cc8744f9dfb4",
           "width": 0,
           "x": 128,
           "y": 406,
@@ -6414,7 +7480,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "17898548-ad48-48af-bbbe-5971c4799004",
+          "persistentUuid": "99673ed5-2df9-4520-8c75-470311e5d2ec",
           "width": 0,
           "x": 308,
           "y": 306,
@@ -6430,7 +7496,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "99534194-14cc-45a8-8c74-665ec708d9da",
+          "persistentUuid": "0979de53-c1e6-4e5f-b51f-d872cf0e05c4",
           "width": 0,
           "x": 538,
           "y": 386,
@@ -6446,7 +7512,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "77beddf5-95af-4004-98ac-9b09d9a94c01",
+          "persistentUuid": "bbb4260b-d648-4d75-b8be-bf0b0a603bde",
           "width": 0,
           "x": 590,
           "y": 266,
@@ -6462,7 +7528,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "005db458-d64e-45cb-beed-6fadc20300ac",
+          "persistentUuid": "22cf11ba-fd69-4ebd-9f95-144fbe2b54d4",
           "width": 0,
           "x": 448,
           "y": 166,
@@ -6478,7 +7544,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "d185feb5-c990-41b4-8cea-c0608efedb2e",
+          "persistentUuid": "431f2ace-194b-49aa-b9af-2272b6387809",
           "width": 0,
           "x": 108,
           "y": 156,
@@ -6494,7 +7560,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "cc98dda4-cc13-4329-bbc0-8777a07327f9",
+          "persistentUuid": "0b76981c-02fb-4423-8e03-18af8e39fd33",
           "width": 0,
           "x": 650,
           "y": 106,
@@ -6510,7 +7576,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "7e26fe5e-72c6-4c4b-866c-2395578acec0",
+          "persistentUuid": "f8eacc27-33fe-43a5-8311-74170d6a3ad8",
           "width": 0,
           "x": 150,
           "y": 544,
@@ -6526,7 +7592,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "ce91ba39-5681-400c-b978-f82197367954",
+          "persistentUuid": "d38b75aa-30c2-46d7-b373-f371ccd8a5f7",
           "width": 0,
           "x": 690,
           "y": 544,
@@ -6542,7 +7608,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "2ba426fc-0ce8-4a52-a7aa-aad8fe56a2d0",
+          "persistentUuid": "c48b8394-bbc9-471a-b623-ad911ddafd29",
           "width": 0,
           "x": 380,
           "y": 544,
@@ -6571,7 +7637,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "58ca95d2-dfdf-4643-9fd6-84712034eab0",
+          "persistentUuid": "5464a816-259c-4a84-90cf-08a5cb9af566",
           "width": 0,
           "x": 620,
           "y": 284,
@@ -6600,7 +7666,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "b968c874-22f6-433f-bd66-3700cbc33f84",
+          "persistentUuid": "cc7bf87f-6e25-40e6-b457-61bbe3774b86",
           "width": 0,
           "x": 720,
           "y": 76,
@@ -6616,7 +7682,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "758b75e6-d8c1-4a64-a46d-f034291adfc1",
+          "persistentUuid": "affb542a-3bd1-4c93-8f1e-8d16a875fc82",
           "width": 0,
           "x": 40,
           "y": 480,
@@ -6632,7 +7698,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "d54330d3-7eb5-43bc-a321-80df4c69f740",
+          "persistentUuid": "3106d123-4eaf-4079-ab9d-acad3a14ef80",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -6648,7 +7714,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "337730a2-e95b-4e70-b24b-47a551de693e",
+          "persistentUuid": "2ef6e105-faf6-4507-82c3-51f549bd4f52",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -6664,7 +7730,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "cec30f7d-8c94-48c4-8ab8-89bfcf0229dc",
+          "persistentUuid": "ff6040f2-c21f-4f68-8802-2e0b07300e50",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -6679,12 +7745,76 @@
           "customSize": false,
           "height": 0,
           "layer": "",
-          "name": "MessageText",
-          "persistentUuid": "6a1370d6-9436-4bbc-a097-2b18523d7444",
+          "name": "Overlay",
+          "persistentUuid": "66bd68f6-e64a-4a1d-b5ab-670c5a0003dd",
           "width": 0,
-          "x": 200,
-          "y": 220,
-          "zOrder": 10,
+          "x": 0,
+          "y": 0,
+          "zOrder": 9,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "CompleteText",
+          "persistentUuid": "70235285-ed9c-4d15-9774-2b7833ee8662",
+          "width": 0,
+          "x": 158,
+          "y": 190,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "NextText",
+          "persistentUuid": "4f9e9654-a4e2-4300-8b01-36c97ea82a0b",
+          "width": 0,
+          "x": 300,
+          "y": 255,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "GameOverText",
+          "persistentUuid": "aa7f3523-0995-403e-a736-ba5ffbdfa2bb",
+          "width": 0,
+          "x": 228,
+          "y": 200,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "AllDoneText",
+          "persistentUuid": "bdcc093c-bdeb-430f-b9f1-703da92cd3e3",
+          "width": 0,
+          "x": 210,
+          "y": 170,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -6696,11 +7826,11 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "7882a176-7091-455d-98f6-1713dcaac9ef",
+          "persistentUuid": "54c2326d-8ead-408a-922b-ddbf7f72c9fe",
           "width": 0,
-          "x": 190,
-          "y": 340,
-          "zOrder": 11,
+          "x": 180,
+          "y": 330,
+          "zOrder": 12,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -6712,11 +7842,107 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "24cbfb1b-af54-47f8-8bd0-50667b6692a4",
+          "persistentUuid": "68c18dcc-cbb7-4d5c-8415-f4f86ffa95d2",
           "width": 0,
-          "x": 450,
-          "y": 340,
-          "zOrder": 11,
+          "x": 440,
+          "y": 330,
+          "zOrder": 12,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "a38224fa-b7d7-4d3c-adeb-f69b726abf8d",
+          "width": 0,
+          "x": -400,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "59361e17-3d73-4630-b101-a8677a2bc1ac",
+          "width": 0,
+          "x": -200,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "2a271630-cbf9-4343-a1f7-8cf251c6822c",
+          "width": 0,
+          "x": 840,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "Ground",
+          "persistentUuid": "0ddae5d9-8ec6-4e54-bdc7-f4aaf2258c02",
+          "width": 0,
+          "x": 1040,
+          "y": 560,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 1160,
+          "layer": "",
+          "name": "Wall",
+          "persistentUuid": "020d7b09-d9ee-4ecb-8fc4-19bff88f4249",
+          "width": 40,
+          "x": -40,
+          "y": -600,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 1160,
+          "layer": "",
+          "name": "Wall",
+          "persistentUuid": "0e3c9dcc-9990-43e2-89d4-7a54ec2235f8",
+          "width": 40,
+          "x": 800,
+          "y": -600,
+          "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [],
@@ -6728,7 +7954,7 @@
           "height": 0,
           "layer": "",
           "name": "TimeText",
-          "persistentUuid": "d37fdd2e-1cbf-4867-b336-9f6230f8472a",
+          "persistentUuid": "b8d83efe-3384-43c9-8f80-0905f98bc130",
           "width": 0,
           "x": 600,
           "y": 42,
@@ -7336,47 +8562,53 @@
           }
         },
         {
+          "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
-          "name": "MessageText",
-          "type": "TextObject::Text",
+          "name": "Wall",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
-          "bold": true,
-          "italic": false,
-          "smoothed": true,
-          "underlined": false,
-          "string": "",
-          "font": "",
-          "textAlignment": "left",
-          "characterSize": 34,
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255
-          },
-          "content": {
-            "bold": true,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "0;0;0",
-            "outlineThickness": 3,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "0;0;0",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "",
-            "font": "",
-            "textAlignment": "left",
-            "verticalTextAlignment": "top",
-            "characterSize": 34,
-            "lineHeight": 0,
-            "color": "255;255;255"
-          }
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "ground.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -7506,6 +8738,219 @@
             "lineHeight": 0,
             "color": "120;255;120"
           }
+        },
+        {
+          "assetStoreId": "",
+          "name": "CompleteText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "LEVEL COMPLETE!",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 52,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "LEVEL COMPLETE!",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 52,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "NextText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": " ",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": " ",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "GameOverText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "GAME OVER",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 60,
+          "color": {
+            "r": 255,
+            "g": 110,
+            "b": 110
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "GAME OVER",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 60,
+            "lineHeight": 0,
+            "color": "255;110;110"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "AllDoneText",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "ALL LEVELS\nCOMPLETED!",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 60,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "ALL LEVELS\nCOMPLETED!",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 60,
+            "lineHeight": 0,
+            "color": "255;230;80"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Overlay",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "overlay.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -7656,16 +9101,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"\""
-              ]
-            },
-            {
-              "type": {
                 "value": "Hide"
               },
               "parameters": [
@@ -7678,6 +9113,128 @@
               },
               "parameters": [
                 "HomeButton"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "CompleteText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "NextText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "GameOverText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "AllDoneText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Overlay"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Wall"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "150"
               ]
             }
           ]
@@ -8312,16 +9869,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"LEVEL COMPLETE!\""
-              ]
-            },
-            {
-              "type": {
                 "value": "PlaySound"
               },
               "parameters": [
@@ -8352,6 +9899,24 @@
                 "ExitDoor.X() + 4",
                 "=",
                 "ExitDoor.Y() + 16"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "CompleteText",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "NextText",
+                ""
               ]
             }
           ]
@@ -8408,16 +9973,6 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
-              },
-              "parameters": [
-                "MessageText",
-                "=",
-                "\"     GAME OVER\\nClick RETRY or HOME\""
-              ]
-            },
-            {
-              "type": {
                 "value": "PlaySound"
               },
               "parameters": [
@@ -8426,6 +9981,24 @@
                 "",
                 "100",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "Overlay",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "GameOverText",
+                ""
               ]
             },
             {
@@ -8831,12 +10404,40 @@
             },
             {
               "type": {
-                "value": "TextObject::String"
+                "value": "Hide"
               },
               "parameters": [
-                "MessageText",
+                "CompleteText"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "Overlay",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "AllDoneText",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreXY"
+              },
+              "parameters": [
+                "HomeButton",
                 "=",
-                "\"ALL LEVELS\\nCOMPLETED!\""
+                "310",
+                "=",
+                "340"
               ]
             },
             {

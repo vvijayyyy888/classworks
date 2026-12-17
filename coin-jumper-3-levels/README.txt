@@ -4,6 +4,7 @@ Open game.json in GDevelop (File > Open), then press Preview. The game starts on
 
 Controls
   Menu:   press 1 / 2 / 3 (or click a level) to choose Easy, Medium or Hard
+          FULL SCREEN button (or F anywhere) = switch full screen on / off
           HOW TO PLAY button = instructions screen
           SETTINGS button   = Sound effects ON/OFF, Music ON/OFF and the game description
           (Settings also opens during a level: SETTINGS at the top of the screen pauses the level;
@@ -19,7 +20,8 @@ Controls
 Goal: collect every coin to unlock the door, then touch the door. Avoid spikes and gaps.
 
 Screen
-  The game fills the whole window: at scene start the camera is centred on the 800x600 play
+  The game fills the whole window (the fill runs every frame, so it also adapts when the
+  window is resized or switched to full screen): at scene start the camera is centred on the 800x600 play
   area, the Background (and the dark Overlay used behind messages) is stretched to
   SceneWindowWidth(), extra Ground continues past the edges, and invisible Wall objects
   keep the player inside the play area.

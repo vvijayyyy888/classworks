@@ -303,7 +303,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "8f610fac-5297-4d36-924d-3b10e4ce3237",
+          "persistentUuid": "38b822d7-3c2b-4c29-9262-5e20a0770d7f",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -319,7 +319,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "e46083f0-e130-457c-a76e-cda3310cfcc8",
+          "persistentUuid": "da54833a-2df3-478d-8e86-a1fd11191461",
           "width": 0,
           "x": 200,
           "y": 70,
@@ -335,7 +335,7 @@
           "height": 0,
           "layer": "",
           "name": "SubtitleText",
-          "persistentUuid": "dc7da005-e8fe-49f6-9147-099f68942b0f",
+          "persistentUuid": "4d5787a4-4825-4c80-85a7-fef56dfff292",
           "width": 0,
           "x": 300,
           "y": 170,
@@ -351,7 +351,7 @@
           "height": 0,
           "layer": "",
           "name": "EasyText",
-          "persistentUuid": "7aa893d5-e8fe-4364-91bb-6944405e24fc",
+          "persistentUuid": "5faba608-7230-4f55-b27a-9e8cc7dbc1fe",
           "width": 0,
           "x": 70,
           "y": 240,
@@ -367,7 +367,7 @@
           "height": 0,
           "layer": "",
           "name": "MediumText",
-          "persistentUuid": "56ee2ae4-23a1-431e-8b93-16f1f5a0df91",
+          "persistentUuid": "cf8cec03-d36e-4b80-9a35-67fa50c93cfe",
           "width": 0,
           "x": 70,
           "y": 300,
@@ -383,7 +383,7 @@
           "height": 0,
           "layer": "",
           "name": "HardText",
-          "persistentUuid": "4a765075-7ea4-4945-acfe-b104ceb9f6db",
+          "persistentUuid": "8f394757-859e-4433-85cd-207833035a37",
           "width": 0,
           "x": 70,
           "y": 360,
@@ -399,7 +399,7 @@
           "height": 0,
           "layer": "",
           "name": "HowToButton",
-          "persistentUuid": "b8c00970-bce4-4d86-bd43-0acafba8cc04",
+          "persistentUuid": "bf32ae71-8ac2-4f7e-a01f-cad79c715851",
           "width": 0,
           "x": 120,
           "y": 420,
@@ -415,7 +415,7 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "180e8007-a9b3-4783-b98c-9f6f658f617f",
+          "persistentUuid": "cff1faa3-b357-42b7-8421-985a5cfd84e8",
           "width": 0,
           "x": 440,
           "y": 420,
@@ -431,10 +431,26 @@
           "height": 0,
           "layer": "",
           "name": "HelpText",
-          "persistentUuid": "b2bf77f4-dfa1-4699-862a-a981c20bca07",
+          "persistentUuid": "2bf8b5a0-59fc-4b89-8519-947e718b8978",
           "width": 0,
           "x": 207,
-          "y": 500,
+          "y": 485,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "FullScreenButton",
+          "persistentUuid": "ad69d931-9600-41c5-9b26-2c97f16c9aa7",
+          "width": 0,
+          "x": 300,
+          "y": 535,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -783,6 +799,49 @@
             "characterSize": 30,
             "lineHeight": 0,
             "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "FullScreenButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ FULL SCREEN ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 24,
+          "color": {
+            "r": 255,
+            "g": 230,
+            "b": 80
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ FULL SCREEN ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 24,
+            "lineHeight": 0,
+            "color": "255;230;80"
           }
         },
         {
@@ -1326,6 +1385,234 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FULL SCREEN: click FullScreenButton or press F. Exit is checked first so one click only switches once.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "BuiltinCommonInstructions::And"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "SourisSurObjet"
+                      },
+                      "parameters": [
+                        "FullScreenButton",
+                        "",
+                        "yes",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "MouseButtonReleased"
+                      },
+                      "parameters": [
+                        "",
+                        "Left"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "f"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "IsFullScreen"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetFullScreen"
+              },
+              "parameters": [
+                "",
+                "no",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "BuiltinCommonInstructions::And"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "SourisSurObjet"
+                      },
+                      "parameters": [
+                        "FullScreenButton",
+                        "",
+                        "yes",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "MouseButtonReleased"
+                      },
+                      "parameters": [
+                        "",
+                        "Left"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "f"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "IsFullScreen"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetFullScreen"
+              },
+              "parameters": [
+                "",
+                "yes",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FILL THE WINDOW every frame (the window size is only known after the game starts, and it changes when going full screen).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -1450,7 +1737,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "5774fa2f-d75a-4ec2-9077-ed06c7431267",
+          "persistentUuid": "f30f9021-523b-4311-87de-468b1ec19ea2",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1466,7 +1753,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "25c1bbd3-cf65-4c90-82eb-2cc76348e145",
+          "persistentUuid": "3934f439-53b5-4d39-b366-2c40c7653f31",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -1482,7 +1769,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "f87312ee-724f-46a4-a74e-58ea8d70e2e8",
+          "persistentUuid": "6ee7352a-882f-4354-b266-534222e5b208",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -1498,7 +1785,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "5161598e-9e38-4e7e-b7da-25842fc6c279",
+          "persistentUuid": "a85f1a0e-7d53-46d0-8a7b-2ecf2efe75cf",
           "width": 0,
           "x": 400,
           "y": 560,
@@ -1514,7 +1801,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "adef2ffe-85fd-49b0-80aa-561e4eaf7cbc",
+          "persistentUuid": "3e48a9df-0b0b-4327-9848-c45f0a6f2867",
           "width": 0,
           "x": 600,
           "y": 560,
@@ -1530,7 +1817,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "d6ebf703-e72a-4f1b-90d2-66221b43753d",
+          "persistentUuid": "634a0202-ec7b-4aaf-b182-d8afcee326cb",
           "width": 0,
           "x": 120,
           "y": 450,
@@ -1546,7 +1833,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "753d5fd9-7e0d-43db-8057-4e14f21feed3",
+          "persistentUuid": "eb1420fc-3e0e-42c5-801f-2fc91e833e70",
           "width": 0,
           "x": 360,
           "y": 380,
@@ -1562,7 +1849,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "29c16f95-6ed5-4521-a9e4-fc29656bf974",
+          "persistentUuid": "56a48628-8155-4d23-8f2f-982dc6119cb1",
           "width": 0,
           "x": 560,
           "y": 440,
@@ -1578,7 +1865,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "bd6fc02f-72f4-4b3c-bf37-ccacc5abd634",
+          "persistentUuid": "ef7e1824-dc51-447d-b36d-2f7066e7a9a0",
           "width": 0,
           "x": 300,
           "y": 260,
@@ -1594,7 +1881,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "db9513b1-4ee7-404b-bb49-eac72f98d23f",
+          "persistentUuid": "6b27c634-d1ab-4cdb-9c7d-b5310d76e5cd",
           "width": 0,
           "x": 180,
           "y": 416,
@@ -1610,7 +1897,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "9d491636-cfeb-4e4c-93cf-788a055ed5d5",
+          "persistentUuid": "3de4b348-8bb6-49b6-9fc1-1c3892350b75",
           "width": 0,
           "x": 420,
           "y": 346,
@@ -1626,7 +1913,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "e436d0a6-8b1c-4918-8441-0d2f08ccf8d6",
+          "persistentUuid": "402ae238-55e5-4bdf-b802-783fde717293",
           "width": 0,
           "x": 620,
           "y": 406,
@@ -1642,7 +1929,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "26bf2f5b-f1f4-416d-9ec9-6d1452eda1a4",
+          "persistentUuid": "752a513f-a956-4293-8da9-05c1841d97bf",
           "width": 0,
           "x": 360,
           "y": 226,
@@ -1658,7 +1945,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "67af5daa-4388-4437-9dc9-26730ccdfb16",
+          "persistentUuid": "16029bca-efc4-44f3-9530-2053356a4859",
           "width": 0,
           "x": 260,
           "y": 526,
@@ -1674,7 +1961,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "709f58c5-28a6-4d6b-be59-c9474632a86c",
+          "persistentUuid": "42701e18-21eb-4891-9930-ea0ad75d2c63",
           "width": 0,
           "x": 700,
           "y": 526,
@@ -1690,7 +1977,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "b6ee420f-83d6-4156-bb9f-48c6a8703a55",
+          "persistentUuid": "99c77ada-4716-42ca-9e9d-03ab1ba1e760",
           "width": 0,
           "x": 470,
           "y": 544,
@@ -1706,7 +1993,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "07d32b77-44a8-4942-8fbf-28cac04eae23",
+          "persistentUuid": "ba9e3b3f-a67b-4766-9d0b-9855f2a598ff",
           "width": 0,
           "x": 740,
           "y": 496,
@@ -1722,7 +2009,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "68ea0a43-28fc-4899-acd5-640de3a9fce0",
+          "persistentUuid": "665d7d3c-144e-405d-b653-4ace3b115cbc",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -1738,7 +2025,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "37d8b864-66e2-48ba-b8b5-b2cd46fe579f",
+          "persistentUuid": "1fce13bf-ecc8-453c-ad8e-30c235261609",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -1754,7 +2041,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "0da99315-87ed-498b-bfcf-5f8a3c12256e",
+          "persistentUuid": "e1c5e2ef-f49d-4bc4-941c-d2d85769e208",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -1770,7 +2057,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "d6043cf1-fd86-40f3-83e5-2e47c973d937",
+          "persistentUuid": "5ae64a8e-353d-4d59-93ff-7a632cf7eb6f",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -1786,7 +2073,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "cb3dd7e3-8e8b-43ea-b5b4-31ceee9cb0ad",
+          "persistentUuid": "9bac3061-e7a0-4499-bd8f-70086d386c15",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1802,7 +2089,7 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "87d552a0-112e-45b7-a9ea-dbcbe230dbe4",
+          "persistentUuid": "216b644b-41c9-454e-91c8-ff230023de60",
           "width": 0,
           "x": 330,
           "y": 14,
@@ -1818,7 +2105,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "1dd6849d-d058-4f9f-b293-71626d0123e8",
+          "persistentUuid": "eb627b9e-e4d7-4731-9d8f-c10f9b8ce91a",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -1834,7 +2121,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "bd8ca275-1993-4b2e-99d5-8f82b3c595f0",
+          "persistentUuid": "401ebf58-9fcb-4a80-acfa-4f5f5fdae9cf",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -1850,7 +2137,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "a8e90f81-446f-41dd-8a9f-31ba4f5e0a3a",
+          "persistentUuid": "6a02619a-b245-4df9-b627-42d63dee4698",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -1866,7 +2153,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "36728551-1f48-4be0-86db-86c659c48164",
+          "persistentUuid": "89f51e7b-3b61-4198-862c-61cc6d351cb8",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -1882,7 +2169,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "6d001621-3f5e-4e7b-afb2-bacd2a0baefb",
+          "persistentUuid": "4ecbf0d8-cab7-4fbd-9a63-cf011eaae757",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -1898,7 +2185,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "522e3232-6b18-423e-8c5b-d9e70e2e74ad",
+          "persistentUuid": "01bf5e61-30d1-4bd9-95b4-4bd4e49d3944",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -1914,7 +2201,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "46969b54-4681-41b0-ac14-2c31db64dea3",
+          "persistentUuid": "4fb17773-30f0-4b0c-a2bb-9f8b6ff5d0a5",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -1930,7 +2217,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "85d8d5b0-2c20-41cb-895e-5959b779aa4f",
+          "persistentUuid": "0e75cc5d-b04d-43b5-a28b-6201a4e3e26f",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -1946,7 +2233,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "acda344f-d54c-4d02-ba25-e53f02284a53",
+          "persistentUuid": "96d614bf-a137-4862-b5e0-9d8cde165be9",
           "width": 0,
           "x": 800,
           "y": 560,
@@ -1962,7 +2249,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "77eafee6-38bd-4c56-af55-ad3bc981ff5e",
+          "persistentUuid": "73b043a1-b288-4298-a95d-b39bfa819e77",
           "width": 0,
           "x": 1000,
           "y": 560,
@@ -1978,7 +2265,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "b08d53af-5180-47a7-9d3d-baeaa0d95a3b",
+          "persistentUuid": "e5573278-b6e8-4129-82e9-2b04ff749a33",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -1994,7 +2281,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "72f8bd1f-976c-459b-8a7b-1873e471b1c6",
+          "persistentUuid": "45c90fb2-4bf0-496b-a63e-e92bd5b60378",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -4677,6 +4964,89 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FILL THE WINDOW every frame (the window size is only known after the game starts, and it changes when going full screen).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -4801,7 +5171,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "e05ed54b-4556-40fa-9768-e9b2f99c4993",
+          "persistentUuid": "224a3b5e-81d8-45d4-9511-55c9292e94da",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -4817,7 +5187,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c7973f14-c4d2-4fb3-8bcc-59788d52aefa",
+          "persistentUuid": "93fb541a-d927-451f-9e5a-d5a5eb378421",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -4833,7 +5203,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "f373bbf2-88ce-4602-b4c1-c50ddd7b34f8",
+          "persistentUuid": "07a35ae5-845e-4442-b01c-39b54633826d",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -4849,7 +5219,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "690bb21b-fddc-4265-a7b3-f68824217c2b",
+          "persistentUuid": "17d9794c-20c1-4359-920e-80c70caac281",
           "width": 0,
           "x": 480,
           "y": 560,
@@ -4865,7 +5235,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "8abcc682-65a4-4abe-bac1-01a3a55169ef",
+          "persistentUuid": "4408475f-c4e1-413a-af31-0e399d389c40",
           "width": 0,
           "x": 680,
           "y": 560,
@@ -4881,7 +5251,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "c4878ff7-5ceb-4de6-9811-c8b0cc3d1608",
+          "persistentUuid": "ab6d6474-8436-4021-a743-260eede5f3b2",
           "width": 0,
           "x": 100,
           "y": 450,
@@ -4897,7 +5267,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "c73ecff0-954b-47cb-824b-d0790dd07b8e",
+          "persistentUuid": "269c8be8-0b3b-42f9-a929-d0658c58e88a",
           "width": 0,
           "x": 300,
           "y": 360,
@@ -4913,7 +5283,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "0e5d1b2d-c8a1-43b2-8539-e32c33abe591",
+          "persistentUuid": "0f7685c8-27ba-4555-906d-a09066fc3d32",
           "width": 0,
           "x": 520,
           "y": 440,
@@ -4929,7 +5299,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "49ecc6e3-43df-4a68-af05-fde69675bda9",
+          "persistentUuid": "4ed7f3fb-18be-4cd5-8aff-4e37c38d458c",
           "width": 0,
           "x": 600,
           "y": 300,
@@ -4945,7 +5315,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "e09de5cc-aef2-4d7c-9b9f-1b3d5bad3436",
+          "persistentUuid": "f43329e8-240e-4a23-ab77-8603d8e3688b",
           "width": 0,
           "x": 360,
           "y": 220,
@@ -4961,7 +5331,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "b49165a5-bbc8-43cd-9179-80ee97808827",
+          "persistentUuid": "9954fdd5-2fcf-499b-8139-4ba1e89820e9",
           "width": 0,
           "x": 110,
           "y": 250,
@@ -4977,7 +5347,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "0a2d36af-afbe-407e-82c2-6e152907ad6b",
+          "persistentUuid": "7fc9e7fd-2bc5-460b-8921-b01e7a1364d7",
           "width": 0,
           "x": 168,
           "y": 416,
@@ -4993,7 +5363,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "e81272ea-f95c-4b9a-9d00-457156a6b26f",
+          "persistentUuid": "9e09df04-b92a-4bae-b5a0-ddb588c5753c",
           "width": 0,
           "x": 368,
           "y": 326,
@@ -5009,7 +5379,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "09cf58e5-1652-4eac-afc4-06244868029e",
+          "persistentUuid": "6b02cf6b-3be4-4c7b-b930-9b0906c3bef4",
           "width": 0,
           "x": 588,
           "y": 406,
@@ -5025,7 +5395,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "93e03a36-efb4-43c4-8280-47cc3cc13b52",
+          "persistentUuid": "6bce25bc-c120-4646-bd6e-7ebde808f97e",
           "width": 0,
           "x": 668,
           "y": 266,
@@ -5041,7 +5411,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "15983dd1-f9f8-4aad-8f5f-bae5e84b10a3",
+          "persistentUuid": "7af316ba-9671-414a-b252-87c5de766144",
           "width": 0,
           "x": 178,
           "y": 216,
@@ -5057,7 +5427,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1a9a77a2-c03a-4e5c-a33f-1ba4c81e4a58",
+          "persistentUuid": "6dcc33ab-a683-46ce-bcae-e36957cf92d2",
           "width": 0,
           "x": 250,
           "y": 526,
@@ -5073,7 +5443,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "bd0c9b1b-0e69-4ecf-b59c-9f5abdc5a66a",
+          "persistentUuid": "23f2f62f-4a3b-4180-9f18-8764ef40aeda",
           "width": 0,
           "x": 720,
           "y": 526,
@@ -5089,7 +5459,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "ebf153e0-4b34-41e3-8cf1-937023ade973",
+          "persistentUuid": "7efeefdb-949f-434c-86d6-7015bcf4b923",
           "width": 0,
           "x": 30,
           "y": 526,
@@ -5105,7 +5475,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "3ea7c7aa-7f53-4571-b813-87e1da87a594",
+          "persistentUuid": "4729aa77-88b7-4455-9c74-d577863fa3d7",
           "width": 0,
           "x": 300,
           "y": 544,
@@ -5121,7 +5491,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "36967d93-5677-4b56-9821-34c2324c591a",
+          "persistentUuid": "d2b37258-2669-44ce-9eb4-8e3c2c84605c",
           "width": 0,
           "x": 600,
           "y": 544,
@@ -5137,7 +5507,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "4388dad1-48ff-466a-b13d-85d060479157",
+          "persistentUuid": "09d6e8b9-b79a-4474-8c3e-cf038a913580",
           "width": 0,
           "x": 416,
           "y": 156,
@@ -5153,7 +5523,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "dbac009d-2d92-4e8e-9e60-06ac30216d69",
+          "persistentUuid": "904e5136-9495-458a-88c5-cbee82169acc",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -5169,7 +5539,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "49e47b4d-a6fe-4260-9c15-1ba1fde0bf6b",
+          "persistentUuid": "3c08fc84-3626-4a59-8200-d6e0d667d8df",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -5185,7 +5555,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "18c0f170-ae3c-4ed9-b43f-30f435869b9d",
+          "persistentUuid": "abdddeab-0973-4251-a3e3-c7502757a9a7",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -5201,7 +5571,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "a21822f6-9945-4178-a59d-706636efcabb",
+          "persistentUuid": "ec5b6789-2c1e-45dd-97e1-d887dcad2d1c",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -5217,7 +5587,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "b951351d-d0c2-442b-89fb-aa90b96f1e80",
+          "persistentUuid": "e6b285a8-2fd0-4e30-9aa5-b2a0d10f7008",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -5233,7 +5603,7 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "5a644e10-5140-4f5e-a6a6-cece0c2541e1",
+          "persistentUuid": "9de53dc4-3bdf-4434-ad9a-ecff08f94802",
           "width": 0,
           "x": 330,
           "y": 14,
@@ -5249,7 +5619,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "4c9ff7f7-ab75-4b76-86ad-e6b2a1ecae79",
+          "persistentUuid": "b6cd33bb-af5d-4750-98a0-69b91499c0ac",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -5265,7 +5635,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "30cfdf72-be33-4d8d-9566-72c68b09a8d8",
+          "persistentUuid": "2bb9101d-05b9-42fd-9949-1b8b8974abb5",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -5281,7 +5651,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "63e92237-edad-4057-aa39-b8d667b6e910",
+          "persistentUuid": "6d44bb8e-5cdd-40e8-b8fe-c3d2a3d7b51b",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -5297,7 +5667,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "2eba74a8-9093-4215-be5f-af291ec77943",
+          "persistentUuid": "8b92ee98-fa9f-4bed-add5-ca7cb7d9e6ec",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -5313,7 +5683,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "87ad4697-3900-4d44-a357-f170dbb0b237",
+          "persistentUuid": "717a048c-3e0d-4fd5-9b87-1970ff2013fc",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -5329,7 +5699,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "56fd40e7-1636-4157-ae8a-bae9d9d06e17",
+          "persistentUuid": "efc1c479-d744-4ea0-92c9-69bb585f6e29",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -5345,7 +5715,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c850de20-6547-4ac2-bf7e-0f902ce0a76a",
+          "persistentUuid": "45778506-9017-48b2-84ad-736c149589ad",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -5361,7 +5731,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "d3e86fa1-aa2d-48a3-a361-6ac3e14fe78c",
+          "persistentUuid": "c33c34f7-8dea-4e25-9903-d0f2c223a6d5",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -5377,7 +5747,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "a1c67273-69c2-468d-8722-deb333ff164b",
+          "persistentUuid": "3ef63c5a-d8b8-4a7d-893a-46eaa32ce998",
           "width": 0,
           "x": 880,
           "y": 560,
@@ -5393,7 +5763,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "ebb551c8-a2ed-4c7c-bb5d-914e03322439",
+          "persistentUuid": "80f5ce2f-b165-4e7d-9992-aa4da26dc158",
           "width": 0,
           "x": 1080,
           "y": 560,
@@ -5409,7 +5779,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "5cb50639-2c5a-4e09-bcb1-c6640618a77c",
+          "persistentUuid": "17b0707e-a965-4e5d-b44c-23a869e6d6b4",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -5425,7 +5795,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "5c9dfef5-bd60-44cf-9f3d-02e20772418c",
+          "persistentUuid": "5dcba9d0-a88e-4a42-aad2-7700e9c46eca",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -8108,6 +8478,89 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FILL THE WINDOW every frame (the window size is only known after the game starts, and it changes when going full screen).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -8238,7 +8691,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "adcd651a-c392-49a7-b746-73ddc15a7748",
+          "persistentUuid": "c2e1b56f-22d8-4917-8379-001f7ff195f4",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -8254,7 +8707,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "4c598b18-6ae9-40af-a3b9-a946e71607a6",
+          "persistentUuid": "de341c78-b24c-4bf1-8724-0302377edb77",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -8270,7 +8723,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "46cd454a-97bb-4c7c-b26b-4340a68cc28d",
+          "persistentUuid": "38edfa34-ef14-463a-97c3-7a4723033b62",
           "width": 0,
           "x": 300,
           "y": 560,
@@ -8286,7 +8739,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "8d30efa8-235c-4c22-8f20-13bdeac73b08",
+          "persistentUuid": "8e874503-1239-40f6-97a1-3f3c856408e1",
           "width": 0,
           "x": 640,
           "y": 560,
@@ -8302,7 +8755,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "273b7d7d-c2fe-4a01-85ad-b10fe215bd9f",
+          "persistentUuid": "ad268c7e-a9e0-4861-b46d-2c8e14f23145",
           "width": 0,
           "x": 60,
           "y": 440,
@@ -8318,7 +8771,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "09228367-d1b3-48e2-b687-76dab60a684b",
+          "persistentUuid": "86083b34-6977-482d-a5d8-dad70bafd8b5",
           "width": 0,
           "x": 240,
           "y": 340,
@@ -8334,7 +8787,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "e189093b-cf53-4a33-8d99-f0b0b674a7f4",
+          "persistentUuid": "2812b522-9c53-4975-99a8-3558b73d3bf1",
           "width": 0,
           "x": 470,
           "y": 420,
@@ -8350,7 +8803,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "05bb9a82-fb79-4fa1-a678-9f1677643279",
+          "persistentUuid": "28eee1e2-93bc-4b07-82f0-7b23cd1e7667",
           "width": 0,
           "x": 560,
           "y": 300,
@@ -8366,7 +8819,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "c633cd81-ef19-473d-91ad-1eaa07db60b0",
+          "persistentUuid": "da2001e7-1e2d-49bf-8158-4cc790f182e4",
           "width": 0,
           "x": 380,
           "y": 200,
@@ -8382,7 +8835,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "3dc9aef6-9324-48a6-8896-63054ecbd63c",
+          "persistentUuid": "ae8c31e1-a4ff-4b88-b57c-c86b77f8aefd",
           "width": 0,
           "x": 40,
           "y": 190,
@@ -8398,7 +8851,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "1986e684-25b0-4e25-a84e-9e72e073e71b",
+          "persistentUuid": "497b8fcd-4bb6-429b-814c-063655165759",
           "width": 0,
           "x": 620,
           "y": 140,
@@ -8414,7 +8867,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "8222ff74-e3ba-48b2-92d3-b63ee105dd45",
+          "persistentUuid": "8cc24b58-7fac-4eb4-9577-b2c3834f3962",
           "width": 0,
           "x": 10,
           "y": 526,
@@ -8430,7 +8883,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c5b33814-60b8-427e-a3fd-176e048c3324",
+          "persistentUuid": "e7f58406-55a7-4da8-9263-9df184a3a85e",
           "width": 0,
           "x": 400,
           "y": 526,
@@ -8446,7 +8899,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "0000d78f-b5bc-47bb-8726-eb9226d01098",
+          "persistentUuid": "809108ca-ec99-40ee-adf3-929eab4dc377",
           "width": 0,
           "x": 740,
           "y": 526,
@@ -8462,7 +8915,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "380deebb-c2a7-45a2-a07f-c8180fe9250d",
+          "persistentUuid": "b695ee74-44c1-4543-9e49-532e88ed5a15",
           "width": 0,
           "x": 128,
           "y": 406,
@@ -8478,7 +8931,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6c0f036c-4097-4c73-8ad7-60354a221cb4",
+          "persistentUuid": "648c4751-36f3-4101-a4b5-bee8d9927eb8",
           "width": 0,
           "x": 308,
           "y": 306,
@@ -8494,7 +8947,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1350c6a0-8691-45ae-8467-85faf1d62878",
+          "persistentUuid": "b25812a6-8e4b-4219-9914-a6d84bca5502",
           "width": 0,
           "x": 538,
           "y": 386,
@@ -8510,7 +8963,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "f8a842c4-6594-4cbd-9a39-bba040d13065",
+          "persistentUuid": "f1caf96c-19f4-4dd6-8fe1-7e7e78a0cecc",
           "width": 0,
           "x": 590,
           "y": 266,
@@ -8526,7 +8979,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "619134f8-99eb-40bc-ae23-6e209fdedce0",
+          "persistentUuid": "edab11c0-1f17-487a-9374-ff592f9f25ef",
           "width": 0,
           "x": 448,
           "y": 166,
@@ -8542,7 +8995,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "958474a6-218d-497a-a151-0c59367d3f4e",
+          "persistentUuid": "d60b4fda-1404-42dd-a7f4-785163e537a5",
           "width": 0,
           "x": 108,
           "y": 156,
@@ -8558,7 +9011,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "8bc677cc-c5be-48fa-bbae-4b859862e614",
+          "persistentUuid": "29971401-2850-44ba-90dc-69719784179c",
           "width": 0,
           "x": 650,
           "y": 106,
@@ -8574,7 +9027,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "13c2cfd0-6b42-4404-a8e0-843aec83b32b",
+          "persistentUuid": "6f265401-881d-4072-85f8-ac1028d4dd48",
           "width": 0,
           "x": 150,
           "y": 544,
@@ -8590,7 +9043,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "f5523e25-c523-463d-a0bd-f653f6093b3f",
+          "persistentUuid": "aa0edf7e-9c70-4753-93ca-fa07919b8372",
           "width": 0,
           "x": 690,
           "y": 544,
@@ -8606,7 +9059,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "d7364614-5414-4144-84ef-52d1e2cab49b",
+          "persistentUuid": "c1b14d80-3539-41af-98e7-474ae3d225fa",
           "width": 0,
           "x": 380,
           "y": 544,
@@ -8635,7 +9088,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "981104e3-72f4-4207-972a-1e481e61073b",
+          "persistentUuid": "f071f285-f466-4dbf-8685-fa5bfe063e6b",
           "width": 0,
           "x": 620,
           "y": 284,
@@ -8664,7 +9117,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "31ce1d2e-4e9f-4be7-a03f-42157f6530a7",
+          "persistentUuid": "4afc05c8-7409-4b26-8263-cb1f9827e84e",
           "width": 0,
           "x": 720,
           "y": 76,
@@ -8680,7 +9133,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "38dd64e0-cd39-43d6-b64b-d2d0ae568dcf",
+          "persistentUuid": "f3ccd86d-11d1-4bf8-b8eb-dc3b1c482099",
           "width": 0,
           "x": 40,
           "y": 480,
@@ -8696,7 +9149,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "4dbccc0e-a83b-4d5a-a137-2234ccf18d84",
+          "persistentUuid": "ac03a7f7-901d-45d2-8a6a-d67551f3a620",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -8712,7 +9165,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "365ae997-380f-4dc6-92a2-5f88a843bd20",
+          "persistentUuid": "14ee7864-f95a-4214-87e3-74f584b8b47b",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -8728,7 +9181,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "dae45539-5cca-4c7f-9cc9-06b23b5ea516",
+          "persistentUuid": "242ff49d-7d8a-486f-9d7d-74b21f71e613",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -8744,7 +9197,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "e03f3a40-eb77-4ebd-ab5d-86aa720b4649",
+          "persistentUuid": "01be4fc4-021d-42ee-ac51-e46167b88bf7",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -8760,7 +9213,7 @@
           "height": 0,
           "layer": "",
           "name": "SettingsButton",
-          "persistentUuid": "d4f3ec23-a440-41ac-b1ea-5fc55756c16d",
+          "persistentUuid": "d83d7c0f-0bbc-4d6f-b2d6-ece28c76a59e",
           "width": 0,
           "x": 330,
           "y": 14,
@@ -8776,7 +9229,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "5c235c67-eda9-4fc6-ba51-c64521ec2134",
+          "persistentUuid": "619fa23e-b863-414e-bef9-a7e901fa703b",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -8792,7 +9245,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "28e95f1f-c52e-41e9-b452-f7bfdcbe65b2",
+          "persistentUuid": "c505941d-8007-4e45-9dd1-cefca6b0dfb3",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -8808,7 +9261,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "114f46b7-cb4f-4331-9638-87a134523c45",
+          "persistentUuid": "6ae23fc3-1f96-49d6-9da0-fb836109e5dd",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -8824,7 +9277,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "da2e9f5a-1695-4ab9-9c6f-a144137c674d",
+          "persistentUuid": "45b643a4-6867-4eb6-be5d-e5a3213bbc17",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -8840,7 +9293,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "ec173bf5-ba7d-4a4c-857c-17e96929c180",
+          "persistentUuid": "7367260e-0a2b-4380-a1ef-7de0a2681842",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -8856,7 +9309,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "183244d2-cb43-4e87-af20-5862fa9e340c",
+          "persistentUuid": "f20888be-828c-4cbe-87e5-d7d3aabed1e0",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -8872,7 +9325,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "930df5fa-7ae9-4328-8bb4-b0c16001fa2a",
+          "persistentUuid": "2fd8d810-f745-4d3f-aea4-d95657fcb0d8",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -8888,7 +9341,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "b4e4b425-73c2-48cb-a0c0-001713dfbde4",
+          "persistentUuid": "ded97dd4-19f9-46e4-9497-a7308086588f",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -8904,7 +9357,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "c164c5cb-f384-4b2a-9cd0-a1bcc0319f41",
+          "persistentUuid": "23be8580-f5a8-4100-87b4-a78fdb18d4e9",
           "width": 0,
           "x": 840,
           "y": 560,
@@ -8920,7 +9373,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "dccad90a-bc09-4295-8c63-b9a29f11d30a",
+          "persistentUuid": "3d16e461-2cb2-42b5-a25e-2810860dc752",
           "width": 0,
           "x": 1040,
           "y": 560,
@@ -8936,7 +9389,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "5e8974b6-7f5c-43f5-a4b8-17982af74da7",
+          "persistentUuid": "12f37e9d-c0ab-46c3-9ab5-33925a6adc30",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -8952,7 +9405,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "c3639153-0ca9-446e-8294-fbf4d0222833",
+          "persistentUuid": "85e4d08c-f5d9-438c-90db-3aae46f6276b",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -8968,7 +9421,7 @@
           "height": 0,
           "layer": "",
           "name": "TimeText",
-          "persistentUuid": "b2344bc2-bf9b-4d22-bc00-ab9117321d67",
+          "persistentUuid": "37a94010-4180-4b34-85d9-205870c59167",
           "width": 0,
           "x": 600,
           "y": 42,
@@ -12035,6 +12488,89 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FILL THE WINDOW every frame (the window size is only known after the game starts, and it changes when going full screen).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -12110,7 +12646,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "0e174d21-28cb-477e-aa40-9970d5e3b5c7",
+          "persistentUuid": "8a2ef1ee-9685-4e97-bcaa-52f04c12614f",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -12126,7 +12662,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "5b1c0b39-c054-4f08-8a81-7f8ff1d2d33d",
+          "persistentUuid": "759fedc6-de54-45f2-bc7a-9de07879b5da",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -12142,7 +12678,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "941f2fd5-bd09-436d-a4c2-61c0336f0a23",
+          "persistentUuid": "fa9c8fc2-7fdb-4d73-bfcd-083517cca387",
           "width": 0,
           "x": 264,
           "y": 28,
@@ -12158,7 +12694,7 @@
           "height": 0,
           "layer": "",
           "name": "BackButton",
-          "persistentUuid": "9c87597a-454b-476a-841b-a03fbc2904b9",
+          "persistentUuid": "cf61e0ab-d071-46c3-9fde-4c03165f1a34",
           "width": 0,
           "x": 330,
           "y": 530,
@@ -12174,7 +12710,7 @@
           "height": 0,
           "layer": "",
           "name": "SoundToggle",
-          "persistentUuid": "52627b28-53f7-49ab-b42f-f7f83cd3d06a",
+          "persistentUuid": "dd4ceda4-0e67-4611-9707-91e68f71f102",
           "width": 0,
           "x": 240,
           "y": 120,
@@ -12190,7 +12726,7 @@
           "height": 0,
           "layer": "",
           "name": "MusicToggle",
-          "persistentUuid": "ad750fde-15d9-44f9-b99b-03b73f7deb50",
+          "persistentUuid": "656c7ae5-f7ef-4b2d-a530-f21dd2e2dbab",
           "width": 0,
           "x": 300,
           "y": 175,
@@ -12205,11 +12741,27 @@
           "customSize": false,
           "height": 0,
           "layer": "",
+          "name": "FullScreenButton",
+          "persistentUuid": "ca84c08b-fd6e-4b28-90ba-b176724089f5",
+          "width": 0,
+          "x": 300,
+          "y": 230,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "locked": false
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
           "name": "AboutTitle",
-          "persistentUuid": "d790fbc6-3018-46e3-abff-4da102ace2c2",
+          "persistentUuid": "e0abf324-1bf1-4cc7-8ec0-7ca0e3096b28",
           "width": 0,
           "x": 320,
-          "y": 262,
+          "y": 290,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -12222,10 +12774,10 @@
           "height": 0,
           "layer": "",
           "name": "DescriptionText",
-          "persistentUuid": "f01f2007-71b6-4c12-9358-b6977efddf5d",
+          "persistentUuid": "39349b11-b98b-4fa2-8849-990da7a7f9c5",
           "width": 0,
           "x": 110,
-          "y": 305,
+          "y": 330,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -12480,6 +13032,49 @@
             "smoothed": true,
             "underlined": false,
             "text": "[ Music: ON ]",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "FullScreenButton",
+          "type": "TextObject::Text",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "[ Full screen ]",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "[ Full screen ]",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -12966,6 +13561,171 @@
             "textG": 0,
             "textR": 0
           },
+          "comment": "FULL SCREEN: click FullScreenButton or press F. Exit is checked first so one click only switches once.",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "BuiltinCommonInstructions::And"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "SourisSurObjet"
+                      },
+                      "parameters": [
+                        "FullScreenButton",
+                        "",
+                        "yes",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "MouseButtonReleased"
+                      },
+                      "parameters": [
+                        "",
+                        "Left"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "f"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "IsFullScreen"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetFullScreen"
+              },
+              "parameters": [
+                "",
+                "no",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "BuiltinCommonInstructions::And"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "SourisSurObjet"
+                      },
+                      "parameters": [
+                        "FullScreenButton",
+                        "",
+                        "yes",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "inverted": false,
+                        "value": "MouseButtonReleased"
+                      },
+                      "parameters": [
+                        "",
+                        "Left"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "f"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "IsFullScreen"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetFullScreen"
+              },
+              "parameters": [
+                "",
+                "yes",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
           "comment": "SOUND & MUSIC: global variables SoundOn and MusicOn (1 = on, 0 = off) are set in the Settings scene. Music plays on channel 1 and its volume follows MusicOn. M = mute / unmute everything.",
           "comment2": ""
         },
@@ -13019,6 +13779,89 @@
                 "1",
                 "=",
                 "40 * GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FILL THE WINDOW every frame (the window size is only known after the game starts, and it changes when going full screen).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
               ]
             }
           ]
@@ -13097,7 +13940,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "3b255a68-1344-42f8-b5bf-fccbe40c4088",
+          "persistentUuid": "0af87bad-490c-4f2a-94e3-5971c38ac5f6",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -13113,7 +13956,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "c9be73be-d390-40fc-a15d-8d2ce0e7c3fb",
+          "persistentUuid": "c6147022-8a14-42ac-9086-0927e9c7619b",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -13129,7 +13972,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "29969082-ae41-4606-95d0-7ba40ea54c1d",
+          "persistentUuid": "180e5670-f0b2-4538-8e83-05b89cb18a64",
           "width": 0,
           "x": 213,
           "y": 28,
@@ -13145,7 +13988,7 @@
           "height": 0,
           "layer": "",
           "name": "BackButton",
-          "persistentUuid": "32fcf64d-b9eb-439a-9a7e-3f8a0d6918f0",
+          "persistentUuid": "f7f97742-8723-4ad8-98d8-2aec54c99f6c",
           "width": 0,
           "x": 330,
           "y": 530,
@@ -13161,7 +14004,7 @@
           "height": 0,
           "layer": "",
           "name": "InstructionsText",
-          "persistentUuid": "58735f28-8a38-4c77-88f0-7a32f6a922fa",
+          "persistentUuid": "6d450c29-d268-46de-856f-065d3177640e",
           "width": 0,
           "x": 95,
           "y": 105,
@@ -13614,6 +14457,89 @@
                 "1",
                 "=",
                 "40 * GlobalVariable(MusicOn)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "FILL THE WINDOW every frame (the window size is only known after the game starts, and it changes when going full screen).",
+          "comment2": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "400",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "300",
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Background",
+                "=",
+                "SceneWindowWidth()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "400 - SceneWindowWidth() / 2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ChangeWidth"
+              },
+              "parameters": [
+                "Overlay",
+                "=",
+                "SceneWindowWidth()"
               ]
             }
           ]

@@ -7,8 +7,10 @@ Controls
   Level:  Left / Right arrows to run, SPACE (or Shift) to jump
           GAME OVER -> RETRY and HOME buttons appear (click or tap them;
                        ENTER = retry, ESC = home also work)
-          LEVEL COMPLETE -> goes back to the home page (Menu) after 2 seconds,
-                       or click HOME straight away
+          DOOR     -> with all coins collected, touch the open door: the player steps
+                       into the doorway and fades out, then the NEXT LEVEL starts
+                       (Easy -> Medium -> Hard)
+          AFTER HARD -> "ALL LEVELS COMPLETED!" with a HOME button
           ESC   = back to the menu at any time
 Goal: collect every coin to unlock the door, then touch the door. Avoid spikes and gaps.
 
@@ -34,6 +36,7 @@ Rubric coverage (unchanged from the original, now in every level scene)
 2. Player input & control - Platformer character behavior; sprite flips to face direction.
 3. Interactions - Coin (collect), Spikes / MovingSpikes / falling (lose a life, respawn),
    ExitDoor (only opens when all coins are collected -> level complete).
-4. Variables & state logic - Coins, TotalCoins, Lives, GameState, HurtTimer, SpawnX/Y, TimeLeft, WinTimer (2-second countdown back to the menu after a win).
+4. Variables & state logic - Coins, TotalCoins, Lives, GameState, HurtTimer, SpawnX/Y, TimeLeft, WinTimer (1.5-second door-entering animation before the next level).
+   GameState: 0 playing, 1 entering the door, 2 game over, 3 all levels completed.
 5. Animation - Player Idle / Run / Jump / Hurt, Coin Spin, ExitDoor Locked -> Open.
 6. Sound - background music once per scene (looped), jump, coin, hurt, win, game over.

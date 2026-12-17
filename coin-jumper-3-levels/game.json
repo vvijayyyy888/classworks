@@ -282,7 +282,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "dba67998-02c3-4988-82f5-d0cc94634d94",
+          "persistentUuid": "f0d91d1a-adf4-4b7e-bb5c-9da3bef21dc4",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -298,7 +298,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "b0783d56-3ca6-466f-b936-7f5ea55c6558",
+          "persistentUuid": "f0b85569-acb4-4a58-b143-c80e5e22efb3",
           "width": 0,
           "x": 200,
           "y": 70,
@@ -314,7 +314,7 @@
           "height": 0,
           "layer": "",
           "name": "SubtitleText",
-          "persistentUuid": "1278c5ea-8271-493f-b5b6-b8cecde7d994",
+          "persistentUuid": "40f45916-e725-4581-9b1b-ece0ea9b97f3",
           "width": 0,
           "x": 300,
           "y": 170,
@@ -330,7 +330,7 @@
           "height": 0,
           "layer": "",
           "name": "EasyText",
-          "persistentUuid": "6cc96446-3d98-49c2-b1ed-d8649a596087",
+          "persistentUuid": "b6e8054b-57b3-4b94-bbf8-58c8d4998efb",
           "width": 0,
           "x": 70,
           "y": 240,
@@ -346,7 +346,7 @@
           "height": 0,
           "layer": "",
           "name": "MediumText",
-          "persistentUuid": "d091df64-57d5-41fc-8d17-55d241ba9513",
+          "persistentUuid": "7ec6f276-87c5-4c0e-b177-49401252f797",
           "width": 0,
           "x": 70,
           "y": 300,
@@ -362,7 +362,7 @@
           "height": 0,
           "layer": "",
           "name": "HardText",
-          "persistentUuid": "51042515-d701-4c49-8954-17879ed5dda5",
+          "persistentUuid": "13fafc85-c140-4b1f-979a-0ba8a95d096d",
           "width": 0,
           "x": 70,
           "y": 360,
@@ -378,7 +378,7 @@
           "height": 0,
           "layer": "",
           "name": "HelpText",
-          "persistentUuid": "2f54a4e1-0e9c-4cd2-bfe2-e7d4a4a9cd70",
+          "persistentUuid": "4cdb86c6-56ee-46b7-8958-123cac6edcb6",
           "width": 0,
           "x": 150,
           "y": 460,
@@ -1110,7 +1110,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "8247db9b-0106-4223-b1c7-5e945ef167f0",
+          "persistentUuid": "a129c946-eb45-45ee-9ae7-b68caa90bc0b",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1126,7 +1126,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "3bec7b81-bfca-4367-82c8-dcaa2a80c418",
+          "persistentUuid": "570bee69-0f31-46a8-bcad-0db3120fcdc7",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -1142,7 +1142,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "467063ae-4eb2-4aad-8ee1-2f4cda26d072",
+          "persistentUuid": "dc57d037-bd55-4665-aae9-54879a0ae01c",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -1158,7 +1158,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "f37da475-d0a2-4c2c-b52d-c5ab97048dbf",
+          "persistentUuid": "05ca2769-1d4a-4372-af1e-1647592b2c09",
           "width": 0,
           "x": 400,
           "y": 560,
@@ -1174,7 +1174,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "2984c3dc-b648-46cb-91b8-44e6294a1230",
+          "persistentUuid": "de07fcc5-45a9-444d-8ae6-b30323f9e072",
           "width": 0,
           "x": 600,
           "y": 560,
@@ -1190,7 +1190,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "382e0e3f-d33f-4973-8548-122f4634a875",
+          "persistentUuid": "120e5274-171b-489e-bfcd-5333d2f43b64",
           "width": 0,
           "x": 120,
           "y": 450,
@@ -1206,7 +1206,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "9fb624b6-d8a2-40db-9ec7-da1edeb492e5",
+          "persistentUuid": "e42e9daf-c9aa-46bf-bef9-88c5772fe583",
           "width": 0,
           "x": 360,
           "y": 380,
@@ -1222,7 +1222,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "52b54625-206f-4765-a77b-d6854e03ba0e",
+          "persistentUuid": "27d167f6-d064-4e75-8dee-696e32565d0c",
           "width": 0,
           "x": 560,
           "y": 440,
@@ -1238,7 +1238,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "b6212c44-c5a5-49e2-a444-dd3a9d8a0f5b",
+          "persistentUuid": "b767004b-27d9-4a32-83a8-3cfc8aadc761",
           "width": 0,
           "x": 300,
           "y": 260,
@@ -1254,7 +1254,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "a509df53-f9dc-431e-8e24-0d9af9725e0f",
+          "persistentUuid": "cdd1dbd0-2814-43bf-9113-a515b8f46f15",
           "width": 0,
           "x": 180,
           "y": 416,
@@ -1270,7 +1270,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "0ba0d4ad-1eef-47e6-8160-418a76d0865a",
+          "persistentUuid": "4807949b-d20c-4a46-bd64-2e548db33dbd",
           "width": 0,
           "x": 420,
           "y": 346,
@@ -1286,7 +1286,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "30d9a04a-57e7-4c9e-8560-8d48ac5b7258",
+          "persistentUuid": "15c0efe3-ad2f-4dc8-827b-379b7bf729cd",
           "width": 0,
           "x": 620,
           "y": 406,
@@ -1302,7 +1302,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "55009451-671e-4561-ac06-f0fc60ff8acc",
+          "persistentUuid": "18bb7179-d84f-47e8-94ad-048f1d7cf3d7",
           "width": 0,
           "x": 360,
           "y": 226,
@@ -1318,7 +1318,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "77811ae6-3d43-485d-a08e-db945b06e1c7",
+          "persistentUuid": "78f7a76c-b737-456a-a24e-b6fb48d4f57a",
           "width": 0,
           "x": 260,
           "y": 526,
@@ -1334,7 +1334,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "90e6d63f-c309-45cd-ab31-984ff070336d",
+          "persistentUuid": "2abfc3fc-da3e-45d1-97f6-b3f151f89ab8",
           "width": 0,
           "x": 700,
           "y": 526,
@@ -1350,7 +1350,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "886d783d-ba26-449a-9593-0374fb0b46c2",
+          "persistentUuid": "9a98e2c7-5d18-4e45-aa2d-8587cc52f5d5",
           "width": 0,
           "x": 470,
           "y": 544,
@@ -1366,7 +1366,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "e7bcbdb3-98fe-4830-a0d9-3a3a1665d0ed",
+          "persistentUuid": "7d9cd8f5-b101-429d-a6a0-bae066ecdca1",
           "width": 0,
           "x": 740,
           "y": 496,
@@ -1382,7 +1382,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "eb6a54c2-74bb-4117-81d9-f1ed84825a2e",
+          "persistentUuid": "c3e7909f-7dc4-4324-b125-f3d9f746da52",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -1398,7 +1398,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "81e57b4c-0f30-4833-bf1b-2f4d5390bcc1",
+          "persistentUuid": "ea54d41d-f215-421b-842d-4df2e789c88e",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -1414,7 +1414,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "fe2294f4-97d6-4115-b887-fb35f9d5c502",
+          "persistentUuid": "79cfebff-d5c6-4dae-8a36-b4ee5cc032c2",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -1430,7 +1430,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "de0da281-3869-45f4-8bfc-b18880fa4773",
+          "persistentUuid": "21c44e9f-e40a-4f51-bb84-07e35f81ef58",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -1446,7 +1446,7 @@
           "height": 0,
           "layer": "",
           "name": "MessageText",
-          "persistentUuid": "3541b29b-dbbe-4aa0-9e68-d7c1503363f8",
+          "persistentUuid": "66ac389b-747b-475a-aa54-0f45fa029f87",
           "width": 0,
           "x": 200,
           "y": 220,
@@ -1462,7 +1462,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "04ade369-4137-4a27-8878-d5b77ae668e4",
+          "persistentUuid": "cf2a77fd-cd60-47d2-a08e-871d3cc938e3",
           "width": 0,
           "x": 190,
           "y": 340,
@@ -1478,7 +1478,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "b229b480-ae99-4af6-a89d-2062cf9f7ce1",
+          "persistentUuid": "a66a1f3d-f076-4edd-af51-1f81142402e9",
           "width": 0,
           "x": 450,
           "y": 340,
@@ -2970,7 +2970,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"LEVEL COMPLETE!\\nGoing to the home page...\""
+                "\"LEVEL COMPLETE!\\nNext: MEDIUM\""
               ]
             },
             {
@@ -2992,16 +2992,19 @@
               "parameters": [
                 "WinTimer",
                 "=",
-                "2"
+                "1.5"
               ]
             },
             {
               "type": {
-                "value": "Show"
+                "value": "MettreXY"
               },
               "parameters": [
-                "HomeButton",
-                ""
+                "Player",
+                "=",
+                "ExitDoor.X() + 4",
+                "=",
+                "ExitDoor.Y() + 16"
               ]
             }
           ]
@@ -3149,8 +3152,8 @@
               },
               "parameters": [
                 "GameState",
-                "!=",
-                "0"
+                "=",
+                "2"
               ]
             },
             {
@@ -3384,7 +3387,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "LEVEL COMPLETE: WinTimer counts down 2 seconds, then the game goes back to the home page (Menu).",
+          "comment": "ENTERING THE DOOR: after touching the open door the Player stands in the doorway and fades out for 1.5 s (WinTimer), then the next level starts. After the last level: ALL LEVELS COMPLETED.",
           "comment2": ""
         },
         {
@@ -3411,6 +3414,25 @@
                 "WinTimer",
                 "-",
                 "TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Player",
+                "-",
+                "170 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetAnimationName"
+              },
+              "parameters": [
+                "Player",
+                "\"Idle\""
               ]
             }
           ]
@@ -3448,7 +3470,7 @@
               },
               "parameters": [
                 "",
-                "\"Menu\"",
+                "\"Medium\"",
                 ""
               ]
             }
@@ -3577,7 +3599,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "23a8c1b6-8055-450c-8c48-dc15174bb85b",
+          "persistentUuid": "d90292a4-789b-4775-8142-01de4d076206",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -3593,7 +3615,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "d85886c2-b87f-4f02-8f2b-af2e537f9126",
+          "persistentUuid": "c35f29e1-2f06-4d07-9bb0-f076f87de0b1",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -3609,7 +3631,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "184bbcf0-6b7b-487f-9d55-dbcf08280981",
+          "persistentUuid": "04ae502b-a945-44c7-a506-674f4edbeacc",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -3625,7 +3647,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "0ce4e471-2ee0-4d8f-ad91-8b1f22a8200e",
+          "persistentUuid": "db4d1798-f72c-4158-b92b-c76e5b0027f8",
           "width": 0,
           "x": 480,
           "y": 560,
@@ -3641,7 +3663,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "5530732d-c8e3-4021-80fd-1c6a984a855f",
+          "persistentUuid": "b4dd71a7-3666-49ad-83a0-7b3b35b9c3b2",
           "width": 0,
           "x": 680,
           "y": 560,
@@ -3657,7 +3679,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "721dee78-d395-41b8-bc3d-6f2328e81e86",
+          "persistentUuid": "437c2de1-be3b-4fe8-bfd5-260cebb6bd7a",
           "width": 0,
           "x": 100,
           "y": 450,
@@ -3673,7 +3695,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "229a9cc1-0ecb-4da3-9dec-9d785ac24718",
+          "persistentUuid": "afeb3ca3-4ce9-4243-9e88-7d8ad481efa2",
           "width": 0,
           "x": 300,
           "y": 360,
@@ -3689,7 +3711,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "dc6924fb-502a-4e46-9a8d-ff9f9d57327a",
+          "persistentUuid": "dd68f924-0d8f-4430-ad0c-cede24323719",
           "width": 0,
           "x": 520,
           "y": 440,
@@ -3705,7 +3727,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "fc3d665e-f781-48bc-8253-0c8230f7525e",
+          "persistentUuid": "55f21cf7-eb80-48f7-8681-dd48fd34b8c4",
           "width": 0,
           "x": 600,
           "y": 300,
@@ -3721,7 +3743,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "3b89faa3-cc79-47c7-b1ae-058a8f7944eb",
+          "persistentUuid": "d5f3cf4c-1986-4e8d-9aa1-6b8f31253d38",
           "width": 0,
           "x": 360,
           "y": 220,
@@ -3737,7 +3759,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "89c05f60-9660-46e2-83e7-3770b795939b",
+          "persistentUuid": "759d73cb-65ed-42c5-8527-17c94d33b38e",
           "width": 0,
           "x": 110,
           "y": 250,
@@ -3753,7 +3775,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "e2cc22ad-165d-418d-acab-7565068caa8b",
+          "persistentUuid": "dd48fbef-2ec0-48ad-91f2-d267a660fec6",
           "width": 0,
           "x": 168,
           "y": 416,
@@ -3769,7 +3791,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "df0b6390-d3a7-4788-a4d1-626c918dd9e4",
+          "persistentUuid": "65f49ec4-11e9-4880-a82c-46973a6d7b78",
           "width": 0,
           "x": 368,
           "y": 326,
@@ -3785,7 +3807,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "10d7c991-6264-4239-b828-acf4a4dc3fdd",
+          "persistentUuid": "ea7cc717-ce03-42c6-943b-654788628494",
           "width": 0,
           "x": 588,
           "y": 406,
@@ -3801,7 +3823,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "9a02b798-262e-49a5-90c7-aa9b5a60cd06",
+          "persistentUuid": "c5be1517-7211-494c-b682-66e56047c908",
           "width": 0,
           "x": 668,
           "y": 266,
@@ -3817,7 +3839,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "177b8767-2e60-4783-b193-fc8133744a00",
+          "persistentUuid": "3702d8c1-7f08-4167-8504-3629235451a7",
           "width": 0,
           "x": 178,
           "y": 216,
@@ -3833,7 +3855,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "4c91775b-e9d1-4add-8a1b-a9869215f9c1",
+          "persistentUuid": "5962bf01-50d5-468d-8d9d-369cf676b7e2",
           "width": 0,
           "x": 250,
           "y": 526,
@@ -3849,7 +3871,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "3dfaca39-a0cd-4fc2-861a-f0a0c0d0606b",
+          "persistentUuid": "c7a81c0d-f114-4eea-8732-05abeeed1dc4",
           "width": 0,
           "x": 720,
           "y": 526,
@@ -3865,7 +3887,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "14a06c0e-eb30-43f7-8314-84e019aba3a8",
+          "persistentUuid": "74e362dd-c7a4-4a90-b9ca-683c5ae41184",
           "width": 0,
           "x": 30,
           "y": 526,
@@ -3881,7 +3903,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "534ea251-3b6e-4697-9e2d-5cf53bcd4cba",
+          "persistentUuid": "7f2ea15c-2c22-42da-b9fa-f585ab691b33",
           "width": 0,
           "x": 300,
           "y": 544,
@@ -3897,7 +3919,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "32eb3494-70ae-4ad3-971c-75dc1ac89b09",
+          "persistentUuid": "8efb8829-d704-4989-8d41-54caa00bb0c4",
           "width": 0,
           "x": 600,
           "y": 544,
@@ -3913,7 +3935,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "cd7a089a-90f8-42b0-b934-0c24f0e864a2",
+          "persistentUuid": "140f26cf-0fc0-4946-9464-6a096886a224",
           "width": 0,
           "x": 416,
           "y": 156,
@@ -3929,7 +3951,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "d10e5b43-eb86-41ff-a893-9f44c6443ba3",
+          "persistentUuid": "2d1fc8df-cae0-4c70-9c36-c40eecb72814",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -3945,7 +3967,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "4214fcd7-d0d4-44c4-8bcc-0c61e5e9b5a9",
+          "persistentUuid": "872a3424-8853-4b4e-b185-de9218d89d78",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -3961,7 +3983,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "3e4c6ebb-f4de-4952-92d0-cdc714cddd9f",
+          "persistentUuid": "bf03b1df-cea6-4850-9199-2344db315b8e",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -3977,7 +3999,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "00c7b27a-6449-4932-8d8b-18ebd5e9a2bd",
+          "persistentUuid": "d02b904b-21f1-42b2-b2bd-a7cab22b4223",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -3993,7 +4015,7 @@
           "height": 0,
           "layer": "",
           "name": "MessageText",
-          "persistentUuid": "6640724b-a5f0-41b6-9b52-d5e4a1e371df",
+          "persistentUuid": "2d28895e-027f-4ee7-afee-82215fa2b769",
           "width": 0,
           "x": 200,
           "y": 220,
@@ -4009,7 +4031,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "57b46cd0-eed7-4077-8af0-da2085e76cce",
+          "persistentUuid": "d9a4c4fc-1512-495e-8a86-19e83f0858ce",
           "width": 0,
           "x": 190,
           "y": 340,
@@ -4025,7 +4047,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "2d3f85d9-a34a-4189-9d50-1d92673a4434",
+          "persistentUuid": "d94e9cb4-6653-4832-8e84-61b5f7512063",
           "width": 0,
           "x": 450,
           "y": 340,
@@ -5517,7 +5539,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"LEVEL COMPLETE!\\nGoing to the home page...\""
+                "\"LEVEL COMPLETE!\\nNext: HARD\""
               ]
             },
             {
@@ -5539,16 +5561,19 @@
               "parameters": [
                 "WinTimer",
                 "=",
-                "2"
+                "1.5"
               ]
             },
             {
               "type": {
-                "value": "Show"
+                "value": "MettreXY"
               },
               "parameters": [
-                "HomeButton",
-                ""
+                "Player",
+                "=",
+                "ExitDoor.X() + 4",
+                "=",
+                "ExitDoor.Y() + 16"
               ]
             }
           ]
@@ -5696,8 +5721,8 @@
               },
               "parameters": [
                 "GameState",
-                "!=",
-                "0"
+                "=",
+                "2"
               ]
             },
             {
@@ -5931,7 +5956,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "LEVEL COMPLETE: WinTimer counts down 2 seconds, then the game goes back to the home page (Menu).",
+          "comment": "ENTERING THE DOOR: after touching the open door the Player stands in the doorway and fades out for 1.5 s (WinTimer), then the next level starts. After the last level: ALL LEVELS COMPLETED.",
           "comment2": ""
         },
         {
@@ -5958,6 +5983,25 @@
                 "WinTimer",
                 "-",
                 "TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Player",
+                "-",
+                "170 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetAnimationName"
+              },
+              "parameters": [
+                "Player",
+                "\"Idle\""
               ]
             }
           ]
@@ -5995,7 +6039,7 @@
               },
               "parameters": [
                 "",
-                "\"Menu\"",
+                "\"Hard\"",
                 ""
               ]
             }
@@ -6130,7 +6174,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "f4792de7-1b70-451c-a6aa-aeaa851e7543",
+          "persistentUuid": "5f9f9bb4-9eb5-49ad-aab7-734a704836b3",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -6146,7 +6190,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "33157c52-72cf-47e4-a733-38cdfa9ab4cc",
+          "persistentUuid": "bae7c2d0-6836-4ac6-8460-6171d249f9fe",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -6162,7 +6206,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "21fd583c-bb64-4d9c-8b6c-fc01a8916427",
+          "persistentUuid": "0d6439b5-53ff-4480-bca2-5006896b763f",
           "width": 0,
           "x": 300,
           "y": 560,
@@ -6178,7 +6222,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "51e58b4d-264b-4065-9604-220eb9377686",
+          "persistentUuid": "aca1b0bb-25cf-4bea-a35b-956a950b0798",
           "width": 0,
           "x": 640,
           "y": 560,
@@ -6194,7 +6238,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "d36cb414-1a15-4668-919e-8a75aefa28bd",
+          "persistentUuid": "ec676388-2f89-4f20-a94c-6b24723b2a33",
           "width": 0,
           "x": 60,
           "y": 440,
@@ -6210,7 +6254,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "8afdb2ee-d5b0-49a5-9584-57b41f6ca07e",
+          "persistentUuid": "8c82b5dd-d69e-4d99-86a1-f9ab3af1f7b5",
           "width": 0,
           "x": 240,
           "y": 340,
@@ -6226,7 +6270,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "cea6a7b9-0e04-4eb9-8e95-01661f299750",
+          "persistentUuid": "4f1ff6c0-5d54-4203-a7b4-1d4c3dd64709",
           "width": 0,
           "x": 470,
           "y": 420,
@@ -6242,7 +6286,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "9c42543e-3ecd-45f2-972f-e329af740508",
+          "persistentUuid": "fe2d37c0-85c3-4620-83bb-2c9768582f06",
           "width": 0,
           "x": 560,
           "y": 300,
@@ -6258,7 +6302,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "f6da8cbd-a197-44cb-9af3-d7e283279f00",
+          "persistentUuid": "92aa61e4-b9f9-416f-85e1-a7d2baa114b3",
           "width": 0,
           "x": 380,
           "y": 200,
@@ -6274,7 +6318,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "acf82ce8-eafa-4f4f-b3ed-c46fba22c3a0",
+          "persistentUuid": "8e58c6dd-e419-4eb4-8af5-849f63375f6f",
           "width": 0,
           "x": 40,
           "y": 190,
@@ -6290,7 +6334,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "145e9f73-daa9-416a-8134-74b987c56929",
+          "persistentUuid": "182048a3-e6a4-48e7-80f7-9f1ca35135eb",
           "width": 0,
           "x": 620,
           "y": 140,
@@ -6306,7 +6350,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "e1d37fc1-87d7-4d42-8ba2-67864b27a331",
+          "persistentUuid": "5f798133-faa2-433a-9f67-bffe89599b7e",
           "width": 0,
           "x": 10,
           "y": 526,
@@ -6322,7 +6366,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "cca7f6a4-7535-412e-9294-4ff2f41bdf14",
+          "persistentUuid": "4b9f66f5-2b65-420e-a2c9-22c3b5bd01f7",
           "width": 0,
           "x": 400,
           "y": 526,
@@ -6338,7 +6382,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "b0aa5e1f-a3c0-4df2-9282-4de6e4674fec",
+          "persistentUuid": "d4fdabaa-ccfb-42df-81c4-cb95d661b6f1",
           "width": 0,
           "x": 740,
           "y": 526,
@@ -6354,7 +6398,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "7ec19947-b1de-4deb-bdcd-b8bef0efb751",
+          "persistentUuid": "72a9c4bf-2a27-4eb4-afa1-0064821a4764",
           "width": 0,
           "x": 128,
           "y": 406,
@@ -6370,7 +6414,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "abda5a37-f07a-4dd9-9aad-3608876dc158",
+          "persistentUuid": "17898548-ad48-48af-bbbe-5971c4799004",
           "width": 0,
           "x": 308,
           "y": 306,
@@ -6386,7 +6430,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "e111cbf7-7608-4e48-a0ae-851a0f7a5c5b",
+          "persistentUuid": "99534194-14cc-45a8-8c74-665ec708d9da",
           "width": 0,
           "x": 538,
           "y": 386,
@@ -6402,7 +6446,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c6048979-12c3-412b-bf7c-b1d5d8d74818",
+          "persistentUuid": "77beddf5-95af-4004-98ac-9b09d9a94c01",
           "width": 0,
           "x": 590,
           "y": 266,
@@ -6418,7 +6462,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "6987b41e-1488-4531-bf04-25ca376dc538",
+          "persistentUuid": "005db458-d64e-45cb-beed-6fadc20300ac",
           "width": 0,
           "x": 448,
           "y": 166,
@@ -6434,7 +6478,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "13265898-1829-4674-b65c-c0388e43db86",
+          "persistentUuid": "d185feb5-c990-41b4-8cea-c0608efedb2e",
           "width": 0,
           "x": 108,
           "y": 156,
@@ -6450,7 +6494,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "93b89cc5-35f1-41b2-bb79-821875ba2dfd",
+          "persistentUuid": "cc98dda4-cc13-4329-bbc0-8777a07327f9",
           "width": 0,
           "x": 650,
           "y": 106,
@@ -6466,7 +6510,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "acda63e2-8a0e-4520-b593-49caa2cadb7f",
+          "persistentUuid": "7e26fe5e-72c6-4c4b-866c-2395578acec0",
           "width": 0,
           "x": 150,
           "y": 544,
@@ -6482,7 +6526,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "327df173-f21e-4881-84d9-ea8585985807",
+          "persistentUuid": "ce91ba39-5681-400c-b978-f82197367954",
           "width": 0,
           "x": 690,
           "y": 544,
@@ -6498,7 +6542,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "26ff8d55-f33e-44c3-b397-f4bd7b83da13",
+          "persistentUuid": "2ba426fc-0ce8-4a52-a7aa-aad8fe56a2d0",
           "width": 0,
           "x": 380,
           "y": 544,
@@ -6527,7 +6571,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "ac4db7ec-a6d0-425b-abe8-be221da8bda7",
+          "persistentUuid": "58ca95d2-dfdf-4643-9fd6-84712034eab0",
           "width": 0,
           "x": 620,
           "y": 284,
@@ -6556,7 +6600,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "a71916cd-d64d-4057-94d7-e8711ca2f5b4",
+          "persistentUuid": "b968c874-22f6-433f-bd66-3700cbc33f84",
           "width": 0,
           "x": 720,
           "y": 76,
@@ -6572,7 +6616,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "2bb7ef5d-8b75-42ed-9bf0-18ec9d5e84f2",
+          "persistentUuid": "758b75e6-d8c1-4a64-a46d-f034291adfc1",
           "width": 0,
           "x": 40,
           "y": 480,
@@ -6588,7 +6632,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "091a6ab0-1bc8-4b9e-960c-20722b30653c",
+          "persistentUuid": "d54330d3-7eb5-43bc-a321-80df4c69f740",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -6604,7 +6648,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "c3911861-e56e-4491-aac6-c2b44dff0318",
+          "persistentUuid": "337730a2-e95b-4e70-b24b-47a551de693e",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -6620,7 +6664,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "c6f6971f-9eb1-4502-8248-5355c468fe34",
+          "persistentUuid": "cec30f7d-8c94-48c4-8ab8-89bfcf0229dc",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -6636,7 +6680,7 @@
           "height": 0,
           "layer": "",
           "name": "MessageText",
-          "persistentUuid": "5e92d4be-d268-47cb-b62d-3370a6937fbb",
+          "persistentUuid": "6a1370d6-9436-4bbc-a097-2b18523d7444",
           "width": 0,
           "x": 200,
           "y": 220,
@@ -6652,7 +6696,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "7c442c7c-c480-4dc4-abbe-0b795e705e92",
+          "persistentUuid": "7882a176-7091-455d-98f6-1713dcaac9ef",
           "width": 0,
           "x": 190,
           "y": 340,
@@ -6668,7 +6712,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "4fa50cf5-ef3c-49a5-ab6b-fb687c8d7e8d",
+          "persistentUuid": "24cbfb1b-af54-47f8-8bd0-50667b6692a4",
           "width": 0,
           "x": 450,
           "y": 340,
@@ -6684,7 +6728,7 @@
           "height": 0,
           "layer": "",
           "name": "TimeText",
-          "persistentUuid": "6152ad19-fdcf-423f-998b-6b717cf8d3d9",
+          "persistentUuid": "d37fdd2e-1cbf-4867-b336-9f6230f8472a",
           "width": 0,
           "x": 600,
           "y": 42,
@@ -8273,7 +8317,7 @@
               "parameters": [
                 "MessageText",
                 "=",
-                "\"LEVEL COMPLETE!\\nGoing to the home page...\""
+                "\"LEVEL COMPLETE!\""
               ]
             },
             {
@@ -8295,16 +8339,19 @@
               "parameters": [
                 "WinTimer",
                 "=",
-                "2"
+                "1.5"
               ]
             },
             {
               "type": {
-                "value": "Show"
+                "value": "MettreXY"
               },
               "parameters": [
-                "HomeButton",
-                ""
+                "Player",
+                "=",
+                "ExitDoor.X() + 4",
+                "=",
+                "ExitDoor.Y() + 16"
               ]
             }
           ]
@@ -8452,8 +8499,8 @@
               },
               "parameters": [
                 "GameState",
-                "!=",
-                "0"
+                "=",
+                "2"
               ]
             },
             {
@@ -8687,7 +8734,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "LEVEL COMPLETE: WinTimer counts down 2 seconds, then the game goes back to the home page (Menu).",
+          "comment": "ENTERING THE DOOR: after touching the open door the Player stands in the doorway and fades out for 1.5 s (WinTimer), then the next level starts. After the last level: ALL LEVELS COMPLETED.",
           "comment2": ""
         },
         {
@@ -8714,6 +8761,25 @@
                 "WinTimer",
                 "-",
                 "TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Opacity"
+              },
+              "parameters": [
+                "Player",
+                "-",
+                "170 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetAnimationName"
+              },
+              "parameters": [
+                "Player",
+                "\"Idle\""
               ]
             }
           ]
@@ -8747,11 +8813,38 @@
           "actions": [
             {
               "type": {
-                "value": "Scene"
+                "value": "ModVarScene"
               },
               "parameters": [
-                "",
-                "\"Menu\"",
+                "GameState",
+                "=",
+                "3"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Player"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::String"
+              },
+              "parameters": [
+                "MessageText",
+                "=",
+                "\"ALL LEVELS\\nCOMPLETED!\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "HomeButton",
                 ""
               ]
             }

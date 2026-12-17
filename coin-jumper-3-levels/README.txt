@@ -4,7 +4,7 @@ Open game.json in GDevelop (File > Open), then press Preview. The game starts on
 
 Controls
   Menu:   press 1 / 2 / 3 (or click a level) to choose Easy, Medium or Hard
-  Level:  Left / Right arrows to run, UP arrow (or SPACE / Shift) to jump
+  Level:  Left / Right arrows or A / D to run, UP arrow, W, SPACE or Shift to jump
           GAME OVER -> RETRY and HOME buttons appear (click or tap them;
                        ENTER = retry, ESC = home also work)
           DOOR     -> with all coins collected, touch the open door: the player steps

@@ -290,7 +290,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "2fe5c421-193f-4905-8aa3-7a17923a993e",
+          "persistentUuid": "b1cebdd4-a76a-4cd9-9f65-44f6ddaaf2f5",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -306,7 +306,7 @@
           "height": 0,
           "layer": "",
           "name": "TitleText",
-          "persistentUuid": "86226926-440c-4913-81a9-c4178b7cf7ef",
+          "persistentUuid": "e66e964f-f097-48d3-a772-c329b12f2214",
           "width": 0,
           "x": 200,
           "y": 70,
@@ -322,7 +322,7 @@
           "height": 0,
           "layer": "",
           "name": "SubtitleText",
-          "persistentUuid": "6b097aed-710e-4be6-ba71-183d4c6e0586",
+          "persistentUuid": "26bb21a1-b754-42e6-8d3a-890174ec04e7",
           "width": 0,
           "x": 300,
           "y": 170,
@@ -338,7 +338,7 @@
           "height": 0,
           "layer": "",
           "name": "EasyText",
-          "persistentUuid": "bc218a4d-ccc5-4da0-b037-9570c94d065f",
+          "persistentUuid": "2d933e02-5395-4e45-91d0-8453afb41999",
           "width": 0,
           "x": 70,
           "y": 240,
@@ -354,7 +354,7 @@
           "height": 0,
           "layer": "",
           "name": "MediumText",
-          "persistentUuid": "ea402d0b-eecc-4ccf-87a5-5c374680de95",
+          "persistentUuid": "41f41fe1-6779-4cec-abab-b4c362bcfeb1",
           "width": 0,
           "x": 70,
           "y": 300,
@@ -370,7 +370,7 @@
           "height": 0,
           "layer": "",
           "name": "HardText",
-          "persistentUuid": "9c86c594-f33e-413c-96f1-9e7c28d5d11b",
+          "persistentUuid": "3156f46b-7896-48af-ae1d-cb03f1b15562",
           "width": 0,
           "x": 70,
           "y": 360,
@@ -386,7 +386,7 @@
           "height": 0,
           "layer": "",
           "name": "HelpText",
-          "persistentUuid": "dd7721d6-54fe-4269-bb29-8a0310091d98",
+          "persistentUuid": "ca464260-ca04-4bfd-8261-077896c46f0b",
           "width": 0,
           "x": 150,
           "y": 460,
@@ -665,7 +665,7 @@
           "italic": false,
           "smoothed": true,
           "underlined": false,
-          "string": "Press 1, 2 or 3 (or click a level)\nArrows = run    Up / Space = jump    Esc = back to menu",
+          "string": "Press 1, 2 or 3 (or click a level)\nArrows or WASD = move    Up / W / Space = jump    Esc = back to menu",
           "font": "",
           "textAlignment": "left",
           "characterSize": 20,
@@ -688,7 +688,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Press 1, 2 or 3 (or click a level)\nArrows = run    Up / Space = jump    Esc = back to menu",
+            "text": "Press 1, 2 or 3 (or click a level)\nArrows or WASD = move    Up / W / Space = jump    Esc = back to menu",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -1162,7 +1162,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "5727c3be-a40a-4204-a31f-d29be45aed6b",
+          "persistentUuid": "1a914e7b-8ead-4998-b1ef-dfc9c417f291",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1178,7 +1178,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "d6270709-cda6-4aa3-b9f2-1a04c696658a",
+          "persistentUuid": "27510502-a31f-485b-a3d5-67cccaf6d793",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -1194,7 +1194,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "908023d0-16b4-4f88-a44c-31e763494d9f",
+          "persistentUuid": "f2708552-f577-43d0-93f3-63df339cad1a",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -1210,7 +1210,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "04d7bc5c-a518-4f8b-889d-da855a34c2cd",
+          "persistentUuid": "3698e84f-bfaf-4601-9df3-68c468fb60de",
           "width": 0,
           "x": 400,
           "y": 560,
@@ -1226,7 +1226,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "04132842-8e64-46cf-9379-2ba71c85ba0d",
+          "persistentUuid": "4e07a8b6-9725-4a5c-b539-b3c3aa21ca0c",
           "width": 0,
           "x": 600,
           "y": 560,
@@ -1242,7 +1242,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "67813d51-bd8a-48fb-a31c-8e91d012b5f2",
+          "persistentUuid": "afeb5e4b-9413-4ee7-8fb6-f4245572d3a8",
           "width": 0,
           "x": 120,
           "y": 450,
@@ -1258,7 +1258,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "14b98722-4782-4bc7-85ec-a90d5f13c73c",
+          "persistentUuid": "584d7c64-2347-4687-82a1-aaf03c147b09",
           "width": 0,
           "x": 360,
           "y": 380,
@@ -1274,7 +1274,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "46066325-3010-4c4a-9d34-0847be5a74a0",
+          "persistentUuid": "e3be157f-7907-412d-8e07-3654bd452211",
           "width": 0,
           "x": 560,
           "y": 440,
@@ -1290,7 +1290,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "27f58c3c-d8ee-4e0f-a064-6e31e0b53532",
+          "persistentUuid": "0616a264-192f-4b8d-8740-f47fb03cc1bd",
           "width": 0,
           "x": 300,
           "y": 260,
@@ -1306,7 +1306,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1527b6e6-91ad-4d78-91f3-e751e9c08b1b",
+          "persistentUuid": "7ea7ef20-23e5-4b2f-8ded-08a0e6d3d9da",
           "width": 0,
           "x": 180,
           "y": 416,
@@ -1322,7 +1322,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "463696d3-2dad-432d-86d5-8f39652cdb77",
+          "persistentUuid": "122d0752-7b42-4a38-8393-bf7c3b69d512",
           "width": 0,
           "x": 420,
           "y": 346,
@@ -1338,7 +1338,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "2e289b52-8b92-4ed1-a870-034dbe0203c6",
+          "persistentUuid": "b139a288-3875-4c7f-987a-f19d2721f6b8",
           "width": 0,
           "x": 620,
           "y": 406,
@@ -1354,7 +1354,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "d41462ff-ecf8-430b-87e2-5f026dc0f643",
+          "persistentUuid": "f7649e98-e63b-461e-a754-7e2cc601e190",
           "width": 0,
           "x": 360,
           "y": 226,
@@ -1370,7 +1370,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "eed09dd0-518c-4658-a5f9-d43d6aba77db",
+          "persistentUuid": "0e9786c6-6054-45ef-a764-e5107ba4b59e",
           "width": 0,
           "x": 260,
           "y": 526,
@@ -1386,7 +1386,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "f0371e0f-05bb-481d-9422-4336a9d626a0",
+          "persistentUuid": "f78e0781-4313-4838-8d2d-58fc880b5162",
           "width": 0,
           "x": 700,
           "y": 526,
@@ -1402,7 +1402,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "3135ba93-951e-4c05-9129-b77146e3049f",
+          "persistentUuid": "913429b7-07bb-44e8-ae34-a981139ce0b4",
           "width": 0,
           "x": 470,
           "y": 544,
@@ -1418,7 +1418,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "ca4c1423-b156-46bb-a6c3-380b6fe98f14",
+          "persistentUuid": "441bc566-e799-49c6-ad8a-a35835b4ab9e",
           "width": 0,
           "x": 740,
           "y": 496,
@@ -1434,7 +1434,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "9e79f9ef-f56b-4f57-a017-a9ab1f586aaa",
+          "persistentUuid": "e39e9e4b-c368-4593-bb4e-39611e8b88e5",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -1450,7 +1450,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "b9288da4-5515-4e3e-88f8-b7bf1d951dc6",
+          "persistentUuid": "56aabc27-89ab-4b81-931e-d99862666002",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -1466,7 +1466,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "9ff371a2-2682-4a39-a408-5f9f7f8ac404",
+          "persistentUuid": "dc5a43c6-54ac-43df-a726-34a5f3516525",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -1482,7 +1482,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "77bc1c78-c988-4497-b2fa-c3c42ddfbc9f",
+          "persistentUuid": "9e1ccbdc-638b-4929-ba4e-b0d6cd1b30d6",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -1498,7 +1498,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "0ac9eef2-0dd3-48fe-8052-e87dd8cac446",
+          "persistentUuid": "593ccb50-fdfe-4f81-a0af-53a78760f343",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -1514,7 +1514,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "3638446d-6116-40f8-8617-50f7a43b9e0a",
+          "persistentUuid": "31d76859-ecfc-41de-8a58-c48ff18716c7",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -1530,7 +1530,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "aae03606-ed0c-4881-aed0-9701c595168d",
+          "persistentUuid": "71fe03db-3045-4268-b695-a3d5c9c949bc",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -1546,7 +1546,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "20272f23-ca63-40d5-a0b2-1ea9579a8d75",
+          "persistentUuid": "b1ccc7bc-e943-4ad5-965f-5124724bf3ad",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -1562,7 +1562,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "961cd439-3b85-4db4-9b9d-365205d1b47f",
+          "persistentUuid": "2362ce49-8dd4-4408-9f18-c7488ca5595b",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -1578,7 +1578,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "ff4fed9f-3896-41fc-a531-f8f323021751",
+          "persistentUuid": "31a5d6ea-55b8-438c-ace0-7a9c1e91a7a2",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -1594,7 +1594,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "4b1a6db2-2c2f-4229-9d6d-69d4af3ebe4a",
+          "persistentUuid": "40686123-ffc1-47bd-8e0d-fe476b3363ed",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -1610,7 +1610,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "1b036776-9602-4a8e-877c-0b5580bdff34",
+          "persistentUuid": "8b2c06d4-77b8-4520-93a8-16336e4247ba",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -1626,7 +1626,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "4aac4ffc-8409-48ca-8e0c-0e72719f44c0",
+          "persistentUuid": "fc5c00eb-9a52-41bf-9948-b8b7b096184e",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -1642,7 +1642,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "6d794b2c-f18e-4199-b335-19af6dfad9e5",
+          "persistentUuid": "0fc8371e-3b54-4814-bccc-c115a56b6527",
           "width": 0,
           "x": 800,
           "y": 560,
@@ -1658,7 +1658,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "08a50e5e-8dec-486c-8c8e-21c1c0b5e8e9",
+          "persistentUuid": "72d2d647-cdfe-49bd-9283-bc990d490903",
           "width": 0,
           "x": 1000,
           "y": 560,
@@ -1674,7 +1674,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "1210099a-9107-403f-ad81-b01982003d28",
+          "persistentUuid": "bb1af297-8b3f-46f3-a12f-e193813600c4",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -1690,7 +1690,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "be9dcdeb-26d4-4f6c-8554-088a42737c9c",
+          "persistentUuid": "cfcf90ed-e868-47d8-996e-f0f2f0af4797",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -1858,7 +1858,7 @@
               "canGrabWithoutMoving": true,
               "deceleration": 1500,
               "gravity": 1000,
-              "ignoreDefaultControls": false,
+              "ignoreDefaultControls": true,
               "jumpSpeed": 620,
               "jumpSustainTime": 0.2,
               "ladderClimbingSpeed": 150,
@@ -2888,60 +2888,8 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "PLAYER CONTROL: Left/Right arrows to run, Space (or Shift) to jump - handled by the PlatformerObject behavior. Here we flip the sprite and play the jump sound.",
+          "comment": "PLAYER CONTROL: movement keys are in the CONTROLS events at the bottom. Here: jump sound.",
           "comment2": ""
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "KeyPressed"
-              },
-              "parameters": [
-                "",
-                "Left"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlipX"
-              },
-              "parameters": [
-                "Player",
-                "yes"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "KeyPressed"
-              },
-              "parameters": [
-                "",
-                "Right"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlipX"
-              },
-              "parameters": [
-                "Player",
-                "no"
-              ]
-            }
-          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -3788,7 +3736,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "UP ARROW JUMPS: the Platformer behavior only jumps with Space/Shift by default, so pressing Up simulates the jump key (holding Up gives a higher jump, like Space).",
+          "comment": "CONTROLS (default controls are turned off, every key is handled here):\nLeft arrow / A = run left, Right arrow / D = run right, Up arrow / W / Space / Shift = jump.\nHolding the jump key gives a higher jump.",
           "comment2": ""
         },
         {
@@ -3808,11 +3756,190 @@
             {
               "type": {
                 "inverted": false,
-                "value": "KeyPressed"
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Left"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "a"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::SimulateLeftKey"
               },
               "parameters": [
-                "",
-                "Up"
+                "Player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "FlipX"
+              },
+              "parameters": [
+                "Player",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Right"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "d"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::SimulateRightKey"
+              },
+              "parameters": [
+                "Player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "FlipX"
+              },
+              "parameters": [
+                "Player",
+                "no"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Up"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "w"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Space"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "LShift"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "RShift"
+                  ]
+                }
               ]
             }
           ],
@@ -4208,7 +4335,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "8328cecb-2847-41c0-8be2-39ec899a67af",
+          "persistentUuid": "ab4cfe46-1aff-47d8-be13-4bd51e5d7db2",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -4224,7 +4351,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "6c855aa4-bd7e-4cf4-940f-2b9e4f16f60e",
+          "persistentUuid": "02d1f991-74a1-453b-8073-87751750a705",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -4240,7 +4367,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "a7216960-741f-47f1-bfe9-0273f69bb8d7",
+          "persistentUuid": "875ee3bf-3452-4933-b7d1-ef4f049887b2",
           "width": 0,
           "x": 200,
           "y": 560,
@@ -4256,7 +4383,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "a0bbad61-f2cf-4e62-a90a-d1a22e98e411",
+          "persistentUuid": "e5faf6ef-d240-4832-bbac-e81f8007735c",
           "width": 0,
           "x": 480,
           "y": 560,
@@ -4272,7 +4399,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "d3a81c32-c1c8-40de-b6ed-348967af3c3b",
+          "persistentUuid": "28c471f8-e0a1-4144-a823-c8952d5088a4",
           "width": 0,
           "x": 680,
           "y": 560,
@@ -4288,7 +4415,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "922a2146-d5d0-4d84-a8f5-f1f14ee29c59",
+          "persistentUuid": "85e2fc42-d1a1-4317-8cbb-ca42c8e7ad98",
           "width": 0,
           "x": 100,
           "y": 450,
@@ -4304,7 +4431,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "20b9df7d-7d0c-4812-8938-a98d89759648",
+          "persistentUuid": "57c661dc-8234-43db-9915-cefcf68fa2e9",
           "width": 0,
           "x": 300,
           "y": 360,
@@ -4320,7 +4447,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "c57df29e-66a1-428c-84e4-595a769aac3e",
+          "persistentUuid": "872c74fd-16ef-4648-8fd6-4e0ea6d9abae",
           "width": 0,
           "x": 520,
           "y": 440,
@@ -4336,7 +4463,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "8123bf0a-b7a3-4f6b-8464-bbe63245e108",
+          "persistentUuid": "e84c0029-c03a-40fe-a155-de46c5a1c5f1",
           "width": 0,
           "x": 600,
           "y": 300,
@@ -4352,7 +4479,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ef73a322-13b9-4ea4-9053-7b659476a42f",
+          "persistentUuid": "f22900b9-6b3c-48e3-9a81-76f9ef2400a7",
           "width": 0,
           "x": 360,
           "y": 220,
@@ -4368,7 +4495,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "db5cc959-5327-43c5-95b8-228fb3d789c5",
+          "persistentUuid": "6fec6b90-5cb7-44c6-bde0-6bff61e4de4f",
           "width": 0,
           "x": 110,
           "y": 250,
@@ -4384,7 +4511,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1ed94393-9cde-461f-b1e0-3967f6f121e2",
+          "persistentUuid": "b236dcaf-5a48-445d-9ff7-b15e5216d877",
           "width": 0,
           "x": 168,
           "y": 416,
@@ -4400,7 +4527,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "59674bb2-6c4f-40dc-bbce-a7adee4999d9",
+          "persistentUuid": "22e8bc5a-dd89-4401-92ac-5a202e56ee95",
           "width": 0,
           "x": 368,
           "y": 326,
@@ -4416,7 +4543,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "b78b1289-4133-4838-8434-4971056684e6",
+          "persistentUuid": "be1d5380-5362-47c0-86fb-0470e9e0fd42",
           "width": 0,
           "x": 588,
           "y": 406,
@@ -4432,7 +4559,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "d515dfd8-2743-4342-a6f4-9807ca804f3c",
+          "persistentUuid": "6cb483d3-e4e3-4ac9-bee1-60383d3fed6f",
           "width": 0,
           "x": 668,
           "y": 266,
@@ -4448,7 +4575,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "8e7ffcc5-5afc-43b0-8cfc-05e40844d940",
+          "persistentUuid": "fe7867a0-bb24-412c-9e0f-2e935a7db477",
           "width": 0,
           "x": 178,
           "y": 216,
@@ -4464,7 +4591,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "03ba507b-1fc9-4d9f-aa47-8534210f305d",
+          "persistentUuid": "cec5f669-1afa-4d10-b546-b8bb32b428b7",
           "width": 0,
           "x": 250,
           "y": 526,
@@ -4480,7 +4607,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "93a20ace-562f-4b70-937f-a37dc6d24ff5",
+          "persistentUuid": "91c95e24-ede7-4a53-8975-18508f12306e",
           "width": 0,
           "x": 720,
           "y": 526,
@@ -4496,7 +4623,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "5757eae1-f979-4ec3-9602-ab440c5c85f1",
+          "persistentUuid": "afb9da82-9eaa-4860-8264-9bcf0c098db6",
           "width": 0,
           "x": 30,
           "y": 526,
@@ -4512,7 +4639,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "349ceea6-bee7-4884-95ea-b676a497692d",
+          "persistentUuid": "af7815a4-003e-48de-9ac1-2e305b34735b",
           "width": 0,
           "x": 300,
           "y": 544,
@@ -4528,7 +4655,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "d423cafe-0248-4f94-8da9-9544bd12bbce",
+          "persistentUuid": "63aab2fe-837c-40bd-8c92-e74b81a52917",
           "width": 0,
           "x": 600,
           "y": 544,
@@ -4544,7 +4671,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "5ad76669-6379-4ca5-8d46-fc9a54f1385c",
+          "persistentUuid": "eda04cb4-c254-4456-9751-04314a4b0d17",
           "width": 0,
           "x": 416,
           "y": 156,
@@ -4560,7 +4687,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "b6c55207-9c21-4e08-8ff6-96f70411b2e1",
+          "persistentUuid": "fd521a90-6424-47f2-b393-4a64b1328ff8",
           "width": 0,
           "x": 60,
           "y": 480,
@@ -4576,7 +4703,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "43fd488a-ef54-4e28-a0a9-fdce45bd5d1b",
+          "persistentUuid": "3533c8d9-8b5c-458c-9aa5-a0c623fc44b2",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -4592,7 +4719,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "bb204682-7772-494c-aba7-2605a3c6d56d",
+          "persistentUuid": "1cb63373-21aa-4e9f-9b59-79bfc2b02e92",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -4608,7 +4735,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "eae8eb7d-9ef6-49fb-b3b1-55e4ba230038",
+          "persistentUuid": "8e466fd8-9690-4493-bd9a-552b6925275b",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -4624,7 +4751,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "4937d4c7-da1f-4593-b7d4-17dfd1f21c65",
+          "persistentUuid": "b65ef3b3-38a3-4db9-a3f0-b48304d631b9",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -4640,7 +4767,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "66d33a2e-687d-4a26-bfc6-e52f68b90bc4",
+          "persistentUuid": "991f6064-4a07-4371-9827-f8bd2d1d2dac",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -4656,7 +4783,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "759a6ec3-dad6-4f34-867b-c03d5486ebe2",
+          "persistentUuid": "feade384-b43e-4251-910d-27e075d5f75f",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -4672,7 +4799,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "aca8de50-977f-42e3-9d49-4281c9bfac3f",
+          "persistentUuid": "847a75b9-fcda-48c0-9568-227b971d1b37",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -4688,7 +4815,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "dddff9f5-f7b6-439f-9b58-338063eade48",
+          "persistentUuid": "9480c3f0-4aa3-4440-aef2-477df31ff286",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -4704,7 +4831,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "caf6ba74-531f-4b01-ade8-b4776a80df4c",
+          "persistentUuid": "8deafc94-028a-4b63-9390-f4d4b6f9eca2",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -4720,7 +4847,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "dc43377c-8377-40ba-8b36-86289c858e8a",
+          "persistentUuid": "81c40416-d115-448b-9471-3230913ea2b0",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -4736,7 +4863,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "351529cb-be45-4e3f-bdd5-5027fa909a62",
+          "persistentUuid": "87a4e2d1-3e1f-4544-a2ef-79c69d7a52b3",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -4752,7 +4879,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "40abd868-8a65-4011-86fd-8277baf3b139",
+          "persistentUuid": "807dabc2-bc75-4247-b08e-5f91d6e31454",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -4768,7 +4895,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "ed9729f8-2770-4345-aaaf-682ee6ad996a",
+          "persistentUuid": "d9aa0fd3-17a5-4fc5-94e5-c2441b7b1213",
           "width": 0,
           "x": 880,
           "y": 560,
@@ -4784,7 +4911,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "025183eb-baab-4291-9606-a72b16d186dc",
+          "persistentUuid": "07d7a80b-777e-47be-8b57-83794897a1d3",
           "width": 0,
           "x": 1080,
           "y": 560,
@@ -4800,7 +4927,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "8458f8c7-30e4-4561-ae64-101bc007f482",
+          "persistentUuid": "7fc030de-9bc4-4f9f-b8ab-ab6f89e42e8e",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -4816,7 +4943,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "3255abb8-9ffb-4ece-9476-7b701d9b05b4",
+          "persistentUuid": "bad174fc-24a2-4544-b7a9-7c7cc353e164",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -4984,7 +5111,7 @@
               "canGrabWithoutMoving": true,
               "deceleration": 1500,
               "gravity": 1000,
-              "ignoreDefaultControls": false,
+              "ignoreDefaultControls": true,
               "jumpSpeed": 620,
               "jumpSustainTime": 0.2,
               "ladderClimbingSpeed": 150,
@@ -6014,60 +6141,8 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "PLAYER CONTROL: Left/Right arrows to run, Space (or Shift) to jump - handled by the PlatformerObject behavior. Here we flip the sprite and play the jump sound.",
+          "comment": "PLAYER CONTROL: movement keys are in the CONTROLS events at the bottom. Here: jump sound.",
           "comment2": ""
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "KeyPressed"
-              },
-              "parameters": [
-                "",
-                "Left"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlipX"
-              },
-              "parameters": [
-                "Player",
-                "yes"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "KeyPressed"
-              },
-              "parameters": [
-                "",
-                "Right"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlipX"
-              },
-              "parameters": [
-                "Player",
-                "no"
-              ]
-            }
-          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -6914,7 +6989,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "UP ARROW JUMPS: the Platformer behavior only jumps with Space/Shift by default, so pressing Up simulates the jump key (holding Up gives a higher jump, like Space).",
+          "comment": "CONTROLS (default controls are turned off, every key is handled here):\nLeft arrow / A = run left, Right arrow / D = run right, Up arrow / W / Space / Shift = jump.\nHolding the jump key gives a higher jump.",
           "comment2": ""
         },
         {
@@ -6934,11 +7009,190 @@
             {
               "type": {
                 "inverted": false,
-                "value": "KeyPressed"
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Left"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "a"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::SimulateLeftKey"
               },
               "parameters": [
-                "",
-                "Up"
+                "Player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "FlipX"
+              },
+              "parameters": [
+                "Player",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Right"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "d"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::SimulateRightKey"
+              },
+              "parameters": [
+                "Player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "FlipX"
+              },
+              "parameters": [
+                "Player",
+                "no"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Up"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "w"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Space"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "LShift"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "RShift"
+                  ]
+                }
               ]
             }
           ],
@@ -7340,7 +7594,7 @@
           "height": 0,
           "layer": "",
           "name": "Background",
-          "persistentUuid": "748aa90f-bcdb-422f-81da-9c5c6ec35b57",
+          "persistentUuid": "6d801b89-b6e3-4e55-9c0b-b59794bdabd5",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -7356,7 +7610,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "01f5d895-9445-4d7a-874b-cfb02f8c169e",
+          "persistentUuid": "2e56c03a-f8ec-47fe-bf7e-5948c7a15dd4",
           "width": 0,
           "x": 0,
           "y": 560,
@@ -7372,7 +7626,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "8e79b178-7eba-4075-9a8e-70806ec9f1d2",
+          "persistentUuid": "f5ce274c-3da8-48aa-b779-35b708d56eb2",
           "width": 0,
           "x": 300,
           "y": 560,
@@ -7388,7 +7642,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "209c3f58-b605-4115-abd1-be5bc3210d79",
+          "persistentUuid": "be483638-e623-4d48-81f3-f3a1505e2053",
           "width": 0,
           "x": 640,
           "y": 560,
@@ -7404,7 +7658,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "532733dc-4c3d-4a4e-9f72-f2c549f24644",
+          "persistentUuid": "a49b53fb-7a56-4102-bafa-e47d288e764c",
           "width": 0,
           "x": 60,
           "y": 440,
@@ -7420,7 +7674,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "ee237c2c-db28-4501-9cbd-4cc073f061fd",
+          "persistentUuid": "11a8ef75-5fae-4db0-a21a-59a2d9628db1",
           "width": 0,
           "x": 240,
           "y": 340,
@@ -7436,7 +7690,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "7f71f4e8-9943-442d-8b64-5bbfd44fa189",
+          "persistentUuid": "a04f660e-4f88-4af4-972a-f2f464275330",
           "width": 0,
           "x": 470,
           "y": 420,
@@ -7452,7 +7706,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "786b2498-5ab4-4711-ad1d-e658364ca1dc",
+          "persistentUuid": "99f94783-b0a5-46b2-960c-770b89e2b045",
           "width": 0,
           "x": 560,
           "y": 300,
@@ -7468,7 +7722,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "030c41b8-55e2-4780-bfda-a39c86904ac4",
+          "persistentUuid": "7615910c-1fdd-4170-a363-dcb8f27bfe27",
           "width": 0,
           "x": 380,
           "y": 200,
@@ -7484,7 +7738,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "389bf7ac-2cce-4795-ae3c-780b646bea53",
+          "persistentUuid": "9736c285-306e-43fa-a797-8788d17cefbe",
           "width": 0,
           "x": 40,
           "y": 190,
@@ -7500,7 +7754,7 @@
           "height": 0,
           "layer": "",
           "name": "FloatingPlatform",
-          "persistentUuid": "912f3ffd-36aa-4a7d-a40b-752da53d21e6",
+          "persistentUuid": "63d48a96-da3d-43db-8b9f-f1ea8e8dd968",
           "width": 0,
           "x": 620,
           "y": 140,
@@ -7516,7 +7770,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "750bc874-f6bb-4def-a20a-f3ad1a30d85f",
+          "persistentUuid": "258c9176-87e4-4bf7-ab29-546222bac13f",
           "width": 0,
           "x": 10,
           "y": 526,
@@ -7532,7 +7786,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "4d6abac3-65d8-489a-8956-3132590d9c3f",
+          "persistentUuid": "052503c4-4351-4886-8744-d38593324b34",
           "width": 0,
           "x": 400,
           "y": 526,
@@ -7548,7 +7802,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "c16713ac-955e-4bc9-8700-4dfff83ffaa5",
+          "persistentUuid": "83430a6a-ed6d-4cbc-a38d-102f5723b14c",
           "width": 0,
           "x": 740,
           "y": 526,
@@ -7564,7 +7818,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "16758104-87a1-449c-b999-ad30e7f912c9",
+          "persistentUuid": "27d368c5-d62a-4070-aae8-5cf7ec3ba857",
           "width": 0,
           "x": 128,
           "y": 406,
@@ -7580,7 +7834,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "1daf9780-b7dc-4e3a-92c5-1ee3441278ed",
+          "persistentUuid": "6a9fd0f5-e939-46f4-991b-b3a7ba07ca26",
           "width": 0,
           "x": 308,
           "y": 306,
@@ -7596,7 +7850,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "2f525a9f-a692-4a2c-a09f-2f124cb0791c",
+          "persistentUuid": "f0791782-b062-4b8f-a95f-2e428183a9a2",
           "width": 0,
           "x": 538,
           "y": 386,
@@ -7612,7 +7866,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "ccdf0dbb-3d73-4300-9eef-12fc149294ef",
+          "persistentUuid": "e3344efe-3849-48ee-86fc-1994ecb884dc",
           "width": 0,
           "x": 590,
           "y": 266,
@@ -7628,7 +7882,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "27ec61b5-41b2-41f1-9a1a-998772696208",
+          "persistentUuid": "1c3168fe-11db-4a0e-b979-b7a97307c591",
           "width": 0,
           "x": 448,
           "y": 166,
@@ -7644,7 +7898,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "676fabd9-6141-4de5-ac20-9dcb8669dab9",
+          "persistentUuid": "7901ffe0-53aa-4d1f-af21-6da35a1ff784",
           "width": 0,
           "x": 108,
           "y": 156,
@@ -7660,7 +7914,7 @@
           "height": 0,
           "layer": "",
           "name": "Coin",
-          "persistentUuid": "7be00578-20c5-45b0-bc33-65296dd0387a",
+          "persistentUuid": "2b678b3f-6ee4-42f3-9014-ab40b25477c5",
           "width": 0,
           "x": 650,
           "y": 106,
@@ -7676,7 +7930,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "ca8f520a-31b5-4ee8-81b4-328db2376bd5",
+          "persistentUuid": "f5eabd66-1594-41d1-b07b-fe73c67194fd",
           "width": 0,
           "x": 150,
           "y": 544,
@@ -7692,7 +7946,7 @@
           "height": 0,
           "layer": "",
           "name": "Spikes",
-          "persistentUuid": "78728e53-524d-4e6c-8e6d-1e6a6110d0b4",
+          "persistentUuid": "040daafa-2c6f-49c1-9718-e2216b5aaae9",
           "width": 0,
           "x": 690,
           "y": 544,
@@ -7708,7 +7962,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "1c42e3ce-6e92-47a9-b2df-560f9e7ac0a8",
+          "persistentUuid": "54efd9bd-c21d-44cf-9179-2234beebb7dc",
           "width": 0,
           "x": 380,
           "y": 544,
@@ -7737,7 +7991,7 @@
           "height": 0,
           "layer": "",
           "name": "MovingSpikes",
-          "persistentUuid": "e501d8cf-36e3-4b40-9cac-2ef5117ba133",
+          "persistentUuid": "6343e89a-8640-4000-a42d-9e7cb7980c0b",
           "width": 0,
           "x": 620,
           "y": 284,
@@ -7766,7 +8020,7 @@
           "height": 0,
           "layer": "",
           "name": "ExitDoor",
-          "persistentUuid": "5396d0dc-8e1d-4fb7-a7eb-2c4adac070f4",
+          "persistentUuid": "7253f1c7-bb98-49bc-bb7e-e45797dbfe72",
           "width": 0,
           "x": 720,
           "y": 76,
@@ -7782,7 +8036,7 @@
           "height": 0,
           "layer": "",
           "name": "Player",
-          "persistentUuid": "2240e300-7a01-43c9-88df-5850f51ee584",
+          "persistentUuid": "49f7454a-d6d2-4f5a-bb8d-670b9785a039",
           "width": 0,
           "x": 40,
           "y": 480,
@@ -7798,7 +8052,7 @@
           "height": 0,
           "layer": "",
           "name": "CoinsText",
-          "persistentUuid": "9d9de4b5-d914-41c4-b210-634be5ba6239",
+          "persistentUuid": "26c001b8-a058-4b7b-8a6f-84f77604221e",
           "width": 0,
           "x": 12,
           "y": 10,
@@ -7814,7 +8068,7 @@
           "height": 0,
           "layer": "",
           "name": "LivesText",
-          "persistentUuid": "9fc10d03-81ae-4be0-a518-017708360085",
+          "persistentUuid": "694d2f63-3b41-40f6-ae0b-52cf4cfc7370",
           "width": 0,
           "x": 12,
           "y": 42,
@@ -7830,7 +8084,7 @@
           "height": 0,
           "layer": "",
           "name": "LevelText",
-          "persistentUuid": "1a5edfb4-28b1-46c4-9f64-a53081c98a35",
+          "persistentUuid": "e485fdc9-a597-4d28-9e2e-f10d4b355429",
           "width": 0,
           "x": 600,
           "y": 10,
@@ -7846,7 +8100,7 @@
           "height": 0,
           "layer": "",
           "name": "Overlay",
-          "persistentUuid": "a8a98912-4e59-40d1-9807-4a1e3fcfa966",
+          "persistentUuid": "c48186f1-9591-4696-a370-6fba2804d2ed",
           "width": 0,
           "x": 0,
           "y": 0,
@@ -7862,7 +8116,7 @@
           "height": 0,
           "layer": "",
           "name": "CompleteText",
-          "persistentUuid": "d8fe880b-c703-4e71-91c8-806af47ea2bd",
+          "persistentUuid": "9a7f817c-4568-40e7-bdc4-e8fa1f3dd1c8",
           "width": 0,
           "x": 158,
           "y": 190,
@@ -7878,7 +8132,7 @@
           "height": 0,
           "layer": "",
           "name": "NextText",
-          "persistentUuid": "e2a36731-e08a-4d10-8f71-22e3c3670d09",
+          "persistentUuid": "cd69ff50-1beb-4f10-8c8c-c9b81c978876",
           "width": 0,
           "x": 300,
           "y": 255,
@@ -7894,7 +8148,7 @@
           "height": 0,
           "layer": "",
           "name": "GameOverText",
-          "persistentUuid": "adc4e434-1d23-437d-a983-2cda574d3f3a",
+          "persistentUuid": "33a1d10e-4218-49c2-bfbd-9a130e179818",
           "width": 0,
           "x": 228,
           "y": 200,
@@ -7910,7 +8164,7 @@
           "height": 0,
           "layer": "",
           "name": "AllDoneText",
-          "persistentUuid": "866e9507-d152-4038-94c0-85b2079e239b",
+          "persistentUuid": "df01e4de-f51a-41d4-8d95-f5998a514f6f",
           "width": 0,
           "x": 210,
           "y": 170,
@@ -7926,7 +8180,7 @@
           "height": 0,
           "layer": "",
           "name": "RetryButton",
-          "persistentUuid": "f5e9fa77-ae49-4389-b4b5-e726a305794e",
+          "persistentUuid": "78b70f38-c20b-4ca6-978d-70cbb844d32d",
           "width": 0,
           "x": 180,
           "y": 330,
@@ -7942,7 +8196,7 @@
           "height": 0,
           "layer": "",
           "name": "HomeButton",
-          "persistentUuid": "329be81c-ddbc-48b3-aec0-cbe343d47fa8",
+          "persistentUuid": "80e2f0d2-a81f-44fe-a258-a5bb97033700",
           "width": 0,
           "x": 440,
           "y": 330,
@@ -7958,7 +8212,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "4ae3db8f-e8d6-47dd-88b7-02bafd80b4e6",
+          "persistentUuid": "c39c8a95-83b9-48db-b881-87722c565bd9",
           "width": 0,
           "x": -400,
           "y": 560,
@@ -7974,7 +8228,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "94b4b653-4b46-49eb-b22d-c166fc39ed00",
+          "persistentUuid": "3b29a8ef-4bf7-4066-9bb5-769a23ff7e9d",
           "width": 0,
           "x": -200,
           "y": 560,
@@ -7990,7 +8244,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "de902f29-52d7-4a58-af88-b4ef84a2b0bd",
+          "persistentUuid": "97fd567e-b7c0-4edb-94b3-a3385de238f9",
           "width": 0,
           "x": 840,
           "y": 560,
@@ -8006,7 +8260,7 @@
           "height": 0,
           "layer": "",
           "name": "Ground",
-          "persistentUuid": "f885f5af-aa48-42fb-881c-bae52de36272",
+          "persistentUuid": "42041a77-ee04-47ef-ad4f-7626bfc9a62f",
           "width": 0,
           "x": 1040,
           "y": 560,
@@ -8022,7 +8276,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "4d1d0775-4b99-46a5-9679-177bbb5995d7",
+          "persistentUuid": "e829f72a-c147-4d06-9d96-447236592553",
           "width": 40,
           "x": -40,
           "y": -600,
@@ -8038,7 +8292,7 @@
           "height": 1160,
           "layer": "",
           "name": "Wall",
-          "persistentUuid": "d99bdce3-c34a-4c73-ac79-ec52ed13f6c1",
+          "persistentUuid": "8c020c79-a5fa-4f3a-9253-131e01506250",
           "width": 40,
           "x": 800,
           "y": -600,
@@ -8054,7 +8308,7 @@
           "height": 0,
           "layer": "",
           "name": "TimeText",
-          "persistentUuid": "950b4afb-5482-4f23-942a-5243b3bec58e",
+          "persistentUuid": "4ddd5f30-9691-4cb3-bd6c-a1bf0c155225",
           "width": 0,
           "x": 600,
           "y": 42,
@@ -8222,7 +8476,7 @@
               "canGrabWithoutMoving": true,
               "deceleration": 1500,
               "gravity": 1000,
-              "ignoreDefaultControls": false,
+              "ignoreDefaultControls": true,
               "jumpSpeed": 620,
               "jumpSustainTime": 0.2,
               "ladderClimbingSpeed": 150,
@@ -9349,60 +9603,8 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "PLAYER CONTROL: Left/Right arrows to run, Space (or Shift) to jump - handled by the PlatformerObject behavior. Here we flip the sprite and play the jump sound.",
+          "comment": "PLAYER CONTROL: movement keys are in the CONTROLS events at the bottom. Here: jump sound.",
           "comment2": ""
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "KeyPressed"
-              },
-              "parameters": [
-                "",
-                "Left"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlipX"
-              },
-              "parameters": [
-                "Player",
-                "yes"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "inverted": false,
-                "value": "KeyPressed"
-              },
-              "parameters": [
-                "",
-                "Right"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "FlipX"
-              },
-              "parameters": [
-                "Player",
-                "no"
-              ]
-            }
-          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -10249,7 +10451,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "UP ARROW JUMPS: the Platformer behavior only jumps with Space/Shift by default, so pressing Up simulates the jump key (holding Up gives a higher jump, like Space).",
+          "comment": "CONTROLS (default controls are turned off, every key is handled here):\nLeft arrow / A = run left, Right arrow / D = run right, Up arrow / W / Space / Shift = jump.\nHolding the jump key gives a higher jump.",
           "comment2": ""
         },
         {
@@ -10269,11 +10471,190 @@
             {
               "type": {
                 "inverted": false,
-                "value": "KeyPressed"
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Left"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "a"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::SimulateLeftKey"
               },
               "parameters": [
-                "",
-                "Up"
+                "Player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "FlipX"
+              },
+              "parameters": [
+                "Player",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Right"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "d"
+                  ]
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::SimulateRightKey"
+              },
+              "parameters": [
+                "Player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "FlipX"
+              },
+              "parameters": [
+                "Player",
+                "no"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": false,
+                "value": "VarScene"
+              },
+              "parameters": [
+                "GameState",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "inverted": false,
+                "value": "BuiltinCommonInstructions::Or"
+              },
+              "parameters": [],
+              "subInstructions": [
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Up"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "w"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Space"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "LShift"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": false,
+                    "value": "KeyPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "RShift"
+                  ]
+                }
               ]
             }
           ],

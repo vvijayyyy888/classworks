@@ -14,6 +14,12 @@ Controls
           ESC   = back to the menu at any time
 Goal: collect every coin to unlock the door, then touch the door. Avoid spikes and gaps.
 
+Screen
+  The game fills the whole window: at scene start the camera is centred on the 800x600 play
+  area, the Background (and the dark Overlay used behind messages) is stretched to
+  SceneWindowWidth(), extra Ground continues past the edges, and invisible Wall objects
+  keep the player inside the play area.
+
 Scenes
   Menu    Title, level choice (keyboard or mouse click).
   Easy    5 lives, 6 coins, 1 spike, no gaps in the ground, door on the ground.
@@ -32,7 +38,8 @@ How the levels differ (in variables and events)
 Rubric coverage (unchanged from the original, now in every level scene)
 1. Organization & naming - Scenes Menu, Easy, Medium, Hard. Objects: Player, Ground,
    FloatingPlatform, Coin, Spikes, MovingSpikes, ExitDoor, Background, CoinsText,
-   LivesText, LevelText, TimeText, MessageText, RetryButton, HomeButton. Every event group has a comment.
+   LivesText, LevelText, TimeText, RetryButton, HomeButton, CompleteText, NextText,
+   GameOverText, AllDoneText, Overlay, Wall. Every event group has a comment.
 2. Player input & control - Platformer character behavior; sprite flips to face direction.
 3. Interactions - Coin (collect), Spikes / MovingSpikes / falling (lose a life, respawn),
    ExitDoor (only opens when all coins are collected -> level complete).
